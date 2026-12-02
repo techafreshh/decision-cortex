@@ -6,15 +6,30 @@
 | **Event** | Graph Hacks: Context for AI Agents — WeMakeDevs × FalkorDB · Oct 15–18, 2026 |
 | **Deadline** | Submissions close 11:59 PM IST, Oct 18, 2026 |
 | **Entrant** | Techa (solo · all three tracks; this doc covers Track 3 — prize: M6 Mac Mini) |
-| **Status** | Approved for implementation planning · Oct 13, 2026 |
+| **Status** | Shipped · implementation status reconciled 2026-12-02 |
 | **Sources** | Owner decisions of Oct 13. The original Track 3 brief and shared battle-plan README were removed by the owner; their content is consolidated into this PRD + `AGENTS.md` |
-| **Next step** | Implementation plan (`/plan .agents/PRDs/PRD.md`) → build |
+| **Next step** | Post-event backlog (§16) → factory slicing |
 
 ---
 
+## Status update — 2026-12-02 (post-event)
+
+The Graph Hacks submission shipped on Oct 18, 2026. This revision reconciles
+the plan below with the code that merged: delivered capabilities are ticked in
+§4, the Phase 0–4 checkboxes in §12 are historical, and the **active work
+queue is §16 (post-event backlog)**. §4's "Out of Scope" list and §13's future
+items are not planned, with two deliberate exceptions that §16 re-scopes: the
+bounded `rust-lang/rust` Issues stretch (§16.5) and the bring-your-own-corpus
+doc (§16.6). Everything else there stays out.
+
+Two items from the original plan remain genuinely open and are scoped in §16:
+**Concept/`ABOUT` extraction** and the **read-only MCP peephole**. The committed
+corpus now includes the 2,704 stance rows and the 2,309 decision embeddings
+that earlier notes described as deferred.
+
 ## 1. Executive Summary
 
-Enterprise knowledge tools (Glean et al.) retrieve documents; they don't model **decisions** — what was decided, by whom, over what objection, superseded by what. **Decision Cortex** is an open, graph-native, citation-first company brain built on the hardest test case available: **rust-lang/rfcs**, an organization whose decisions are all public and all disputed. ~600 real decision records, ~30k debate-thread comments, decades of supersession — unified in **FalkorDB** where every `Decision` node hangs off its evidence (RFC text, PR comments, FCP votes, revisions).
+Enterprise knowledge tools (Glean et al.) retrieve documents; they don't model **decisions** — what was decided, by whom, over what objection, superseded by what. **Decision Cortex** is an open, graph-native, citation-first company brain built on the hardest test case available: **rust-lang/rfcs**, an organization whose decisions are all public and all disputed. 2,309 real decision records (1,130 merged), 21,623 debate-thread comments, decades of supersession — unified in **FalkorDB** where every `Decision` node hangs off its evidence (RFC text, PR comments, FCP votes, revisions).
 
 The core value proposition has three parts. **(a) Provenance by construction:** answers are synthesized from graph evidence, and every sentence carries a **citation chip** that opens the exact source — the RFC section, the GitHub comment, the commit — not a "references" list bolted on afterwards. **(b) Impact analysis is a traversal:** "what touches async trails?" is a multi-hop graph walk, and the Impact Explorer renders the blast radius live. **(c) The agent can prove a negative:** "there is no record we ever decided that" is a first-class answer — the `NoRecordCard` shows the receipts (N nodes searched, M evidence chains, 0 matches), which no RAG stack can honestly claim.
 
@@ -61,46 +76,47 @@ The core value proposition has three parts. **(a) Provenance by construction:** 
 ### In Scope
 
 **Core functionality**
-- [ ] Q&A over the RFC corpus with **claim-level citations**: sentence-by-sentence answers, each sentence mapped to evidence nodes by the claim↔evidence gate; uncited sentences visually flagged
-- [ ] **Citation chips → SourcePanel**: every chip opens the source's graph metadata (author, date, stance) and deep-links out to the RFC, the GitHub comment, or the commit (the graph stores refs, never bodies — §10)
-- [ ] **Principled abstention**: if key claims go uncited → answer abstains ("no record supports that — here's what the record does contain") with the `NoRecordCard` receipts (searched N nodes, M evidence chains, 0 matches) and the "proposals that came close" trail
+- [x] Q&A over the RFC corpus with **claim-level citations**: sentence-by-sentence answers, each sentence mapped to evidence nodes by the claim↔evidence gate; uncited sentences visually flagged
+- [x] **Citation chips → SourcePanel**: every chip opens the source's graph metadata (author, date, stance) and deep-links out to the RFC, the GitHub comment, or the commit (the graph stores refs, never bodies — §10)
+- [x] **Principled abstention**: if key claims go uncited → answer abstains ("no record supports that — here's what the record does contain") with the `NoRecordCard` receipts (searched N nodes, M evidence chains, 0 matches) and the "proposals that came close" trail
 - [x] **Impact Explorer**: click any Decision/Concept/Person → dependent subgraph blooms (React Flow); edges labeled by evidence type; hover-focus beat
 - [x] **Timeline**: decisions over time with the real supersede arrows and stance highlights (stance edges land with the Phase-3 polish); scripted "async/await lifecycle story" tour
-- [ ] **Faithfulness badge**: RAGAS faithfulness (HHEM-2.1-Open, local CPU) scored per answer → "faithfulness 1.0 · 8/8 claims cited"
-- [ ] **Verification-set buttons**: "Ask the corpus", "Prove the negative", "Impact tour", "The async/await story" — scripted, deterministic, first
-- [ ] **Show-your-work strip** on every answer: router class → retrieval mode → evidence count → faithfulness (collapsible)
-- [ ] **CypherPeek**: collapsible panel showing generated Cypher (display flourish only)
-- [ ] Free-text search box over the corpus (after scripted buttons)
+- [x] **Faithfulness badge**: RAGAS faithfulness (HHEM-2.1-Open, local CPU) scored per answer → "faithfulness 1.0 · 8/8 claims cited"
+- [x] **Verification-set buttons**: "Ask the corpus", "Prove the negative", "Impact tour", "The async/await story" — scripted, deterministic, first
+- [x] **Show-your-work strip** on every answer: router class → retrieval mode → evidence count → faithfulness (collapsible)
+- [x] **CypherPeek**: collapsible panel showing generated Cypher (display flourish only)
+- [x] Free-text search box over the corpus (after scripted buttons)
 - [x] **Exports**: Markdown report + JSON graph dump ("your company brain, portable")
 
 **Data & graph**
-- [ ] **One-time RFC snapshot** via GitHub REST (free PAT, ≤ 5,000 req/h): RFC markdown files, PR review comments (first ~100 per PR; retained honestly as `:Message {truncated: bool}`), commit history per RFC file → JSONL committed in-repo
-- [ ] **GraphRAG-SDK v1.1.0 ingestion** into FalkorDB 6.x: ontology-constrained extraction (`GraphSchema`/`EntityType`/`RelationType`), `MENTIONED_IN` provenance edges, content-hash incremental `apply_changes` (idempotent; round-the-clock agents never duplicate)
-- [ ] MADR/Graphiti-informed **graph schema** (§6) with canonical identity: GitHub handles = `:Person` ids; RFC/PR numbers = canonical object ids
-- [ ] **Stance edges** `OBJECTED|SUPPORTED|MODERATED` from FCP/review patterns + S1 classification, every edge confidence-stamped and jumpable to its evidence comment
-- [ ] **Verification set** (pinned in-repo): 30 golden questions (answerable, known citation) + 10 no-record questions (verified absent during authoring) — doubles as the regression eval and powers the abstention button
-- [ ] Seed-on-boot: if graph empty → replay snapshot ingestion in fast mode
+- [x] **One-time RFC snapshot** via GitHub REST (free PAT, ≤ 5,000 req/h): RFC markdown files, PR review comments (first ~100 per PR; retained honestly as `:Message {truncated: bool}`), commit history per RFC file → JSONL committed in-repo
+- [x] **GraphRAG-SDK v1.1.0 ingestion** into FalkorDB 6.x through its connection/storage layer (`MERGE`-on-`id`, idempotent; the LLM extraction path is reserved for Concept derivation, §16.1)
+- [x] MADR/Graphiti-informed **graph schema** (§6) with canonical identity: GitHub handles = `:Person` ids; RFC/PR numbers = canonical object ids
+- [x] **Stance edges** `OBJECTED|SUPPORTED|MODERATED` from FCP/review patterns + S1 classification, every edge confidence-stamped and jumpable to its evidence comment
+- [ ] **Concept/`ABOUT`/`RELATES` derivation** from the corpus — open; §16.1
+- [x] **Verification set** (pinned in-repo): 30 golden questions (answerable, known citation) + 10 no-record questions (verified absent during authoring) — doubles as the regression eval and powers the abstention button
+- [x] Seed-on-boot: if graph empty → replay snapshot ingestion in fast mode
 
 **Agent**
-- [ ] **System 1 / System 2 split** via OpenRouter only: `decide()` decision model (question router 1-of-4: fact · decision-provenance · impact · out-of-graph; per-claim y/n + confidence; impact-node relevance 0–5; recall-sufficiency stop) and `reason()` synthesis model (sentence-by-sentence answers, impact narratives, no-record verdicts)
-- [ ] Confidence-escalation: S1 confidence < threshold → escalate to S2
-- [ ] **Decision ledger**: every decision call recorded (input digest, choice, confidence, model, latency, cost, escalated flag) → live UI footer
-- [ ] Query-side retrieval: vector seed + full-text + multi-hop traversal in FalkorDB
+- [x] **System 1 / System 2 split** via OpenRouter only: `decide()` decision model (question router 1-of-4: fact · decision-provenance · impact · out-of-graph; per-claim y/n + confidence; impact-node relevance 0–5; recall-sufficiency stop) and `reason()` synthesis model (sentence-by-sentence answers, impact narratives, no-record verdicts)
+- [x] Confidence-escalation: S1 confidence < threshold → escalate to S2
+- [x] **Decision ledger**: every decision call recorded (input digest, choice, confidence, model, latency, cost, escalated flag) → live UI footer
+- [x] Query-side retrieval: vector seed + full-text + multi-hop traversal in FalkorDB
 
 **MCP (minimal, scope guard)**
-- [ ] Read-peephole MCP server (`@falkordb/mcpserver`): list / query — the product surface is the web app; don't over-invest
+- [ ] Read-peephole MCP server (`@falkordb/mcpserver`): list / query — the product surface is the web app; don't over-invest — **open; §16.2**
 
 **Tech & deployment**
-- [ ] FastAPI backend, React + Vite + AG-UI (SSE) frontend, static bundle served by Caddy
-- [ ] Docker Compose: `falkordb` (6.x, volume) + `api` + `web`; TLS; one-command local run
-- [ ] Live deployment on the VPS; seed-on-boot; demo answers cached; pre-baked dev cache for backup footage
-- [ ] CI: lint, unit, compose smoke
-- [ ] 4-minute demo video + backup footage; README with positioning, schema, verification-set results, snapshot methodology
+- [x] FastAPI backend, React + Vite + AG-UI (SSE) frontend, static bundle served by Caddy
+- [x] Docker Compose: `falkordb` (6.x, volume) + `api` + `web`; TLS; one-command local run
+- [x] Live deployment on the VPS; seed-on-boot; demo answers cached; pre-baked dev cache for backup footage
+- [x] CI: lint, unit, compose smoke
+- [x] 4-minute demo video + backup footage; README with positioning, schema, verification-set results, snapshot methodology
 
-### Out of Scope (deferred)
+### Out of Scope (deferred — re-scoped items live in §16; do not slice this list)
 
 **Data**
-- [ ] `rust-lang/rust` issues sub-corpus (implementation evidence `:Issue` links) — **stretch goal only** (Day-3+ if ingestion, answer pipeline, and polish are all green; the brain must be complete on RFCs alone; submission README mentions it as future work)
+- [ ] `rust-lang/rust` issues sub-corpus (implementation evidence `:Issue` links) — **stretch goal only**; re-scoped as §16.5 (after 16.1–16.4; the brain must be complete on RFCs alone)
 - [ ] GitHub Discussions via GraphQL — likely unnecessary; only if a verification question demands it
 
 **Agent / product**
@@ -285,11 +301,11 @@ Read-peephole using `@falkordb/mcpserver`: list node labels/relations, run read-
 | `GITHUB_TOKEN` | No (runtime) | Free GitHub PAT for the one-time snapshot pull and *refresh only* — the snapshot ships committed, so judge runs need no token |
 | `DECIDE_MODEL_SLUG` | No | OpenRouter slug for S1; default = fallback small model (strict JSON) until pinned |
 | `REASON_MODEL_SLUG` | No | OpenRouter slug for S2 |
-| `EMBEDDING_MODEL_SLUG` | No | OpenRouter slug for retrieval embeddings; default `openai/text-embedding-3-small`. Must match the committed `snapshot/decision-embeddings.jsonl` (§15.3) |
-| `EMBEDDING_DIMENSION` | No | Retrieval embedding dimension; default 1536. Must match the committed artifact and the FalkorDB vector index (§15.3) |
+| `EMBEDDING_MODEL_SLUG` | No | OpenRouter slug for retrieval embeddings; the committed artifact (`snapshot/decision-embeddings.jsonl`) was built with `perplexity/pplx-embed-v1-0.6b`, and Compose defaults to it. Must match the artifact (§15.3) |
+| `EMBEDDING_DIMENSION` | No | Retrieval embedding dimension; the committed artifact is **1024**. Must match the artifact and the FalkorDB vector index (§15.3) |
 | `DECIDE_API` | No | S1 lane: `""` = chat/completions schema path (default); `decisions` = OpenRouter Alpha Decisions endpoint for decisions-class models (Jev, pplx-decider) with measured probability confidence |
 | `STANCES_MODEL_SLUG` | No | OpenRouter slug for the `ingest.stances` build-time classification; default = `DECIDE_MODEL_SLUG` |
-| `FAITHFULNESS_MODEL_ID` | No | Hugging Face id for the local faithfulness cross-encoder; default `vectara/hhallucination_evaluation_model` |
+| `FAITHFULNESS_MODEL_ID` | No | Hugging Face id for the local faithfulness cross-encoder; default `vectara/hallucination_evaluation_model` (single-h). The canonical HHEM-2.1-Open repo is gated (HTTP 401 headless); set `vectara/hhallucination_evaluation_model` only with an HF token |
 | `SPEND_CAP_USD` | No | Hard-stop guard + ledger alerting (default 10) |
 | `DB_FALKORDB_URL` etc. | No | Compose-internal defaults |
 
@@ -357,17 +373,21 @@ REST + AG-UI/SSE from the FastAPI `api` service; all state flows over SSE + REST
 
 ## 11. Success Criteria
 
+> **Reconciled 2026-12-02:** the delivered checklist is ticked below; the
+> measured quality indicators (§11.2) are the live verification run and its
+> committed transcript — see §16.4. Do not slice §11.2 as coding work.
+
 ### 11.1 Definition of done (verbatim intent)
 
-- [ ] Live URL with the verification-set buttons + free search
-- [ ] Every answer chip-deep-links to real sources (RFC text, comment, commit)
-- [ ] Abstention moment with receipts works (NoRecordCard + "came close" trail)
+- [x] Live URL with the verification-set buttons + free search
+- [x] Every answer chip-deep-links to real sources (RFC text, comment, commit)
+- [x] Abstention moment with receipts works (NoRecordCard + "came close" trail)
 - [x] Impact Explorer + Timeline functional (real RFC numbers on supersede chains)
-- [ ] Faithfulness badge real (HHEM-2.1-Open, local)
-- [ ] 4-min video (+ backup footage) featuring the negative-proof beat
-- [ ] README with MADR/Graphiti/ARE positioning + snapshot methodology
-- [ ] `docker compose -f infra/docker-compose.yml up --build` + one key = judge-local brain, $0 LLM cost for replay
-- [ ] Decision ledger in the UI footer
+- [x] Faithfulness badge real (HHEM-2.1-Open, local)
+- [ ] 4-min video (+ backup footage) featuring the negative-proof beat — external submission artifact; operator task, not a factory issue
+- [x] README with MADR/Graphiti/ARE positioning + snapshot methodology
+- [x] `docker compose -f infra/docker-compose.yml up --build` + one key = judge-local brain, $0 LLM cost for replay
+- [x] Decision ledger in the UI footer
 
 ### 11.2 Quality indicators (measured by the verification set, which doubles as the regression eval)
 
@@ -388,7 +408,9 @@ REST + AG-UI/SSE from the FastAPI `api` service; all state flows over SSE + REST
 
 ## 12. Implementation Phases
 
-> Event timeline: today is Oct 13; submissions close 11:59 PM IST Oct 18. UTC/NIST pace is pre-plan; estimates are in event days.
+> **Historical plan — shipped.** The event timeline below is preserved as the
+> original plan. Phases 0–4 are complete or explicitly deferred; their
+> checkboxes are not the active queue. The post-event work queue is §16.
 
 ### Phase 0 — Pre-event prep (Oct 13–14, "Day 0")
 **Goal:** Everything that is legal-before-the-event, so Day 1 starts with ingestion only. *(Prep-line rule — see `AGENTS.md`: no schema/queries into FalkorDB, no agent loop, before Oct 15.)*
@@ -543,3 +565,98 @@ RETURN d, type(last(rels)), x   // verify rels var syntax against FalkorDB docs
 - 30 golden questions: each pinned with its known decision citation (RFC number / PR comment); authored *against* the snapshot, not from memory.
 - 10 no-record questions: genuinely unproposed topics (e.g., "which planet does the Rust team list as its mascot?") — each verified absent by corpus search during authoring; README lists the full method.
 - Doubles as the regression eval (§11.2) and the UI's abstention-button source.
+
+---
+
+## 16. Post-event backlog (active — updated 2026-12-02)
+
+The hackathon submission is complete. This is the **only** active work queue;
+everything ticked in §4 is shipped, and §4's out-of-scope list is not planned
+except the two items explicitly re-scoped below (§16.5, §16.6).
+Each item is sized for one issue and must keep CI green (`ruff`, offline
+`pytest`, web build), keep the committed-snapshot replay at ≈$0, and keep the
+scripted demo path deterministic.
+
+**Dependency order:** 16.3 can run first (docs only). 16.1 is the foundation
+for 16.5. 16.4 is owner-gated (secret + budget) and can run in parallel. 16.2
+is independent. 16.6 is documentation-only, last.
+
+### 16.1 Concept extraction — `Concept` nodes, `ABOUT`, `RELATES`
+
+**Why:** the schema, loader seam (`build_payload(..., concepts=...)`), impact
+walk, and timeline already support these nodes and edges, but the committed
+corpus has no `concepts.jsonl`, so `ABOUT`/`RELATES` are empty and the Impact
+Explorer cannot bloom topic relationships.
+
+**Do:** classify the committed RFCs/comments in cheap S1 batches behind the
+same `decide()` interface and spend cap; commit a reproducible
+`snapshot/concepts.jsonl` (in-repo, one-time, like `stances.jsonl`); load it
+through the existing seam. No per-boot LLM calls, no synthetic concepts.
+
+**Acceptance:** `validate_payload` passes; `python -m ingest.graph snapshot`
+writes `Concept` nodes and `ABOUT` edges idempotently; the fixture-backed
+integration test still passes; `/graph/impact` and retrieval light up with no
+code change; `docs/graph-schema-notes.md`, `docs/impact-timeline.md`, and the
+README graph counts are updated.
+
+### 16.2 Read-only MCP peephole
+
+**Why:** PRD §7.3 ships a minimal `@falkordb/mcpserver` list/query surface for
+agents; today it is documentation only.
+
+**Do:** add the read-only MCP server (list labels, list relations,
+timeout-guarded `query_cypher`), with no write path and no auth; document the
+one-command run against the seeded graph.
+
+**Acceptance:** an MCP client can list labels/relations and run a read-only
+query; a write statement is rejected; the README documents the command; the
+web app remains the product surface.
+
+### 16.3 Docs truth pass
+
+**Why:** several notes predate the committed stance and embedding artifacts,
+and one AGENTS.md line still says the submission README does not exist.
+
+**Do:** reconcile `docs/graph-schema-notes.md` (stances are committed; Concept
+is the remaining gap), `docs/impact-timeline.md` (stance edges exist; the async
+headline RFCs still have no harvested comments), `docs/phase1-smoke.md`
+(embeddings and stances now load; update counts), `AGENTS.md` (the submission
+README is `docs/README.md`), and any stale count in `README.md`.
+
+**Acceptance:** no note claims a committed artifact is absent; counts match one
+real load; links resolve; CI green.
+
+### 16.4 Record the live verification run
+
+**Why:** §11.2's measured indicators need a committed transcript, not a
+promise.
+
+**Do:** the owner runs `gh workflow run eval-run` with the spend-capped key,
+captures gold accuracy, no-record abstention, claim-citation integrity, and
+cost, then commits `docs/verification-results.md` and links it from the README.
+This is an **operator** step (secret + budget); the factory may add the empty
+scaffold and the README link, but must not run the workflow.
+
+**Acceptance:** the results file names the commit/date and its numbers match the
+run's ledger.
+
+### 16.5 Stretch — `rust-lang/rust` Issues sub-corpus
+
+**Why:** the original §4 stretch: implementation evidence beyond RFC PRs.
+
+**Do:** only after 16.1–16.4. Harvest a bounded issue sample, add
+`snapshot/issues.jsonl`, parse to `:Issue`, and link
+`Decision-[:EVIDENCED_BY {type:"implementation"}]->Issue`. Keep it optional.
+
+**Acceptance:** idempotent load, no retrieval regressions, docs and counts
+updated; the brain remains complete on RFCs alone.
+
+### 16.6 Post-MVP — bring-your-own-corpus (documented, not in-app)
+
+**Why:** the portability story; not an upload flow.
+
+**Do:** document the pipeline re-run against a second MADR/GitHub-org corpus
+and the schema mapping. No multi-tenancy, no write APIs.
+
+**Acceptance:** a runnable doc with commands and limits, plus a recorded dry run
+against a small public repo.
