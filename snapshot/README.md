@@ -5,9 +5,10 @@ committed, quota-free copy of the RFC decision record so re-ingestion is local
 and judges pay nothing to run it (`PRD.md` §4 "One-time RFC snapshot", §12
 Phase 0).
 
-Three newline-terminated JSONL files, one UTF-8 JSON object per line, plus an
-optional fourth (`decision-embeddings.jsonl`) that the retrieval vector seed
-reads:
+Three newline-terminated JSONL files, one UTF-8 JSON object per line, plus
+committed enrichment artifacts (`stances.jsonl`, `concepts.jsonl`,
+`relates.jsonl`) and the optional retrieval vector seed
+(`decision-embeddings.jsonl`):
 
 | File | One record per | Key fields |
 |---|---|---|
@@ -15,13 +16,19 @@ reads:
 | `pr-comments.jsonl` | PR conversation comment | `pr_id`, `comment_id`, `author`, `ts`, `body`, `url`, `truncated` |
 | `commits.jsonl` | commit touching an RFC text file | `sha`, `rfc`, `ts`, `message`, `url` |
 | `decision-embeddings.jsonl` | embedder metadata (first line), then one RFC embedding per line | metadata: `model`, `dimension`; vectors: `rfc`, `vector` (float array) |
+| `concepts.jsonl` | RFC topic link | `rfc`, `key`, `name` (one row per RFC topic, ≤ 3 per RFC) |
+| `relates.jsonl` | co-occurring concept pair | `src_key`, `dst_key`, `strength` (shared-RFC count, kept at ≥ 3) |
+| `stances.jsonl` | classified debate stance | `handle`, `rfc`, `stance`, `evidence`, `confidence` |
 
 The three harvest record shapes are pinned by the validators in
 [`ingest/snapshot_pipeline.py`](../ingest/snapshot_pipeline.py) and exercised by
 the offline test `ingest/tests/test_snapshot_pipeline.py`; the optional
 `decision-embeddings.jsonl` shape is read by
 [`ingest/embeddings.py`](../ingest/embeddings.py) and exercised by
-`ingest/tests/test_embeddings.py`.
+`ingest/tests/test_embeddings.py`. The enrichment shapes are read by
+[`ingest/graph.py`](../ingest/graph.py) (`build_payload` `concepts=` /
+`relates=` / `stances=` seams) and exercised by `ingest/tests/test_graph.py`
+and `ingest/tests/test_concepts.py`.
 
 ## Fetch command
 
@@ -49,6 +56,26 @@ at event time, from `rfcs.jsonl`:
 ```bash
 OPENROUTER_API_KEY=<key> python -m ingest.embeddings
 ```
+
+## Concept and stance enrichment (graph topics and debate positions)
+
+`concepts.jsonl` / `relates.jsonl` and `stances.jsonl` are derived at event
+time, not harvested. The committed files are reproduced by:
+
+```bash
+python -m ingest.concepts --from-labels   # deterministic A-label seed, no key
+python -m ingest.stances                  # needs OPENROUTER_API_KEY
+```
+
+The default `python -m ingest.concepts` (no flag) classifies RFC titles plus a
+bounded content prefix in cheap S1 batches behind the same spend-cap ledger and
+is the regeneration route when a key is available; `--from-labels` maps the
+maintainers' own `A-*` Area labels to concepts (≤ 3 per RFC, merged RFCs by
+default, `CONCEPTS_STATUSES=all` for everything) and derives `RELATES` pairs
+from co-occurrence (≥ 3 shared RFCs, `strength` = shared count). Either path
+writes deterministic sorted bytes, and re-loading is a `MERGE`-on-`id` count
+no-op. See [`ingest/concepts.py`](../ingest/concepts.py) and
+`docs/graph-schema-notes.md`.
 
 Each RFC's title plus a bounded prefix of its markdown is embedded with
 `openai/text-embedding-3-small` (1536 dims by default; override with

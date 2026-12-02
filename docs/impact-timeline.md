@@ -87,13 +87,12 @@ RFC is absent from the graph is **dropped, never fabricated**.
 
 ## Data gaps (honest, not defects)
 
-1. **No `Concept` nodes and no stance edges in the committed snapshot.** The
-   `snapshot/` carries no `concepts.jsonl`/`stances.jsonl`, so `ABOUT`/`RELATES`
-   and `OBJECTED|SUPPORTED|MODERATED` are empty today. Deriving them is the
-   sibling Phase-3 polish deliverable (`docs/graph-schema-notes.md`), and the
-   stance-edge polish line in the PRD is left **open**. The fixture-backed
-   integration test (`api/tests/test_impact_integration.py`) proves the
-   ABOUT/AREA/stance mapping the moment the data exists.
+1. ~~No `Concept` nodes and no stance edges in the committed snapshot.~~ **Resolved:**
+   the committed `snapshot/` now carries `concepts.jsonl` (1,111 `ABOUT` rows,
+   153 concepts), `relates.jsonl` (53 `RELATES` pairs, co-occurrence ≥ 3), and
+   `stances.jsonl` (2,704 stance edges), so `ABOUT`/`RELATES` and
+   `OBJECTED|SUPPORTED|MODERATED` are populated; the endpoint traverses them
+   with no code change (`docs/graph-schema-notes.md`).
 2. **The async headline RFCs have no harvested comments** (0 comments for
    1823/2033/2394/2592/3185/3668), so no stance summaries can be derived for the
    core of the tour even if stance derivation were in scope. Only the two

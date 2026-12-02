@@ -111,15 +111,17 @@ to GitHub. Provenance honesty is structural: truncated comment harvests carry
 
 ## The graph, mapped
 
-**28,483 nodes · 34,642 edges** over the whole rust-lang/rfcs corpus:
+**28,636 nodes · 35,806 edges** over the whole rust-lang/rfcs corpus:
 
 | Label / relation | Count | What it is |
 |---|---:|---|
 | `Decision` | 2,309 | every merged (1,130) / active / rejected RFC as a node |
 | `Message` | 21,623 | the debate: PR comments (first 100 per PR, `truncated` flag honest) |
 | `Commit` | 2,451 · `DocVersion` 642 | what shipped it, and the revision evidence |
-| `Person` 1,272 · `Team` 20 · `Area` 166 | participants and topic structure |
+| `Person` 1,272 · `Team` 20 · `Area` 166 · `Concept` 153 | participants, teams, areas, and derived topics |
 | `PROPOSED_BY` / `ASSOCIATED_TEAM` / `AREA` / `HAS_VERSION` | 2,309 / 1,554 / 1,609 / 642 | decision metadata edges |
+| `ABOUT` | 1,111 | decision→topic edges from the committed concept seed |
+| `RELATES {strength}` | 53 | concept pairs co-occurring on ≥ 3 shared RFCs |
 | `EVIDENCED_BY {type}` | 25,821 | discussion · revision · implementation provenance |
 | `OBJECTED` / `SUPPORTED` / `MODERATED {evidence, confidence}` | 594 / 1,241 / 869 | S1-classified stances, every one jumpable to its comment |
 | `SUPERSEDES` | 3 | real supersession chains the Timeline renders |
@@ -133,6 +135,8 @@ graph LR
     D -- "EVIDENCED_BY {revision}" --> V["DocVersion 642"]
     D -- "EVIDENCED_BY {implementation}" --> C["Commit 2,451"]
     P -- "OBJECTED / SUPPORTED / MODERATED {evidence, conf}" --> D
+    D -- "ABOUT" --> K["Concept 153"]
+    K -- "RELATES {strength}" --> K2["Concept"]
     D -- "SUPERSEDES" --> D2["older Decision"]
     D -- "HAS_VERSION" --> V
 ```
@@ -220,16 +224,16 @@ full-text + traversal by design, and the demo still runs.
 Shipped and tested: the full answer pipeline over live FalkorDB, principled
 abstention with receipts, Impact Explorer + Timeline + exports, claim gates,
 decision ledger + spend cap, local HHEM faithfulness, scripted scenarios with
-≈$0 replay, offline CI (lint + 266 unit tests + compose smoke), seed-on-boot.
+≈$0 replay, offline CI (lint + 302 unit tests + compose smoke), seed-on-boot.
 
-Deliberately deferred (recorded, not hidden): stance edges ship as a
-one-command build step — `OPENROUTER_API_KEY=<key> python -m ingest.stances`
-classifies the debate in cheap `decide()`-model batches under the same
-spend-cap ledger and writes `snapshot/stances.jsonl`; the idempotent seed
-re-load turns it into confidence-stamped, jumpable
-`OBJECTED|SUPPORTED|MODERATED` edges that Timeline and Impact already render.
-The committed embeddings artifact is likewise one key-holding command
-(`python -m ingest.embeddings`). The MCP read-peephole
+Shipped since: stance edges (`OPENROUTER_API_KEY=<key> python -m ingest.stances`
+→ 2,704 confidence-stamped, jumpable `OBJECTED|SUPPORTED|MODERATED` edges) and
+concepts (`python -m ingest.concepts --from-labels` → 1,111 `ABOUT` edges over
+153 topics plus 53 `RELATES` pairs; the S1 free-form enrichment without
+`--from-labels` is the regeneration route when a key is available).
+
+Deliberately deferred (recorded, not hidden): the committed embeddings artifact
+is one key-holding command (`python -m ingest.embeddings`). The MCP read-peephole
 (`@falkordb/mcpserver`) is a stretch surface — the web app is the product.
 
 ## Bring your own corpus

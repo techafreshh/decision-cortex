@@ -74,24 +74,39 @@ mapping: `ingest.parsers.parse_decision` deliberately drops the RFC markdown
 (it is only needed for this hash), so the loader passes the raw
 `rfc -> content` mapping alongside the parsed decisions.
 
-## Concepts and stance edges are deferred to Phase 2/3
+## Concepts shipped; stance edges shipped; RELATES is co-occurrence
 
 The §15.3 reference query needs `Concept {name: "trait objects"}` and
-`OBJECTED` edges, but deriving them over the real corpus is model work:
+`OBJECTED` edges. Both derivations now run as one-command build steps behind
+the loader seam — no per-boot LLM calls, no serving-path changes:
 
-- `ingest.parsers.parse_message` leaves `stance_hint = None` "for Phase-3
-  classification".
-- `PRD.md` §12 Phase 3 assigns "confidence-stamped stance edges" to the polish
-  phase.
+- `OPENROUTER_API_KEY=<key> python -m ingest.stances` classifies the debate
+  in cheap S1 batches and writes `snapshot/stances.jsonl` (2,704 rows), which
+  the seed re-loads into confidence-stamped, jumpable
+  `OBJECTED|SUPPORTED|MODERATED {evidence, confidence}` edges.
+- `OPENROUTER_API_KEY=<key> python -m ingest.concepts` classifies RFC topics
+  in cheap S1 batches and writes `snapshot/concepts.jsonl`; the seed re-loads
+  it into `Concept` nodes + `ABOUT` edges through the same seam plus the
+  additive `relates=()` seam (`Concept-RELATES->Concept {strength}`).
+- `RELATES` is never an LLM verdict: `ingest.concepts.derive_relates` emits a
+  pair only when both concepts annotate >= 3 shared RFCs, with
+  `strength` = that shared count. Co-occurrence the corpus does not support
+  stays absent — an ABOUT-only graph is a pass, not a failure.
 
-Phase 1 therefore provides the **seam**, not the derivation:
-`build_payload(..., concepts=(), stances=())` maps explicit enrichment records
-to `Concept` nodes + `ABOUT` edges and to
-`OBJECTED|SUPPORTED|MODERATED {evidence, confidence}` edges. The integration
-fixture carries `concepts.jsonl` / `stances.jsonl` so the reference query is
-proven in CI; the committed `snapshot/` has neither, so the real graph has zero
-`Concept` and zero stance nodes today (verified: `MATCH (d)-[:ABOUT]->(c)
-RETURN count(c)` → 0).
+The committed artifact is the **zero-cost deterministic seed**: the
+maintainers' own `A-*` Area labels mapped to concepts
+(`python -m ingest.concepts --from-labels`, no key, reproducible bytes) —
+1,111 `ABOUT` rows over 153 distinct concepts on merged RFCs, plus 53
+`RELATES` pairs — because this sandbox has no OpenRouter key and the S1
+free-form enrichment is the regeneration route when a key is available, not a
+per-boot call. `ingest.parsers.parse_message` still leaves
+`stance_hint = None`; classification lives in the build steps, not the parser.
+
+The integration fixture carries `concepts.jsonl` / `stances.jsonl` so the
+reference query is proven in CI; the committed `snapshot/` now carries both
+plus `relates.jsonl`, so the real graph has 153 `Concept` nodes, 1,111
+`ABOUT` edges, and 53 `RELATES` edges (verified through
+`payload_from_snapshot` + `validate_payload`).
 
 ## Load, don't extract (Phase 1)
 
