@@ -124,12 +124,15 @@ def test_supersedes_only_when_target_present() -> None:
     assert ("SUPERSEDES", "rfc:300", "rfc:200") in _edges(with_target)
 
 
-def test_stance_and_concept_enrichment() -> None:
+def test_stance_concept_and_relates_enrichment() -> None:
     payload = graph.build_payload(
         [_decision(200)],
         [],
         [],
-        concepts=[{"rfc": 200, "key": "trait-objects", "name": "trait objects"}],
+        concepts=[
+            {"rfc": 200, "key": "trait-objects", "name": "trait objects"},
+            {"rfc": 200, "key": "generics", "name": "generics"},
+        ],
         stances=[
             {
                 "rfc": 200,
@@ -139,12 +142,30 @@ def test_stance_and_concept_enrichment() -> None:
                 "confidence": 0.8,
             }
         ],
+        relates=[
+            {"src_key": "trait-objects", "dst_key": "generics", "strength": 4},
+            {"src_key": "ghost", "dst_key": "trait-objects", "strength": 9},
+        ],
     )
 
     graph.validate_payload(payload)
-    assert _node_ids(payload) >= {"concept:trait-objects", "person:bob", "rfc:200"}
+    assert _node_ids(payload) >= {
+        "concept:trait-objects",
+        "concept:generics",
+        "person:bob",
+        "rfc:200",
+    }
     about = [edge for edge in payload.edges if edge.type == "ABOUT"]
-    assert about == [graph.Edge("rfc:200", "concept:trait-objects", "ABOUT", {})]
+    assert about == [
+        graph.Edge("rfc:200", "concept:generics", "ABOUT", {}),
+        graph.Edge("rfc:200", "concept:trait-objects", "ABOUT", {}),
+    ]
+    relates = [edge for edge in payload.edges if edge.type == "RELATES"]
+    assert relates == [
+        graph.Edge(
+            "concept:trait-objects", "concept:generics", "RELATES", {"strength": 4}
+        )
+    ]
     stance = [edge for edge in payload.edges if edge.type == "OBJECTED"]
     assert stance == [
         graph.Edge(
@@ -198,10 +219,12 @@ def test_committed_corpus_builds_expected_counts() -> None:
     payload = graph.payload_from_snapshot(SNAPSHOT)
 
     graph.validate_payload(payload)
-    assert len(payload.nodes) == 28_483
+    assert len(payload.nodes) == 28_636
     # 31,938 loader edges plus one stance edge per committed
-    # snapshot/stances.jsonl row (the merged-RFC classification).
-    assert len(payload.edges) == 31_938 + 2_704 == 34_642
+    # snapshot/stances.jsonl row, one ABOUT edge per committed
+    # snapshot/concepts.jsonl row, and one RELATES edge per committed
+    # snapshot/relates.jsonl row.
+    assert len(payload.edges) == 31_938 + 2_704 + 1_111 + 53 == 35_806
 
     labels = {}
     for node in payload.nodes:
@@ -214,6 +237,7 @@ def test_committed_corpus_builds_expected_counts() -> None:
         "DocVersion": 642,
         "Team": 20,
         "Area": 166,
+        "Concept": 153,
     }
 
     types = {}
@@ -230,6 +254,10 @@ def test_committed_corpus_builds_expected_counts() -> None:
         "OBJECTED": 594,
         "SUPPORTED": 1_241,
         "MODERATED": 869,
+        # One ABOUT per committed snapshot/concepts.jsonl row; one RELATES
+        # per committed snapshot/relates.jsonl row.
+        "ABOUT": 1_111,
+        "RELATES": 53,
     }
 
 

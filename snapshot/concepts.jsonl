@@ -1,0 +1,1111 @@
+{"key":"data-types","name":"data types","rfc":1}
+{"key":"privacy","name":"privacy","rfc":1}
+{"key":"product-types","name":"product types","rfc":1}
+{"key":"governance","name":"governance","rfc":6}
+{"key":"meta","name":"meta","rfc":6}
+{"key":"attributes","name":"attributes","rfc":8}
+{"key":"intrinsic","name":"intrinsic","rfc":8}
+{"key":"machine","name":"machine","rfc":8}
+{"key":"attributes","name":"attributes","rfc":16}
+{"key":"syntax","name":"syntax","rfc":16}
+{"key":"modules","name":"modules","rfc":18}
+{"key":"resolve","name":"resolve","rfc":18}
+{"key":"allocation","name":"allocation","rfc":23}
+{"key":"keyword","name":"keyword","rfc":26}
+{"key":"privacy","name":"privacy","rfc":26}
+{"key":"meta","name":"meta","rfc":31}
+{"key":"meta","name":"meta","rfc":32}
+{"key":"traits","name":"traits","rfc":34}
+{"key":"typesystem","name":"typesystem","rfc":34}
+{"key":"nursery","name":"nursery","rfc":42}
+{"key":"regex","name":"regex","rfc":42}
+{"key":"machine","name":"machine","rfc":48}
+{"key":"method-call","name":"method call","rfc":48}
+{"key":"resolve","name":"resolve","rfc":48}
+{"key":"attributes","name":"attributes","rfc":49}
+{"key":"syntax","name":"syntax","rfc":49}
+{"key":"assertions","name":"assertions","rfc":50}
+{"key":"cfg","name":"cfg","rfc":50}
+{"key":"test","name":"test","rfc":50}
+{"key":"syntax","name":"syntax","rfc":59}
+{"key":"convention","name":"convention","rfc":60}
+{"key":"string","name":"string","rfc":60}
+{"key":"modules","name":"modules","rfc":63}
+{"key":"lifetimes","name":"lifetimes","rfc":66}
+{"key":"raw-pointers","name":"raw pointers","rfc":68}
+{"key":"syntax","name":"syntax","rfc":68}
+{"key":"expressions","name":"expressions","rfc":69}
+{"key":"string","name":"string","rfc":69}
+{"key":"syntax","name":"syntax","rfc":69}
+{"key":"machine","name":"machine","rfc":71}
+{"key":"static","name":"static","rfc":71}
+{"key":"syntax","name":"syntax","rfc":71}
+{"key":"data-types","name":"data types","rfc":79}
+{"key":"machine","name":"machine","rfc":79}
+{"key":"product-types","name":"product types","rfc":79}
+{"key":"meta","name":"meta","rfc":82}
+{"key":"macros","name":"macros","rfc":85}
+{"key":"patterns","name":"patterns","rfc":85}
+{"key":"syntax","name":"syntax","rfc":85}
+{"key":"attributes","name":"attributes","rfc":86}
+{"key":"proc-macros","name":"proc macros","rfc":86}
+{"key":"syntax","name":"syntax","rfc":87}
+{"key":"trait-object","name":"trait object","rfc":87}
+{"key":"traits","name":"traits","rfc":87}
+{"key":"attributes","name":"attributes","rfc":89}
+{"key":"lint","name":"lint","rfc":89}
+{"key":"syntax","name":"syntax","rfc":90}
+{"key":"expressions","name":"expressions","rfc":92}
+{"key":"syntax","name":"syntax","rfc":92}
+{"key":"fmt","name":"fmt","rfc":93}
+{"key":"compare","name":"compare","rfc":100}
+{"key":"borrowck","name":"borrowck","rfc":107}
+{"key":"control-flow","name":"control flow","rfc":107}
+{"key":"patterns","name":"patterns","rfc":107}
+{"key":"attributes","name":"attributes","rfc":109}
+{"key":"flags","name":"flags","rfc":109}
+{"key":"operator","name":"operator","rfc":111}
+{"key":"traits-libstd","name":"traits libstd","rfc":111}
+{"key":"coercions","name":"coercions","rfc":112}
+{"key":"references","name":"references","rfc":112}
+{"key":"typesystem","name":"typesystem","rfc":112}
+{"key":"borrowck","name":"borrowck","rfc":114}
+{"key":"closures","name":"closures","rfc":114}
+{"key":"typesystem","name":"typesystem","rfc":114}
+{"key":"inference","name":"inference","rfc":115}
+{"key":"typesystem","name":"typesystem","rfc":115}
+{"key":"resolve","name":"resolve","rfc":116}
+{"key":"convention","name":"convention","rfc":123}
+{"key":"sync","name":"sync","rfc":123}
+{"key":"sync","name":"sync","rfc":127}
+{"key":"traits","name":"traits","rfc":127}
+{"key":"typesystem","name":"typesystem","rfc":127}
+{"key":"allocation","name":"allocation","rfc":130}
+{"key":"borrowck","name":"borrowck","rfc":130}
+{"key":"typesystem","name":"typesystem","rfc":130}
+{"key":"flags","name":"flags","rfc":131}
+{"key":"target","name":"target","rfc":131}
+{"key":"resolve","name":"resolve","rfc":132}
+{"key":"syntax","name":"syntax","rfc":132}
+{"key":"constraints","name":"constraints","rfc":135}
+{"key":"traits","name":"traits","rfc":135}
+{"key":"typesystem","name":"typesystem","rfc":135}
+{"key":"privacy","name":"privacy","rfc":136}
+{"key":"typesystem","name":"typesystem","rfc":136}
+{"key":"coercions","name":"coercions","rfc":139}
+{"key":"references","name":"references","rfc":139}
+{"key":"typesystem","name":"typesystem","rfc":139}
+{"key":"governance","name":"governance","rfc":140}
+{"key":"meta","name":"meta","rfc":140}
+{"key":"inference","name":"inference","rfc":141}
+{"key":"lifetimes","name":"lifetimes","rfc":141}
+{"key":"typesystem","name":"typesystem","rfc":141}
+{"key":"borrowck","name":"borrowck","rfc":151}
+{"key":"closures","name":"closures","rfc":151}
+{"key":"typesystem","name":"typesystem","rfc":151}
+{"key":"inherent-impl","name":"inherent impl","rfc":155}
+{"key":"typesystem","name":"typesystem","rfc":155}
+{"key":"control-flow","name":"control flow","rfc":160}
+{"key":"expressions","name":"expressions","rfc":160}
+{"key":"syntax","name":"syntax","rfc":160}
+{"key":"array","name":"array","rfc":164}
+{"key":"patterns","name":"patterns","rfc":164}
+{"key":"slice","name":"slice","rfc":164}
+{"key":"inference","name":"inference","rfc":166}
+{"key":"lifetimes","name":"lifetimes","rfc":166}
+{"key":"typesystem","name":"typesystem","rfc":166}
+{"key":"modules","name":"modules","rfc":168}
+{"key":"syntax","name":"syntax","rfc":168}
+{"key":"modules","name":"modules","rfc":169}
+{"key":"syntax","name":"syntax","rfc":169}
+{"key":"patterns","name":"patterns","rfc":179}
+{"key":"references","name":"references","rfc":179}
+{"key":"syntax","name":"syntax","rfc":179}
+{"key":"expressions","name":"expressions","rfc":184}
+{"key":"tuples","name":"tuples","rfc":184}
+{"key":"meta","name":"meta","rfc":190}
+{"key":"attributes","name":"attributes","rfc":194}
+{"key":"cfg","name":"cfg","rfc":194}
+{"key":"syntax","name":"syntax","rfc":194}
+{"key":"associated-types","name":"associated types","rfc":195}
+{"key":"syntax","name":"syntax","rfc":195}
+{"key":"traits","name":"traits","rfc":195}
+{"key":"patterns","name":"patterns","rfc":198}
+{"key":"ranges","name":"ranges","rfc":198}
+{"key":"slice","name":"slice","rfc":198}
+{"key":"convention","name":"convention","rfc":199}
+{"key":"privacy","name":"privacy","rfc":200}
+{"key":"error-handling","name":"error handling","rfc":201}
+{"key":"macros-libstd","name":"macros libstd","rfc":201}
+{"key":"traits-libstd","name":"traits libstd","rfc":201}
+{"key":"array","name":"array","rfc":202}
+{"key":"patterns","name":"patterns","rfc":202}
+{"key":"slice","name":"slice","rfc":202}
+{"key":"inference","name":"inference","rfc":212}
+{"key":"primitive","name":"primitive","rfc":212}
+{"key":"typesystem","name":"typesystem","rfc":212}
+{"key":"inference","name":"inference","rfc":213}
+{"key":"syntax","name":"syntax","rfc":213}
+{"key":"typesystem","name":"typesystem","rfc":213}
+{"key":"control-flow","name":"control flow","rfc":214}
+{"key":"exhaustiveness","name":"exhaustiveness","rfc":214}
+{"key":"expressions","name":"expressions","rfc":214}
+{"key":"collections","name":"collections","rfc":216}
+{"key":"data-types","name":"data types","rfc":218}
+{"key":"expressions","name":"expressions","rfc":218}
+{"key":"patterns","name":"patterns","rfc":218}
+{"key":"macros-libstd","name":"macros libstd","rfc":221}
+{"key":"panic","name":"panic","rfc":221}
+{"key":"machine","name":"machine","rfc":230}
+{"key":"closures","name":"closures","rfc":231}
+{"key":"syntax","name":"syntax","rfc":231}
+{"key":"meta","name":"meta","rfc":232}
+{"key":"enum","name":"enum","rfc":234}
+{"key":"resolve","name":"resolve","rfc":234}
+{"key":"sum-types","name":"sum types","rfc":234}
+{"key":"collections","name":"collections","rfc":235}
+{"key":"convention","name":"convention","rfc":236}
+{"key":"error-handling","name":"error handling","rfc":236}
+{"key":"panic","name":"panic","rfc":236}
+{"key":"collections","name":"collections","rfc":237}
+{"key":"convention","name":"convention","rfc":237}
+{"key":"iterators","name":"iterators","rfc":237}
+{"key":"convention","name":"convention","rfc":240}
+{"key":"unsafe","name":"unsafe","rfc":240}
+{"key":"coercions","name":"coercions","rfc":241}
+{"key":"typesystem","name":"typesystem","rfc":241}
+{"key":"lifetimes","name":"lifetimes","rfc":242}
+{"key":"syntax","name":"syntax","rfc":242}
+{"key":"traits","name":"traits","rfc":242}
+{"key":"error-handling","name":"error handling","rfc":243}
+{"key":"expressions","name":"expressions","rfc":243}
+{"key":"syntax","name":"syntax","rfc":243}
+{"key":"const","name":"const","rfc":246}
+{"key":"static","name":"static","rfc":246}
+{"key":"collections","name":"collections","rfc":247}
+{"key":"coercions","name":"coercions","rfc":255}
+{"key":"machine","name":"machine","rfc":255}
+{"key":"trait-object","name":"trait object","rfc":255}
+{"key":"allocation","name":"allocation","rfc":256}
+{"key":"machine","name":"machine","rfc":256}
+{"key":"drop","name":"drop","rfc":320}
+{"key":"machine","name":"machine","rfc":320}
+{"key":"typesystem","name":"typesystem","rfc":320}
+{"key":"expressions","name":"expressions","rfc":326}
+{"key":"syntax","name":"syntax","rfc":326}
+{"key":"string","name":"string","rfc":339}
+{"key":"typesystem","name":"typesystem","rfc":339}
+{"key":"data-types","name":"data types","rfc":341}
+{"key":"product-types","name":"product types","rfc":341}
+{"key":"stability","name":"stability","rfc":341}
+{"key":"keyword","name":"keyword","rfc":342}
+{"key":"syntax","name":"syntax","rfc":342}
+{"key":"error-handling","name":"error handling","rfc":351}
+{"key":"convention","name":"convention","rfc":356}
+{"key":"const","name":"const","rfc":362}
+{"key":"machine","name":"machine","rfc":362}
+{"key":"patterns","name":"patterns","rfc":362}
+{"key":"arithmetic","name":"arithmetic","rfc":369}
+{"key":"machine","name":"machine","rfc":379}
+{"key":"parametricity","name":"parametricity","rfc":379}
+{"key":"typesystem","name":"typesystem","rfc":379}
+{"key":"fmt","name":"fmt","rfc":380}
+{"key":"lint","name":"lint","rfc":385}
+{"key":"modules","name":"modules","rfc":385}
+{"key":"resolve","name":"resolve","rfc":385}
+{"key":"higher-rank-polymorphism","name":"higher rank polymorphism","rfc":387}
+{"key":"traits","name":"traits","rfc":387}
+{"key":"typesystem","name":"typesystem","rfc":387}
+{"key":"data-types","name":"data types","rfc":390}
+{"key":"enum","name":"enum","rfc":390}
+{"key":"paths","name":"paths","rfc":390}
+{"key":"cast","name":"cast","rfc":401}
+{"key":"coercions","name":"coercions","rfc":401}
+{"key":"dst","name":"dst","rfc":401}
+{"key":"cargo-command","name":"cargo command","rfc":403}
+{"key":"env","name":"env","rfc":403}
+{"key":"enum","name":"enum","rfc":418}
+{"key":"sum-types","name":"sum types","rfc":418}
+{"key":"syntax","name":"syntax","rfc":418}
+{"key":"syntax","name":"syntax","rfc":438}
+{"key":"operator","name":"operator","rfc":439}
+{"key":"convention","name":"convention","rfc":445}
+{"key":"syntax","name":"syntax","rfc":446}
+{"key":"control-flow","name":"control flow","rfc":450}
+{"key":"syntax","name":"syntax","rfc":450}
+{"key":"tuples","name":"tuples","rfc":450}
+{"key":"inference","name":"inference","rfc":452}
+{"key":"typesystem","name":"typesystem","rfc":452}
+{"key":"macros","name":"macros","rfc":453}
+{"key":"syntax","name":"syntax","rfc":453}
+{"key":"sync","name":"sync","rfc":458}
+{"key":"typesystem","name":"typesystem","rfc":458}
+{"key":"lifetimes","name":"lifetimes","rfc":459}
+{"key":"typesystem","name":"typesystem","rfc":459}
+{"key":"thread-local","name":"thread local","rfc":461}
+{"key":"syntax","name":"syntax","rfc":463}
+{"key":"macros-libstd","name":"macros libstd","rfc":466}
+{"key":"reflection","name":"reflection","rfc":466}
+{"key":"patterns","name":"patterns","rfc":469}
+{"key":"stability","name":"stability","rfc":469}
+{"key":"file","name":"file","rfc":474}
+{"key":"dst","name":"dst","rfc":490}
+{"key":"syntax","name":"syntax","rfc":490}
+{"key":"traits","name":"traits","rfc":490}
+{"key":"ffi","name":"ffi","rfc":494}
+{"key":"array","name":"array","rfc":495}
+{"key":"machine","name":"machine","rfc":495}
+{"key":"patterns","name":"patterns","rfc":495}
+{"key":"attributes","name":"attributes","rfc":501}
+{"key":"prelude","name":"prelude","rfc":501}
+{"key":"prelude","name":"prelude","rfc":503}
+{"key":"fmt","name":"fmt","rfc":504}
+{"key":"convention","name":"convention","rfc":505}
+{"key":"meta","name":"meta","rfc":506}
+{"key":"stability","name":"stability","rfc":507}
+{"key":"versioning","name":"versioning","rfc":507}
+{"key":"collections","name":"collections","rfc":509}
+{"key":"input-output","name":"input output","rfc":517}
+{"key":"platform","name":"platform","rfc":517}
+{"key":"array","name":"array","rfc":520}
+{"key":"expressions","name":"expressions","rfc":520}
+{"key":"patterns","name":"patterns","rfc":520}
+{"key":"impls","name":"impls","rfc":522}
+{"key":"resolve","name":"resolve","rfc":522}
+{"key":"syntax","name":"syntax","rfc":522}
+{"key":"fmt","name":"fmt","rfc":526}
+{"key":"needle","name":"needle","rfc":528}
+{"key":"conversions","name":"conversions","rfc":529}
+{"key":"error-handling","name":"error handling","rfc":529}
+{"key":"net","name":"net","rfc":529}
+{"key":"meta","name":"meta","rfc":531}
+{"key":"resolve","name":"resolve","rfc":532}
+{"key":"syntax","name":"syntax","rfc":532}
+{"key":"array","name":"array","rfc":533}
+{"key":"drop","name":"drop","rfc":533}
+{"key":"expressions","name":"expressions","rfc":533}
+{"key":"attributes","name":"attributes","rfc":534}
+{"key":"derive","name":"derive","rfc":534}
+{"key":"primitive","name":"primitive","rfc":544}
+{"key":"traits","name":"traits","rfc":546}
+{"key":"typesystem","name":"typesystem","rfc":546}
+{"key":"macros","name":"macros","rfc":550}
+{"key":"syntax","name":"syntax","rfc":550}
+{"key":"convention","name":"convention","rfc":556}
+{"key":"raw-pointers","name":"raw pointers","rfc":556}
+{"key":"references","name":"references","rfc":556}
+{"key":"expressions","name":"expressions","rfc":558}
+{"key":"syntax","name":"syntax","rfc":558}
+{"key":"primitive","name":"primitive","rfc":560}
+{"key":"cfg","name":"cfg","rfc":563}
+{"key":"fmt","name":"fmt","rfc":565}
+{"key":"stability","name":"stability","rfc":572}
+{"key":"expressions","name":"expressions","rfc":573}
+{"key":"primitive","name":"primitive","rfc":573}
+{"key":"syntax","name":"syntax","rfc":573}
+{"key":"collections","name":"collections","rfc":574}
+{"key":"ranges","name":"ranges","rfc":574}
+{"key":"input-output","name":"input output","rfc":575}
+{"key":"platform","name":"platform","rfc":575}
+{"key":"input-output","name":"input output","rfc":576}
+{"key":"env","name":"env","rfc":578}
+{"key":"process","name":"process","rfc":579}
+{"key":"collections","name":"collections","rfc":580}
+{"key":"convention","name":"convention","rfc":580}
+{"key":"associated-types","name":"associated types","rfc":587}
+{"key":"closures","name":"closures","rfc":587}
+{"key":"traits-libstd","name":"traits libstd","rfc":587}
+{"key":"dst","name":"dst","rfc":592}
+{"key":"ffi","name":"ffi","rfc":592}
+{"key":"keyword","name":"keyword","rfc":593}
+{"key":"paths","name":"paths","rfc":593}
+{"key":"syntax","name":"syntax","rfc":593}
+{"key":"inference","name":"inference","rfc":599}
+{"key":"lifetimes","name":"lifetimes","rfc":599}
+{"key":"typesystem","name":"typesystem","rfc":599}
+{"key":"expressions","name":"expressions","rfc":601}
+{"key":"keyword","name":"keyword","rfc":601}
+{"key":"syntax","name":"syntax","rfc":601}
+{"key":"discriminant","name":"discriminant","rfc":639}
+{"key":"intrinsic","name":"intrinsic","rfc":639}
+{"key":"debugging","name":"debugging","rfc":640}
+{"key":"traits-libstd","name":"traits libstd","rfc":640}
+{"key":"expressions","name":"expressions","rfc":702}
+{"key":"ranges","name":"ranges","rfc":702}
+{"key":"syntax","name":"syntax","rfc":702}
+{"key":"impls","name":"impls","rfc":735}
+{"key":"inherent-impl","name":"inherent impl","rfc":735}
+{"key":"typesystem","name":"typesystem","rfc":735}
+{"key":"expressions","name":"expressions","rfc":736}
+{"key":"privacy","name":"privacy","rfc":736}
+{"key":"typesystem","name":"typesystem","rfc":736}
+{"key":"drop","name":"drop","rfc":738}
+{"key":"typesystem","name":"typesystem","rfc":738}
+{"key":"variance","name":"variance","rfc":738}
+{"key":"file","name":"file","rfc":739}
+{"key":"drop","name":"drop","rfc":769}
+{"key":"machine","name":"machine","rfc":769}
+{"key":"parametricity","name":"parametricity","rfc":769}
+{"key":"iterators","name":"iterators","rfc":771}
+{"key":"types-libstd","name":"types libstd","rfc":771}
+{"key":"ascription","name":"ascription","rfc":803}
+{"key":"coercions","name":"coercions","rfc":803}
+{"key":"expressions","name":"expressions","rfc":803}
+{"key":"net","name":"net","rfc":807}
+{"key":"expressions","name":"expressions","rfc":809}
+{"key":"placement-new","name":"placement new","rfc":809}
+{"key":"syntax","name":"syntax","rfc":809}
+{"key":"meta","name":"meta","rfc":815}
+{"key":"trait-object","name":"trait object","rfc":817}
+{"key":"traits","name":"traits","rfc":817}
+{"key":"typesystem","name":"typesystem","rfc":817}
+{"key":"collections","name":"collections","rfc":832}
+{"key":"placement-new","name":"placement new","rfc":833}
+{"key":"syntax","name":"syntax","rfc":833}
+{"key":"ffi","name":"ffi","rfc":840}
+{"key":"panic","name":"panic","rfc":840}
+{"key":"const","name":"const","rfc":865}
+{"key":"traits","name":"traits","rfc":865}
+{"key":"macros","name":"macros","rfc":873}
+{"key":"syntax","name":"syntax","rfc":879}
+{"key":"intrinsic","name":"intrinsic","rfc":888}
+{"key":"input-output","name":"input output","rfc":899}
+{"key":"panic","name":"panic","rfc":908}
+{"key":"threads","name":"threads","rfc":909}
+{"key":"const-eval","name":"const eval","rfc":911}
+{"key":"machine","name":"machine","rfc":911}
+{"key":"typesystem","name":"typesystem","rfc":911}
+{"key":"collections","name":"collections","rfc":921}
+{"key":"net","name":"net","rfc":923}
+{"key":"modules","name":"modules","rfc":940}
+{"key":"intrinsic","name":"intrinsic","rfc":948}
+{"key":"machine","name":"machine","rfc":948}
+{"key":"operator","name":"operator","rfc":953}
+{"key":"traits","name":"traits","rfc":953}
+{"key":"closures","name":"closures","rfc":968}
+{"key":"syntax","name":"syntax","rfc":968}
+{"key":"input-output","name":"input output","rfc":978}
+{"key":"slice","name":"slice","rfc":979}
+{"key":"input-output","name":"input output","rfc":980}
+{"key":"coercions","name":"coercions","rfc":982}
+{"key":"dst","name":"dst","rfc":982}
+{"key":"ascription","name":"ascription","rfc":987}
+{"key":"expressions","name":"expressions","rfc":987}
+{"key":"machine","name":"machine","rfc":987}
+{"key":"process","name":"process","rfc":1011}
+{"key":"net","name":"net","rfc":1013}
+{"key":"input-output","name":"input output","rfc":1014}
+{"key":"panic","name":"panic","rfc":1014}
+{"key":"cast","name":"cast","rfc":1019}
+{"key":"trait-coherence","name":"trait coherence","rfc":1023}
+{"key":"traits","name":"traits","rfc":1023}
+{"key":"typesystem","name":"typesystem","rfc":1023}
+{"key":"prelude","name":"prelude","rfc":1030}
+{"key":"traits-libstd","name":"traits libstd","rfc":1030}
+{"key":"time","name":"time","rfc":1040}
+{"key":"file","name":"file","rfc":1044}
+{"key":"net","name":"net","rfc":1047}
+{"key":"time","name":"time","rfc":1047}
+{"key":"file","name":"file","rfc":1048}
+{"key":"platform","name":"platform","rfc":1048}
+{"key":"unix","name":"unix","rfc":1048}
+{"key":"cast","name":"cast","rfc":1052}
+{"key":"expressions","name":"expressions","rfc":1052}
+{"key":"machine","name":"machine","rfc":1052}
+{"key":"error-handling","name":"error handling","rfc":1057}
+{"key":"sync","name":"sync","rfc":1057}
+{"key":"slice","name":"slice","rfc":1058}
+{"key":"machine","name":"machine","rfc":1066}
+{"key":"typesystem","name":"typesystem","rfc":1066}
+{"key":"unsafe","name":"unsafe","rfc":1066}
+{"key":"governance","name":"governance","rfc":1068}
+{"key":"attributes","name":"attributes","rfc":1096}
+{"key":"const-eval","name":"const eval","rfc":1096}
+{"key":"static","name":"static","rfc":1096}
+{"key":"slice","name":"slice","rfc":1102}
+{"key":"stability","name":"stability","rfc":1105}
+{"key":"versioning","name":"versioning","rfc":1105}
+{"key":"error-handling","name":"error handling","rfc":1119}
+{"key":"panic","name":"panic","rfc":1119}
+{"key":"stability","name":"stability","rfc":1122}
+{"key":"versioning","name":"versioning","rfc":1122}
+{"key":"slice","name":"slice","rfc":1123}
+{"key":"hint","name":"hint","rfc":1131}
+{"key":"intrinsic","name":"intrinsic","rfc":1131}
+{"key":"optimization","name":"optimization","rfc":1131}
+{"key":"raw-pointers","name":"raw pointers","rfc":1135}
+{"key":"slice","name":"slice","rfc":1152}
+{"key":"trait-object","name":"trait object","rfc":1156}
+{"key":"traits","name":"traits","rfc":1156}
+{"key":"net","name":"net","rfc":1174}
+{"key":"allocation","name":"allocation","rfc":1183}
+{"key":"attributes","name":"attributes","rfc":1183}
+{"key":"no-std","name":"no std","rfc":1184}
+{"key":"ir","name":"ir","rfc":1191}
+{"key":"ranges","name":"ranges","rfc":1192}
+{"key":"syntax","name":"syntax","rfc":1192}
+{"key":"lint","name":"lint","rfc":1193}
+{"key":"stability","name":"stability","rfc":1193}
+{"key":"collections","name":"collections","rfc":1194}
+{"key":"intrinsic","name":"intrinsic","rfc":1199}
+{"key":"repr","name":"repr","rfc":1199}
+{"key":"simd","name":"simd","rfc":1199}
+{"key":"install","name":"install","rfc":1200}
+{"key":"asm","name":"asm","rfc":1201}
+{"key":"machine","name":"machine","rfc":1201}
+{"key":"typesystem","name":"typesystem","rfc":1201}
+{"key":"macros","name":"macros","rfc":1209}
+{"key":"syntax","name":"syntax","rfc":1209}
+{"key":"parametricity","name":"parametricity","rfc":1210}
+{"key":"specialization","name":"specialization","rfc":1210}
+{"key":"typesystem","name":"typesystem","rfc":1210}
+{"key":"borrowck","name":"borrowck","rfc":1211}
+{"key":"ir","name":"ir","rfc":1211}
+{"key":"platform","name":"platform","rfc":1212}
+{"key":"associated-types","name":"associated types","rfc":1214}
+{"key":"lifetimes","name":"lifetimes","rfc":1214}
+{"key":"typesystem","name":"typesystem","rfc":1214}
+{"key":"typesystem","name":"typesystem","rfc":1216}
+{"key":"uninhabited","name":"uninhabited","rfc":1216}
+{"key":"modules","name":"modules","rfc":1219}
+{"key":"paths","name":"paths","rfc":1219}
+{"key":"resolve","name":"resolve","rfc":1219}
+{"key":"governance","name":"governance","rfc":1224}
+{"key":"meta","name":"meta","rfc":1224}
+{"key":"expressions","name":"expressions","rfc":1228}
+{"key":"placement-new","name":"placement new","rfc":1228}
+{"key":"syntax","name":"syntax","rfc":1228}
+{"key":"const-eval","name":"const eval","rfc":1229}
+{"key":"lint","name":"lint","rfc":1229}
+{"key":"coercions","name":"coercions","rfc":1234}
+{"key":"drop","name":"drop","rfc":1234}
+{"key":"typesystem","name":"typesystem","rfc":1234}
+{"key":"dependencies","name":"dependencies","rfc":1241}
+{"key":"versioning","name":"versioning","rfc":1241}
+{"key":"governance","name":"governance","rfc":1242}
+{"key":"const-eval","name":"const eval","rfc":1245}
+{"key":"unsafe","name":"unsafe","rfc":1245}
+{"key":"file","name":"file","rfc":1252}
+{"key":"platform","name":"platform","rfc":1252}
+{"key":"collections","name":"collections","rfc":1257}
+{"key":"main","name":"main","rfc":1260}
+{"key":"modules","name":"modules","rfc":1260}
+{"key":"attributes","name":"attributes","rfc":1270}
+{"key":"lint","name":"lint","rfc":1270}
+{"key":"time","name":"time","rfc":1288}
+{"key":"types-libstd","name":"types libstd","rfc":1288}
+{"key":"libc","name":"libc","rfc":1291}
+{"key":"nursery","name":"nursery","rfc":1291}
+{"key":"incremental","name":"incremental","rfc":1298}
+{"key":"intrinsic","name":"intrinsic","rfc":1300}
+{"key":"machine","name":"machine","rfc":1300}
+{"key":"collections","name":"collections","rfc":1307}
+{"key":"platform","name":"platform","rfc":1307}
+{"key":"language-server","name":"language server","rfc":1317}
+{"key":"placement-new","name":"placement new","rfc":1319}
+{"key":"syntax","name":"syntax","rfc":1319}
+{"key":"ranges","name":"ranges","rfc":1320}
+{"key":"panic","name":"panic","rfc":1323}
+{"key":"traits-libstd","name":"traits libstd","rfc":1323}
+{"key":"drop","name":"drop","rfc":1327}
+{"key":"parametricity","name":"parametricity","rfc":1327}
+{"key":"typesystem","name":"typesystem","rfc":1327}
+{"key":"panic","name":"panic","rfc":1328}
+{"key":"meta","name":"meta","rfc":1329}
+{"key":"syntax","name":"syntax","rfc":1331}
+{"key":"alignment","name":"alignment","rfc":1358}
+{"key":"data-types","name":"data types","rfc":1358}
+{"key":"machine","name":"machine","rfc":1358}
+{"key":"platform","name":"platform","rfc":1359}
+{"key":"process","name":"process","rfc":1359}
+{"key":"unix","name":"unix","rfc":1359}
+{"key":"dependencies","name":"dependencies","rfc":1361}
+{"key":"target","name":"target","rfc":1361}
+{"key":"macros","name":"macros","rfc":1384}
+{"key":"syntax","name":"syntax","rfc":1384}
+{"key":"allocation","name":"allocation","rfc":1398}
+{"key":"machine","name":"machine","rfc":1398}
+{"key":"traits-libstd","name":"traits libstd","rfc":1398}
+{"key":"data-types","name":"data types","rfc":1399}
+{"key":"machine","name":"machine","rfc":1399}
+{"key":"packed","name":"packed","rfc":1399}
+{"key":"borrowck","name":"borrowck","rfc":1414}
+{"key":"const-eval","name":"const eval","rfc":1414}
+{"key":"machine","name":"machine","rfc":1414}
+{"key":"machine","name":"machine","rfc":1415}
+{"key":"repr","name":"repr","rfc":1415}
+{"key":"slice","name":"slice","rfc":1419}
+{"key":"paths","name":"paths","rfc":1422}
+{"key":"privacy","name":"privacy","rfc":1422}
+{"key":"attributes","name":"attributes","rfc":1423}
+{"key":"lint","name":"lint","rfc":1423}
+{"key":"collections","name":"collections","rfc":1432}
+{"key":"ranges","name":"ranges","rfc":1434}
+{"key":"const-eval","name":"const eval","rfc":1440}
+{"key":"drop","name":"drop","rfc":1440}
+{"key":"static","name":"static","rfc":1440}
+{"key":"intrinsic","name":"intrinsic","rfc":1443}
+{"key":"sync","name":"sync","rfc":1443}
+{"key":"sync-atomics","name":"sync atomics","rfc":1443}
+{"key":"machine","name":"machine","rfc":1444}
+{"key":"syntax","name":"syntax","rfc":1444}
+{"key":"typesystem","name":"typesystem","rfc":1444}
+{"key":"const","name":"const","rfc":1445}
+{"key":"const-eval","name":"const eval","rfc":1445}
+{"key":"patterns","name":"patterns","rfc":1445}
+{"key":"impls-libstd","name":"impls libstd","rfc":1461}
+{"key":"net","name":"net","rfc":1461}
+{"key":"macros","name":"macros","rfc":1462}
+{"key":"syntax","name":"syntax","rfc":1462}
+{"key":"raw-pointers","name":"raw pointers","rfc":1467}
+{"key":"volatile","name":"volatile","rfc":1467}
+{"key":"net","name":"net","rfc":1479}
+{"key":"platform","name":"platform","rfc":1479}
+{"key":"types-libstd","name":"types libstd","rfc":1479}
+{"key":"data-types","name":"data types","rfc":1492}
+{"key":"patterns","name":"patterns","rfc":1492}
+{"key":"slice","name":"slice","rfc":1492}
+{"key":"macros","name":"macros","rfc":1494}
+{"key":"syntax","name":"syntax","rfc":1494}
+{"key":"net","name":"net","rfc":1498}
+{"key":"primitive","name":"primitive","rfc":1504}
+{"key":"expressions","name":"expressions","rfc":1506}
+{"key":"patterns","name":"patterns","rfc":1506}
+{"key":"syntax","name":"syntax","rfc":1506}
+{"key":"crate-type","name":"crate type","rfc":1510}
+{"key":"flags","name":"flags","rfc":1510}
+{"key":"linkage","name":"linkage","rfc":1510}
+{"key":"attributes","name":"attributes","rfc":1513}
+{"key":"flags","name":"flags","rfc":1513}
+{"key":"panic","name":"panic","rfc":1513}
+{"key":"convention","name":"convention","rfc":1521}
+{"key":"references","name":"references","rfc":1521}
+{"key":"traits-libstd","name":"traits libstd","rfc":1521}
+{"key":"syntax","name":"syntax","rfc":1522}
+{"key":"traits","name":"traits","rfc":1522}
+{"key":"typesystem","name":"typesystem","rfc":1522}
+{"key":"workspaces","name":"workspaces","rfc":1525}
+{"key":"libc","name":"libc","rfc":1529}
+{"key":"arithmetic","name":"arithmetic","rfc":1535}
+{"key":"machine","name":"machine","rfc":1535}
+{"key":"conversions","name":"conversions","rfc":1542}
+{"key":"traits-libstd","name":"traits libstd","rfc":1542}
+{"key":"sync","name":"sync","rfc":1543}
+{"key":"sync-atomics","name":"sync atomics","rfc":1543}
+{"key":"target","name":"target","rfc":1543}
+{"key":"asm","name":"asm","rfc":1548}
+{"key":"macros-libstd","name":"macros libstd","rfc":1548}
+{"key":"collections","name":"collections","rfc":1552}
+{"key":"closures","name":"closures","rfc":1558}
+{"key":"coercions","name":"coercions","rfc":1558}
+{"key":"expressions","name":"expressions","rfc":1558}
+{"key":"attributes","name":"attributes","rfc":1559}
+{"key":"syntax","name":"syntax","rfc":1559}
+{"key":"modules","name":"modules","rfc":1560}
+{"key":"privacy","name":"privacy","rfc":1560}
+{"key":"resolve","name":"resolve","rfc":1560}
+{"key":"macros","name":"macros","rfc":1561}
+{"key":"modules","name":"modules","rfc":1561}
+{"key":"resolve","name":"resolve","rfc":1561}
+{"key":"attributes","name":"attributes","rfc":1566}
+{"key":"macros","name":"macros","rfc":1566}
+{"key":"proc-macros","name":"proc macros","rfc":1566}
+{"key":"meta","name":"meta","rfc":1569}
+{"key":"convention","name":"convention","rfc":1574}
+{"key":"macros","name":"macros","rfc":1576}
+{"key":"syntax","name":"syntax","rfc":1576}
+{"key":"iterators","name":"iterators","rfc":1581}
+{"key":"specialization","name":"specialization","rfc":1581}
+{"key":"traits-libstd","name":"traits libstd","rfc":1581}
+{"key":"macros","name":"macros","rfc":1584}
+{"key":"syntax","name":"syntax","rfc":1584}
+{"key":"best-practices","name":"best practices","rfc":1589}
+{"key":"governance","name":"governance","rfc":1589}
+{"key":"macros","name":"macros","rfc":1590}
+{"key":"syntax","name":"syntax","rfc":1590}
+{"key":"machine","name":"machine","rfc":1592}
+{"key":"repr","name":"repr","rfc":1592}
+{"key":"typesystem","name":"typesystem","rfc":1592}
+{"key":"associated-types","name":"associated types","rfc":1598}
+{"key":"syntax","name":"syntax","rfc":1598}
+{"key":"traits","name":"traits","rfc":1598}
+{"key":"specialization","name":"specialization","rfc":1599}
+{"key":"typesystem","name":"typesystem","rfc":1599}
+{"key":"formatting","name":"formatting","rfc":1607}
+{"key":"governance","name":"governance","rfc":1607}
+{"key":"meta","name":"meta","rfc":1607}
+{"key":"fmt","name":"fmt","rfc":1618}
+{"key":"macros-libstd","name":"macros libstd","rfc":1618}
+{"key":"nursery","name":"nursery","rfc":1620}
+{"key":"regex","name":"regex","rfc":1620}
+{"key":"const","name":"const","rfc":1623}
+{"key":"inference","name":"inference","rfc":1623}
+{"key":"typesystem","name":"typesystem","rfc":1623}
+{"key":"control-flow","name":"control flow","rfc":1624}
+{"key":"expressions","name":"expressions","rfc":1624}
+{"key":"syntax","name":"syntax","rfc":1624}
+{"key":"governance","name":"governance","rfc":1636}
+{"key":"meta","name":"meta","rfc":1636}
+{"key":"time","name":"time","rfc":1640}
+{"key":"governance","name":"governance","rfc":1643}
+{"key":"machine","name":"machine","rfc":1643}
+{"key":"unsafe","name":"unsafe","rfc":1643}
+{"key":"diagnostics","name":"diagnostics","rfc":1644}
+{"key":"syntax","name":"syntax","rfc":1647}
+{"key":"traits","name":"traits","rfc":1647}
+{"key":"sync","name":"sync","rfc":1649}
+{"key":"sync-atomics","name":"sync atomics","rfc":1649}
+{"key":"cell","name":"cell","rfc":1651}
+{"key":"machine","name":"machine","rfc":1651}
+{"key":"assertions","name":"assertions","rfc":1653}
+{"key":"panic","name":"panic","rfc":1653}
+{"key":"test","name":"test","rfc":1653}
+{"key":"cell","name":"cell","rfc":1660}
+{"key":"inherent-impl","name":"inherent impl","rfc":1660}
+{"key":"drop","name":"drop","rfc":1663}
+{"key":"unions","name":"unions","rfc":1663}
+{"key":"attributes","name":"attributes","rfc":1665}
+{"key":"linkage","name":"linkage","rfc":1665}
+{"key":"platform","name":"platform","rfc":1665}
+{"key":"impls-libstd","name":"impls libstd","rfc":1679}
+{"key":"inherent-impl","name":"inherent impl","rfc":1679}
+{"key":"slice","name":"slice","rfc":1679}
+{"key":"macros","name":"macros","rfc":1681}
+{"key":"proc-macros","name":"proc macros","rfc":1681}
+{"key":"expressions","name":"expressions","rfc":1682}
+{"key":"syntax","name":"syntax","rfc":1682}
+{"key":"governance","name":"governance","rfc":1683}
+{"key":"syntax","name":"syntax","rfc":1685}
+{"key":"diagnostics","name":"diagnostics","rfc":1695}
+{"key":"macros-libstd","name":"macros libstd","rfc":1695}
+{"key":"data-types","name":"data types","rfc":1696}
+{"key":"machine","name":"machine","rfc":1696}
+{"key":"repr","name":"repr","rfc":1696}
+{"key":"attributes","name":"attributes","rfc":1717}
+{"key":"linkage","name":"linkage","rfc":1717}
+{"key":"borrowck","name":"borrowck","rfc":1720}
+{"key":"cfg","name":"cfg","rfc":1721}
+{"key":"linkage","name":"linkage","rfc":1721}
+{"key":"iterators","name":"iterators","rfc":1724}
+{"key":"raw-pointers","name":"raw pointers","rfc":1725}
+{"key":"meta","name":"meta","rfc":1728}
+{"key":"roadmap","name":"roadmap","rfc":1728}
+{"key":"web-presence","name":"web presence","rfc":1728}
+{"key":"syntax","name":"syntax","rfc":1733}
+{"key":"traits","name":"traits","rfc":1733}
+{"key":"typesystem","name":"typesystem","rfc":1733}
+{"key":"data-types","name":"data types","rfc":1758}
+{"key":"machine","name":"machine","rfc":1758}
+{"key":"repr","name":"repr","rfc":1758}
+{"key":"roadmap","name":"roadmap","rfc":1774}
+{"key":"cell","name":"cell","rfc":1789}
+{"key":"conversions","name":"conversions","rfc":1789}
+{"key":"machine","name":"machine","rfc":1789}
+{"key":"meta","name":"meta","rfc":1810}
+{"key":"const","name":"const","rfc":1817}
+{"key":"const-eval","name":"const eval","rfc":1817}
+{"key":"drop","name":"drop","rfc":1817}
+{"key":"ranking","name":"ranking","rfc":1824}
+{"key":"web-presence","name":"web presence","rfc":1826}
+{"key":"teaching","name":"teaching","rfc":1828}
+{"key":"collections","name":"collections","rfc":1845}
+{"key":"dst","name":"dst","rfc":1845}
+{"key":"slice","name":"slice","rfc":1845}
+{"key":"parametricity","name":"parametricity","rfc":1849}
+{"key":"reflection","name":"reflection","rfc":1849}
+{"key":"typesystem","name":"typesystem","rfc":1849}
+{"key":"drop","name":"drop","rfc":1857}
+{"key":"machine","name":"machine","rfc":1857}
+{"key":"error-handling","name":"error handling","rfc":1859}
+{"key":"impls-libstd","name":"impls libstd","rfc":1859}
+{"key":"data-types","name":"data types","rfc":1860}
+{"key":"drop","name":"drop","rfc":1860}
+{"key":"machine","name":"machine","rfc":1860}
+{"key":"dst","name":"dst","rfc":1861}
+{"key":"repr","name":"repr","rfc":1861}
+{"key":"typesystem","name":"typesystem","rfc":1861}
+{"key":"cfg","name":"cfg","rfc":1868}
+{"key":"input-output","name":"input output","rfc":1869}
+{"key":"macros-libstd","name":"macros libstd","rfc":1869}
+{"key":"dst","name":"dst","rfc":1909}
+{"key":"typesystem","name":"typesystem","rfc":1909}
+{"key":"control-flow","name":"control flow","rfc":1925}
+{"key":"patterns","name":"patterns","rfc":1925}
+{"key":"syntax","name":"syntax","rfc":1925}
+{"key":"error-handling","name":"error handling","rfc":1937}
+{"key":"expressions","name":"expressions","rfc":1937}
+{"key":"syntax","name":"syntax","rfc":1937}
+{"key":"attributes","name":"attributes","rfc":1940}
+{"key":"lint","name":"lint","rfc":1940}
+{"key":"intra-links","name":"intra links","rfc":1946}
+{"key":"impl-trait","name":"impl trait","rfc":1951}
+{"key":"syntax","name":"syntax","rfc":1951}
+{"key":"traits","name":"traits","rfc":1951}
+{"key":"inherent-impl","name":"inherent impl","rfc":1966}
+{"key":"raw-pointers","name":"raw pointers","rfc":1966}
+{"key":"unsafe","name":"unsafe","rfc":1966}
+{"key":"dependencies","name":"dependencies","rfc":1969}
+{"key":"allocation","name":"allocation","rfc":1974}
+{"key":"attributes","name":"attributes","rfc":1974}
+{"key":"impls-libstd","name":"impls libstd","rfc":1974}
+{"key":"dependencies","name":"dependencies","rfc":1977}
+{"key":"meta","name":"meta","rfc":1981}
+{"key":"nursery","name":"nursery","rfc":1983}
+{"key":"web-presence","name":"web presence","rfc":1985}
+{"key":"attributes","name":"attributes","rfc":1990}
+{"key":"const-eval","name":"const eval","rfc":2000}
+{"key":"const-generics","name":"const generics","rfc":2000}
+{"key":"dependent-types","name":"dependent types","rfc":2000}
+{"key":"control-flow","name":"control flow","rfc":2005}
+{"key":"patterns","name":"patterns","rfc":2005}
+{"key":"typesystem","name":"typesystem","rfc":2005}
+{"key":"data-types","name":"data types","rfc":2008}
+{"key":"privacy","name":"privacy","rfc":2008}
+{"key":"typesystem","name":"typesystem","rfc":2008}
+{"key":"assertions","name":"assertions","rfc":2011}
+{"key":"macros-libstd","name":"macros libstd","rfc":2011}
+{"key":"panic","name":"panic","rfc":2011}
+{"key":"borrowck","name":"borrowck","rfc":2025}
+{"key":"expressions","name":"expressions","rfc":2025}
+{"key":"method-call","name":"method call","rfc":2025}
+{"key":"trait-object","name":"trait object","rfc":2027}
+{"key":"traits","name":"traits","rfc":2027}
+{"key":"typesystem","name":"typesystem","rfc":2027}
+{"key":"control-flow","name":"control flow","rfc":2033}
+{"key":"expressions","name":"expressions","rfc":2033}
+{"key":"generators","name":"generators","rfc":2033}
+{"key":"alignment","name":"alignment","rfc":2043}
+{"key":"intrinsic","name":"intrinsic","rfc":2043}
+{"key":"meta","name":"meta","rfc":2044}
+{"key":"attributes","name":"attributes","rfc":2045}
+{"key":"cfg","name":"cfg","rfc":2045}
+{"key":"target","name":"target","rfc":2045}
+{"key":"control-flow","name":"control flow","rfc":2046}
+{"key":"expressions","name":"expressions","rfc":2046}
+{"key":"syntax","name":"syntax","rfc":2046}
+{"key":"meta","name":"meta","rfc":2047}
+{"key":"stability","name":"stability","rfc":2052}
+{"key":"traits","name":"traits","rfc":2056}
+{"key":"typesystem","name":"typesystem","rfc":2056}
+{"key":"cell","name":"cell","rfc":2057}
+{"key":"meta","name":"meta","rfc":2059}
+{"key":"attributes","name":"attributes","rfc":2070}
+{"key":"no-std","name":"no std","rfc":2070}
+{"key":"panic","name":"panic","rfc":2070}
+{"key":"impl-trait","name":"impl trait","rfc":2071}
+{"key":"inference","name":"inference","rfc":2071}
+{"key":"syntax","name":"syntax","rfc":2071}
+{"key":"meta","name":"meta","rfc":2075}
+{"key":"control-flow","name":"control flow","rfc":2086}
+{"key":"exhaustiveness","name":"exhaustiveness","rfc":2086}
+{"key":"patterns","name":"patterns","rfc":2086}
+{"key":"inference","name":"inference","rfc":2089}
+{"key":"traits","name":"traits","rfc":2089}
+{"key":"typesystem","name":"typesystem","rfc":2089}
+{"key":"attributes","name":"attributes","rfc":2091}
+{"key":"debugging","name":"debugging","rfc":2091}
+{"key":"panic","name":"panic","rfc":2091}
+{"key":"borrowck","name":"borrowck","rfc":2093}
+{"key":"inference","name":"inference","rfc":2093}
+{"key":"typesystem","name":"typesystem","rfc":2093}
+{"key":"borrowck","name":"borrowck","rfc":2094}
+{"key":"control-flow","name":"control flow","rfc":2094}
+{"key":"machine","name":"machine","rfc":2094}
+{"key":"data-types","name":"data types","rfc":2102}
+{"key":"ffi","name":"ffi","rfc":2102}
+{"key":"syntax","name":"syntax","rfc":2102}
+{"key":"keyword","name":"keyword","rfc":2113}
+{"key":"syntax","name":"syntax","rfc":2113}
+{"key":"trait-object","name":"trait object","rfc":2113}
+{"key":"lifetimes","name":"lifetimes","rfc":2115}
+{"key":"typesystem","name":"typesystem","rfc":2115}
+{"key":"allocation","name":"allocation","rfc":2116}
+{"key":"collections","name":"collections","rfc":2116}
+{"key":"modules","name":"modules","rfc":2126}
+{"key":"resolve","name":"resolve","rfc":2126}
+{"key":"resolve","name":"resolve","rfc":2128}
+{"key":"syntax","name":"syntax","rfc":2128}
+{"key":"closures","name":"closures","rfc":2132}
+{"key":"traits-libstd","name":"traits libstd","rfc":2132}
+{"key":"typesystem","name":"typesystem","rfc":2132}
+{"key":"array","name":"array","rfc":2133}
+{"key":"product-types","name":"product types","rfc":2133}
+{"key":"traits-libstd","name":"traits libstd","rfc":2133}
+{"key":"ffi","name":"ffi","rfc":2137}
+{"key":"syntax","name":"syntax","rfc":2137}
+{"key":"typesystem","name":"typesystem","rfc":2137}
+{"key":"registry","name":"registry","rfc":2141}
+{"key":"privacy","name":"privacy","rfc":2145}
+{"key":"typesystem","name":"typesystem","rfc":2145}
+{"key":"resolve","name":"resolve","rfc":2151}
+{"key":"syntax","name":"syntax","rfc":2151}
+{"key":"resolve","name":"resolve","rfc":2166}
+{"key":"syntax","name":"syntax","rfc":2166}
+{"key":"arithmetic","name":"arithmetic","rfc":2169}
+{"key":"expressions","name":"expressions","rfc":2175}
+{"key":"patterns","name":"patterns","rfc":2175}
+{"key":"syntax","name":"syntax","rfc":2175}
+{"key":"data-types","name":"data types","rfc":2195}
+{"key":"ffi","name":"ffi","rfc":2195}
+{"key":"machine","name":"machine","rfc":2195}
+{"key":"build-scripts","name":"build scripts","rfc":2196}
+{"key":"array","name":"array","rfc":2203}
+{"key":"const-eval","name":"const eval","rfc":2203}
+{"key":"expressions","name":"expressions","rfc":2203}
+{"key":"debugging","name":"debugging","rfc":2226}
+{"key":"primitive","name":"primitive","rfc":2226}
+{"key":"borrowck","name":"borrowck","rfc":2229}
+{"key":"closures","name":"closures","rfc":2229}
+{"key":"expressions","name":"expressions","rfc":2229}
+{"key":"error-handling","name":"error handling","rfc":2230}
+{"key":"traits-libstd","name":"traits libstd","rfc":2230}
+{"key":"libc","name":"libc","rfc":2235}
+{"key":"traits","name":"traits","rfc":2235}
+{"key":"traits-libstd","name":"traits libstd","rfc":2235}
+{"key":"impl-trait","name":"impl trait","rfc":2250}
+{"key":"syntax","name":"syntax","rfc":2250}
+{"key":"machine","name":"machine","rfc":2271}
+{"key":"repr","name":"repr","rfc":2271}
+{"key":"dependencies","name":"dependencies","rfc":2282}
+{"key":"profile","name":"profile","rfc":2282}
+{"key":"convention","name":"convention","rfc":2286}
+{"key":"syntax","name":"syntax","rfc":2289}
+{"key":"traits","name":"traits","rfc":2289}
+{"key":"typesystem","name":"typesystem","rfc":2289}
+{"key":"control-flow","name":"control flow","rfc":2294}
+{"key":"expressions","name":"expressions","rfc":2294}
+{"key":"syntax","name":"syntax","rfc":2294}
+{"key":"needle","name":"needle","rfc":2295}
+{"key":"macros","name":"macros","rfc":2298}
+{"key":"syntax","name":"syntax","rfc":2298}
+{"key":"meta","name":"meta","rfc":2299}
+{"key":"data-types","name":"data types","rfc":2300}
+{"key":"resolve","name":"resolve","rfc":2300}
+{"key":"syntax","name":"syntax","rfc":2300}
+{"key":"expressions","name":"expressions","rfc":2302}
+{"key":"patterns","name":"patterns","rfc":2302}
+{"key":"resolve","name":"resolve","rfc":2302}
+{"key":"conversions","name":"conversions","rfc":2306}
+{"key":"types-libstd","name":"types libstd","rfc":2307}
+{"key":"roadmap","name":"roadmap","rfc":2314}
+{"key":"traits","name":"traits","rfc":2316}
+{"key":"typesystem","name":"typesystem","rfc":2316}
+{"key":"unsafe","name":"unsafe","rfc":2316}
+{"key":"attributes","name":"attributes","rfc":2318}
+{"key":"test","name":"test","rfc":2318}
+{"key":"attributes","name":"attributes","rfc":2325}
+{"key":"cfg","name":"cfg","rfc":2325}
+{"key":"simd","name":"simd","rfc":2325}
+{"key":"meta","name":"meta","rfc":2333}
+{"key":"paths","name":"paths","rfc":2338}
+{"key":"resolve","name":"resolve","rfc":2338}
+{"key":"typesystem","name":"typesystem","rfc":2338}
+{"key":"const-eval","name":"const eval","rfc":2341}
+{"key":"machine","name":"machine","rfc":2341}
+{"key":"const-eval","name":"const eval","rfc":2342}
+{"key":"control-flow","name":"control flow","rfc":2342}
+{"key":"machine","name":"machine","rfc":2342}
+{"key":"const-eval","name":"const eval","rfc":2344}
+{"key":"control-flow","name":"control flow","rfc":2344}
+{"key":"machine","name":"machine","rfc":2344}
+{"key":"const-eval","name":"const eval","rfc":2345}
+{"key":"machine","name":"machine","rfc":2345}
+{"key":"panic","name":"panic","rfc":2345}
+{"key":"pinning","name":"pinning","rfc":2349}
+{"key":"types-libstd","name":"types libstd","rfc":2349}
+{"key":"iterators","name":"iterators","rfc":2351}
+{"key":"traits-libstd","name":"traits libstd","rfc":2351}
+{"key":"patterns","name":"patterns","rfc":2359}
+{"key":"slice","name":"slice","rfc":2359}
+{"key":"syntax","name":"syntax","rfc":2359}
+{"key":"hint","name":"hint","rfc":2360}
+{"key":"profiling","name":"profiling","rfc":2360}
+{"key":"debugging","name":"debugging","rfc":2361}
+{"key":"macros-libstd","name":"macros libstd","rfc":2361}
+{"key":"discriminant","name":"discriminant","rfc":2363}
+{"key":"enum","name":"enum","rfc":2363}
+{"key":"repr","name":"repr","rfc":2363}
+{"key":"attributes","name":"attributes","rfc":2386}
+{"key":"ffi","name":"ffi","rfc":2386}
+{"key":"linkage","name":"linkage","rfc":2386}
+{"key":"expressions","name":"expressions","rfc":2387}
+{"key":"placement-new","name":"placement new","rfc":2387}
+{"key":"syntax","name":"syntax","rfc":2387}
+{"key":"error-handling","name":"error handling","rfc":2388}
+{"key":"keyword","name":"keyword","rfc":2388}
+{"key":"syntax","name":"syntax","rfc":2388}
+{"key":"formatting","name":"formatting","rfc":2389}
+{"key":"async-await","name":"async await","rfc":2394}
+{"key":"effects","name":"effects","rfc":2394}
+{"key":"syntax","name":"syntax","rfc":2394}
+{"key":"effects","name":"effects","rfc":2396}
+{"key":"target-feature","name":"target feature","rfc":2396}
+{"key":"typesystem","name":"typesystem","rfc":2396}
+{"key":"attributes","name":"attributes","rfc":2397}
+{"key":"diagnostics","name":"diagnostics","rfc":2397}
+{"key":"stability","name":"stability","rfc":2405}
+{"key":"attributes","name":"attributes","rfc":2412}
+{"key":"optimization","name":"optimization","rfc":2412}
+{"key":"keyword","name":"keyword","rfc":2420}
+{"key":"syntax","name":"syntax","rfc":2420}
+{"key":"keyword","name":"keyword","rfc":2421}
+{"key":"syntax","name":"syntax","rfc":2421}
+{"key":"meta","name":"meta","rfc":2432}
+{"key":"formatting","name":"formatting","rfc":2437}
+{"key":"lint","name":"lint","rfc":2438}
+{"key":"primitive","name":"primitive","rfc":2438}
+{"key":"trait-coherence","name":"trait coherence","rfc":2451}
+{"key":"traits","name":"traits","rfc":2451}
+{"key":"typesystem","name":"typesystem","rfc":2451}
+{"key":"non-ascii-idents","name":"non ascii idents","rfc":2457}
+{"key":"syntax","name":"syntax","rfc":2457}
+{"key":"lint","name":"lint","rfc":2471}
+{"key":"test","name":"test","rfc":2471}
+{"key":"lint","name":"lint","rfc":2476}
+{"key":"syntax","name":"syntax","rfc":2478}
+{"key":"versioning","name":"versioning","rfc":2495}
+{"key":"control-flow","name":"control flow","rfc":2497}
+{"key":"syntax","name":"syntax","rfc":2497}
+{"key":"needle","name":"needle","rfc":2500}
+{"key":"traits-libstd","name":"traits libstd","rfc":2500}
+{"key":"types-libstd","name":"types libstd","rfc":2500}
+{"key":"error-handling","name":"error handling","rfc":2504}
+{"key":"traits-libstd","name":"traits libstd","rfc":2504}
+{"key":"macros-libstd","name":"macros libstd","rfc":2509}
+{"key":"drop","name":"drop","rfc":2510}
+{"key":"typesystem","name":"typesystem","rfc":2510}
+{"key":"data-types","name":"data types","rfc":2514}
+{"key":"drop","name":"drop","rfc":2514}
+{"key":"expressions","name":"expressions","rfc":2514}
+{"key":"impl-trait","name":"impl trait","rfc":2515}
+{"key":"syntax","name":"syntax","rfc":2515}
+{"key":"traits","name":"traits","rfc":2515}
+{"key":"cfg","name":"cfg","rfc":2523}
+{"key":"paths","name":"paths","rfc":2523}
+{"key":"versioning","name":"versioning","rfc":2523}
+{"key":"const","name":"const","rfc":2526}
+{"key":"syntax","name":"syntax","rfc":2526}
+{"key":"expressions","name":"expressions","rfc":2528}
+{"key":"typesystem","name":"typesystem","rfc":2528}
+{"key":"update-syntax","name":"update syntax","rfc":2528}
+{"key":"patterns","name":"patterns","rfc":2530}
+{"key":"syntax","name":"syntax","rfc":2530}
+{"key":"associated-types","name":"associated types","rfc":2532}
+{"key":"defaults","name":"defaults","rfc":2532}
+{"key":"impls","name":"impls","rfc":2532}
+{"key":"patterns","name":"patterns","rfc":2535}
+{"key":"syntax","name":"syntax","rfc":2535}
+{"key":"typesystem","name":"typesystem","rfc":2535}
+{"key":"attributes","name":"attributes","rfc":2539}
+{"key":"cfg","name":"cfg","rfc":2539}
+{"key":"meta","name":"meta","rfc":2561}
+{"key":"attributes","name":"attributes","rfc":2565}
+{"key":"syntax","name":"syntax","rfc":2565}
+{"key":"collections","name":"collections","rfc":2570}
+{"key":"types-libstd","name":"types libstd","rfc":2570}
+{"key":"ffi","name":"ffi","rfc":2574}
+{"key":"simd","name":"simd","rfc":2574}
+{"key":"typesystem","name":"typesystem","rfc":2574}
+{"key":"dst","name":"dst","rfc":2580}
+{"key":"repr","name":"repr","rfc":2580}
+{"key":"trait-object","name":"trait object","rfc":2580}
+{"key":"machine","name":"machine","rfc":2582}
+{"key":"typesystem","name":"typesystem","rfc":2582}
+{"key":"unsafe","name":"unsafe","rfc":2582}
+{"key":"effects","name":"effects","rfc":2585}
+{"key":"syntax","name":"syntax","rfc":2585}
+{"key":"typesystem","name":"typesystem","rfc":2585}
+{"key":"exhaustiveness","name":"exhaustiveness","rfc":2591}
+{"key":"patterns","name":"patterns","rfc":2591}
+{"key":"primitive","name":"primitive","rfc":2591}
+{"key":"async-await","name":"async await","rfc":2592}
+{"key":"futures","name":"futures","rfc":2592}
+{"key":"traits-libstd","name":"traits libstd","rfc":2592}
+{"key":"linkage","name":"linkage","rfc":2603}
+{"key":"linkage","name":"linkage","rfc":2627}
+{"key":"windows","name":"windows","rfc":2627}
+{"key":"enum","name":"enum","rfc":2645}
+{"key":"ffi","name":"ffi","rfc":2645}
+{"key":"repr","name":"repr","rfc":2645}
+{"key":"control-flow","name":"control flow","rfc":2646}
+{"key":"roadmap","name":"roadmap","rfc":2657}
+{"key":"profile","name":"profile","rfc":2678}
+{"key":"governance","name":"governance","rfc":2689}
+{"key":"fmt","name":"fmt","rfc":2696}
+{"key":"const","name":"const","rfc":2700}
+{"key":"patterns","name":"patterns","rfc":2707}
+{"key":"syntax","name":"syntax","rfc":2707}
+{"key":"registry","name":"registry","rfc":2730}
+{"key":"security","name":"security","rfc":2730}
+{"key":"cell","name":"cell","rfc":2788}
+{"key":"sync","name":"sync","rfc":2788}
+{"key":"types-libstd","name":"types libstd","rfc":2788}
+{"key":"registry","name":"registry","rfc":2789}
+{"key":"fmt","name":"fmt","rfc":2795}
+{"key":"macros-libstd","name":"macros libstd","rfc":2795}
+{"key":"ffi","name":"ffi","rfc":2797}
+{"key":"panic","name":"panic","rfc":2797}
+{"key":"net","name":"net","rfc":2832}
+{"key":"no-std","name":"no std","rfc":2832}
+{"key":"diagnostics","name":"diagnostics","rfc":2834}
+{"key":"lint","name":"lint","rfc":2834}
+{"key":"stability","name":"stability","rfc":2834}
+{"key":"asm","name":"asm","rfc":2836}
+{"key":"non-ascii-idents","name":"non ascii idents","rfc":2840}
+{"key":"ffi","name":"ffi","rfc":2841}
+{"key":"asm","name":"asm","rfc":2843}
+{"key":"trait-object","name":"trait object","rfc":2845}
+{"key":"traits","name":"traits","rfc":2845}
+{"key":"governance","name":"governance","rfc":2856}
+{"key":"attributes","name":"attributes","rfc":2867}
+{"key":"target","name":"target","rfc":2867}
+{"key":"target-feature","name":"target feature","rfc":2867}
+{"key":"asm","name":"asm","rfc":2873}
+{"key":"const","name":"const","rfc":2920}
+{"key":"const-eval","name":"const eval","rfc":2920}
+{"key":"io","name":"io","rfc":2930}
+{"key":"raw-pointers","name":"raw pointers","rfc":2930}
+{"key":"ffi","name":"ffi","rfc":2945}
+{"key":"panic","name":"panic","rfc":2945}
+{"key":"security","name":"security","rfc":2947}
+{"key":"ffi","name":"ffi","rfc":2951}
+{"key":"linkage","name":"linkage","rfc":2951}
+{"key":"target","name":"target","rfc":2959}
+{"key":"simd","name":"simd","rfc":2977}
+{"key":"cfg","name":"cfg","rfc":2992}
+{"key":"target","name":"target","rfc":2992}
+{"key":"macros","name":"macros","rfc":3086}
+{"key":"derive","name":"derive","rfc":3107}
+{"key":"enum","name":"enum","rfc":3107}
+{"key":"threads","name":"threads","rfc":3151}
+{"key":"error-handling","name":"error handling","rfc":3192}
+{"key":"formatting","name":"formatting","rfc":3309}
+{"key":"syntax","name":"syntax","rfc":3348}
+{"key":"string","name":"string","rfc":3349}
+{"key":"syntax","name":"syntax","rfc":3349}
+{"key":"edition-2024","name":"edition 2024","rfc":3484}
+{"key":"edition-2024","name":"edition 2024","rfc":3491}
+{"key":"edition-2024","name":"edition 2024","rfc":3498}
+{"key":"edition-2024","name":"edition 2024","rfc":3501}
+{"key":"edition-2024","name":"edition 2024","rfc":3509}
+{"key":"edition-2024","name":"edition 2024","rfc":3513}
+{"key":"edition-2024","name":"edition 2024","rfc":3516}
+{"key":"edition-2024","name":"edition 2024","rfc":3531}
+{"key":"const","name":"const","rfc":3535}
+{"key":"patterns","name":"patterns","rfc":3535}
+{"key":"edition-2024","name":"edition 2024","rfc":3537}
+{"key":"edition-2024","name":"edition 2024","rfc":3550}
+{"key":"edition-2024","name":"edition 2024","rfc":3593}
+{"key":"drop","name":"drop","rfc":3606}
+{"key":"edition-2024","name":"edition 2024","rfc":3606}
+{"key":"ergonomics","name":"ergonomics","rfc":3606}
+{"key":"edition-2024","name":"edition 2024","rfc":3627}
+{"key":"patterns","name":"patterns","rfc":3627}
+{"key":"thread-local","name":"thread local","rfc":3642}
+{"key":"threads","name":"threads","rfc":3642}
+{"key":"async-await","name":"async await","rfc":3668}
+{"key":"closures","name":"closures","rfc":3668}
+{"key":"target-feature","name":"target feature","rfc":3716}
+{"key":"defaults","name":"defaults","rfc":3722}
+{"key":"maybe-future-edition","name":"maybe future edition","rfc":3722}
+{"key":"syntax","name":"syntax","rfc":3955}
