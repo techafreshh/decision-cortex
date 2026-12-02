@@ -136,6 +136,7 @@ def build_payload(
     contents: Mapping[int, str | None] | None = None,
     concepts: Iterable[dict[str, Any]] = (),
     stances: Iterable[dict[str, Any]] = (),
+    relates: Iterable[dict[str, Any]] = (),
 ) -> Payload:
     """Map parser dicts and enrichment records onto a :class:`Payload`.
 
@@ -144,7 +145,8 @@ def build_payload(
     (revision) edges. ``concepts`` entries carry ``rfc``/``key``/``name`` and
     yield ``Concept`` nodes plus ``ABOUT`` edges; ``stances`` entries carry
     ``rfc``/``handle``/``stance``/``evidence``/``confidence`` and yield the
-    stance edge. An edge is emitted only when both endpoints are in the node
+    stance edge; ``relates`` entries carry ``src_key``/``dst_key``/``strength``
+    and yield ``Concept-RELATES->Concept`` edges. An edge is emitted only when both endpoints are in the node
     set, so a dangling reference (e.g. a ``supersedes_rfc`` to an RFC outside
     the payload) is dropped rather than written against a missing node.
     """
@@ -154,6 +156,7 @@ def build_payload(
     contents = contents or {}
     concepts = list(concepts)
     stances = list(stances)
+    relates = list(relates)
 
     nodes: dict[str, Node] = {}
 
@@ -230,6 +233,13 @@ def build_payload(
         )
     for concept in concepts:
         link(decision_id(concept["rfc"]), concept_id(concept["key"]), "ABOUT")
+    for rel in relates:
+        link(
+            concept_id(rel["src_key"]),
+            concept_id(rel["dst_key"]),
+            "RELATES",
+            {"strength": rel["strength"]},
+        )
     for stance in stances:
         link(
             person_id(stance["handle"]),
@@ -287,8 +297,8 @@ def payload_from_snapshot(snapshot_dir: str | Path) -> Payload:
     """Read a snapshot directory and build its (unvalidated) payload.
 
     Reads ``rfcs.jsonl``, ``pr-comments.jsonl``, ``commits.jsonl`` and, when
-    present, the optional ``concepts.jsonl`` / ``stances.jsonl`` enrichment
-    files. Pure: no database, no network.
+    present, the optional ``concepts.jsonl`` / ``relates.jsonl`` /
+    ``stances.jsonl`` enrichment files. Pure: no database, no network.
     """
     directory = Path(snapshot_dir)
     rfc_records = snapshot_pipeline.read_jsonl(directory / "rfcs.jsonl")
@@ -302,6 +312,7 @@ def payload_from_snapshot(snapshot_dir: str | Path) -> Payload:
         ),
         contents={record["rfc"]: record["content"] for record in rfc_records},
         concepts=_read_optional_jsonl(directory / "concepts.jsonl"),
+        relates=_read_optional_jsonl(directory / "relates.jsonl"),
         stances=_read_optional_jsonl(directory / "stances.jsonl"),
     )
 
