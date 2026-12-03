@@ -29,10 +29,11 @@ live with today. Plain language — the "explain everything" rule.
   not a single variable-length Cypher match. Bounded, testable, and immune to
   `AREA` fan-out path explosion; the 200-node cap sets `truncated: true`
   (provenance honesty).
-- **Data-driven:** on the committed snapshot only `AREA`, `ASSOCIATED_TEAM`,
-  `PROPOSED_BY`, `EVIDENCED_BY` and `SUPERSEDES` exist (see gaps below). The
-  endpoint lights up `ABOUT`/`RELATES`/stances with **no code change** when the
-  sibling enrichment lands.
+- **Data-driven:** the committed snapshot now carries `ABOUT` (1,111 edges),
+  `RELATES` (53 pairs, co-occurrence ≥ 3), and stance edges (2,704
+  `OBJECTED|SUPPORTED|MODERATED`, each confidence-stamped and jumpable to
+  its comment), so `ABOUT`/`RELATES`/stances are populated and the endpoint
+  traverses them with no code change.
 
 ## Timeline — `GET /timeline` and `GET /timeline?tour=async_await`
 
@@ -47,9 +48,10 @@ live with today. Plain language — the "explain everything" rule.
 - Decisions are sorted by `decided_on` (falling back to `proposed_on`);
   `supersedes`/`superseded_by` are the real `SUPERSEDES` edges; `?area=`/`?team=`
   filter on the `AREA`/`ASSOCIATED_TEAM` relations.
-- `stances` is grouped from confidence-stamped stance edges, ordered by
-  confidence desc ("loudest voices"), each carrying its `evidence` permalink. On
-  the committed graph it is `[]`.
+- `stances` is grouped from the 2,704 confidence-stamped stance edges, ordered by
+  confidence desc ("loudest voices"), each carrying its `evidence` permalink.
+  It is empty only where no harvested comments exist — which is exactly gap 2
+  for the core async-tour stages.
 - **`tours: ["async_await"]`** is always present so the UI can offer the scripted
   beat without a second contract. `?tour=async_await` returns
   `{tour, stages, transitions}`. An unknown `tour` is `400`, matching the
@@ -94,9 +96,8 @@ RFC is absent from the graph is **dropped, never fabricated**.
    `OBJECTED|SUPPORTED|MODERATED` are populated; the endpoint traverses them
    with no code change (`docs/graph-schema-notes.md`).
 2. **The async headline RFCs have no harvested comments** (0 comments for
-   1823/2033/2394/2592/3185/3668), so no stance summaries can be derived for the
-   core of the tour even if stance derivation were in scope. Only the two
-   rejected precursors carry comments (`rfc:53` 12, `rfc:1083` 6).
+   1823/2033/2394/2592/2932/3083/3185/3668), so no stance summaries can be derived for the core
+   of the tour. Only the two rejected precursors carry comments (`rfc:53` 12, `rfc:1083` 6).
 
 ## Where the code lives
 

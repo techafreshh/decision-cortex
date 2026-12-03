@@ -165,9 +165,8 @@ docker compose -f infra/docker-compose.yml up -d --build   # full local brain (f
 # snapshot pull (Phase 0 only; needs vault GITHUB_TOKEN, rate-limit-safe)
 ```
 
-Key files: `.agents/PRDs/PRD.md` and this `AGENTS.md`. There is no
-submission-README yet — it is a Phase 4 deliverable under `docs/` (deliverable
-README with positioning, schema, verification-set results, methodology).
+Key files: `.agents/PRDs/PRD.md` and this `AGENTS.md`. The submission README is
+`docs/README.md` (positioning, schema, verification-set results, methodology).
 
 ## Agent workflow in this repo
 

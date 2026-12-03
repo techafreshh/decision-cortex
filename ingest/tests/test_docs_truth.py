@@ -1,0 +1,128 @@
+"""Docs truth pass: notes must match the committed stance/concept/embeddings.
+
+Offline conformance between the docs and the one real load,
+``ingest.graph.payload_from_snapshot`` over ``snapshot/``: no FalkorDB, no
+network, no key — the same collection rules as ``ingest/tests/test_graph.py``.
+A doc claiming a committed artifact is absent (or quoting a drifted count)
+fails the build instead of silently rotting.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+from ingest import graph
+
+_ROOT = Path(__file__).resolve().parents[2]
+_SNAPSHOT = _ROOT / "snapshot"
+
+# The notes reconciled by the truth pass, plus the two files verified clean.
+_TOUCHED = [
+    _ROOT / "docs" / "phase1-smoke.md",
+    _ROOT / "docs" / "impact-timeline.md",
+    _ROOT / "docs" / "graph-schema-notes.md",
+    _ROOT / "docs" / "README.md",
+    _ROOT / "AGENTS.md",
+    _ROOT / "README.md",
+]
+
+# Stale claims from before the stance/concept/embeddings artifacts committed.
+# Matched against whitespace-normalised text so a line-wrap cannot hide one.
+_BANNED = [
+    "0 embeddings",
+    "no enrichment",
+    "Phase 2/3",
+    "Phase-2/3",
+    "no submission-README",
+    "submission-README yet",
+    "3,552 commits",
+    "line 491",
+    "(no rows",
+    "28,483",
+    "31,938",
+]
+
+
+def _normalised(path: Path) -> str:
+    return re.sub(r"\s+", " ", path.read_text(encoding="utf-8"))
+
+
+def test_no_banned_stale_claims() -> None:
+    for path in _TOUCHED:
+        text = _normalised(path)
+        for phrase in _BANNED:
+            assert phrase not in text, f"{path.name} still claims {phrase!r}"
+
+
+def _snapshot_rows(name: str) -> list[dict]:
+    return [
+        json.loads(line)
+        for line in (_SNAPSHOT / name).read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+
+
+def test_counts_match_one_real_load() -> None:
+    payload = graph.payload_from_snapshot(_SNAPSHOT)
+    graph.validate_payload(payload)
+
+    assert len(payload.nodes) == 28_636
+    assert len(payload.edges) == 35_806
+
+    types = Counter(edge.type for edge in payload.edges)
+    assert types["OBJECTED"] == 594
+    assert types["SUPPORTED"] == 1_241
+    assert types["MODERATED"] == 869
+    assert types["ABOUT"] == 1_111
+    assert types["RELATES"] == 53
+
+    assert len(_snapshot_rows("stances.jsonl")) == 2_704
+    assert len(_snapshot_rows("concepts.jsonl")) == 1_111
+    assert len(_snapshot_rows("relates.jsonl")) == 53
+
+    embedding_rows = _snapshot_rows("decision-embeddings.jsonl")
+    assert embedding_rows[0]["model"] == "perplexity/pplx-embed-v1-0.6b"
+    assert embedding_rows[0]["dimension"] == 1_024
+    assert len(embedding_rows) - 1 == 2_309
+
+    smoke = _normalised(_ROOT / "docs" / "phase1-smoke.md")
+    for quoted in (
+        "28,636",
+        "35,806",
+        "2309 embeddings",
+        "594",
+        "1,241",
+        "869",
+        "1,111",
+        "53",
+        "Concept 153",
+        "arielb1",
+        "allocation / machine / traits-libstd",
+    ):
+        assert quoted in smoke, f"phase1-smoke.md missing quoted count {quoted!r}"
+
+    submission = _normalised(_ROOT / "docs" / "README.md")
+    assert "2,451 commits" in submission
+    assert "28,636 nodes" in submission
+
+
+def test_doc_links_resolve() -> None:
+    # Local-only paths the docs rightly tell the reader to create.
+    _LOCAL_ONLY = {"infra/.env"}
+    missing: list[str] = []
+    for path in _TOUCHED:
+        text = path.read_text(encoding="utf-8")
+        candidates = re.findall(r"`((?:docs|snapshot|ingest|api|web|verification|infra)/[^`\s)]*?)`", text)
+        candidates += re.findall(r"`(\.\./[^`\s)]*?)`", text)
+        for candidate in candidates:
+            # A pytest node id (`...py::test_x`), not a file path.
+            target = candidate.split("::")[0].split("#")[0].rstrip(".,;:")
+            if not target or target.endswith("/") or target in _LOCAL_ONLY:
+                continue
+            resolved = (path.parent / target if target.startswith("..") else _ROOT / target)
+            if not resolved.exists():
+                missing.append(f"{path.name} -> {candidate}")
+    assert not missing, f"unresolvable doc links: {sorted(missing)}"
