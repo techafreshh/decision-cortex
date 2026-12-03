@@ -7,7 +7,7 @@ what was decided, by whom, over what objection, superseded by what. Decision
 Cortex is an open, graph-native, citation-first company brain built on the
 hardest test case available: **rust-lang/rfcs**, an organization whose decisions
 are all public and all disputed. **2,309 real decision records, 21,623 debate
-comments, 3,552 commits** — unified in **FalkorDB** (the primary store; there is
+comments, 2,451 commits** — unified in **FalkorDB** (the primary store; there is
 no Postgres and no in-memory side channel), where every `Decision` node hangs
 off its evidence by typed provenance edges.
 
@@ -214,10 +214,13 @@ every tradeoff.
 `snapshot/` holds the pinned Oct 14 harvest: 2,309 PR-as-RFC records
 (merged/open/closed status), comments capped at 100 per PR with honest
 `truncated` flags, per-RFC-file commits. Rate-limit-safe, resumable, de-
-duplicated (`snapshot/README.md`). Committed vectors —
-`decision-embeddings.jsonl` — are generated once with the embedding key at
-event time (`python -m ingest.embeddings`); without them retrieval degrades to
-full-text + traversal by design, and the demo still runs.
+duplicated (`snapshot/README.md`). The committed vectors —
+`decision-embeddings.jsonl` (`perplexity/pplx-embed-v1-0.6b`, dimension 1024,
+one `{rfc, vector}` per Decision, generated once by
+`python -m ingest.embeddings`) — ship in the snapshot, so retrieval seeds
+from the FalkorDB vector index plus full-text + traversal; if the file is
+absent retrieval degrades to full-text + traversal by design, and the demo
+still runs.
 
 ## What's real / what's evolving
 
@@ -227,13 +230,14 @@ decision ledger + spend cap, local HHEM faithfulness, scripted scenarios with
 ≈$0 replay, offline CI (lint + 302 unit tests + compose smoke), seed-on-boot.
 
 Shipped since: stance edges (`OPENROUTER_API_KEY=<key> python -m ingest.stances`
-→ 2,704 confidence-stamped, jumpable `OBJECTED|SUPPORTED|MODERATED` edges) and
+→ 2,704 confidence-stamped, jumpable `OBJECTED|SUPPORTED|MODERATED` edges),
 concepts (`python -m ingest.concepts --from-labels` → 1,111 `ABOUT` edges over
 153 topics plus 53 `RELATES` pairs; the S1 free-form enrichment without
-`--from-labels` is the regeneration route when a key is available).
+`--from-labels` is the regeneration route when a key is available), and the
+committed embeddings artifact (`python -m ingest.embeddings` →
+`snapshot/decision-embeddings.jsonl`, 2,309 vectors).
 
-Deliberately deferred (recorded, not hidden): the committed embeddings artifact
-is one key-holding command (`python -m ingest.embeddings`). The MCP read-peephole
+Deliberately deferred (recorded, not hidden): the MCP read-peephole
 (`@falkordb/mcpserver`) is a stretch surface — the web app is the product.
 
 ## Bring your own corpus

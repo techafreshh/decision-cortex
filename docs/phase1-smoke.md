@@ -20,19 +20,26 @@ Two consecutive runs over the unchanged `snapshot/`:
 
 | Run | CLI output | `MATCH (n)` | `MATCH ()-[r]->()` |
 |---|---|---|---|
-| 1 | `28483 nodes, 31938 edges, 0 embeddings` | 28,483 | 31,938 |
-| 2 | `28483 nodes, 31938 edges, 0 embeddings` | 28,483 | 31,938 |
+| 1 | `28636 nodes, 35806 edges, 2309 embeddings` | 28,636 | 35,806 |
+| 2 | `28636 nodes, 35806 edges, 2309 embeddings` | 28,636 | 35,806 |
 
-The trailing `0 embeddings` is expected: the optional
-`snapshot/decision-embeddings.jsonl` is absent (it is not committed until it has
-been generated with a real key), so the loader stamps no vectors and creates no
-vector index.
+The trailing `2309 embeddings` is the committed vector seed:
+`snapshot/decision-embeddings.jsonl` carries a metadata row
+(`perplexity/pplx-embed-v1-0.6b`, dimension 1024) plus one `{rfc, vector}`
+per Decision. The loader stamps each vector onto its Decision node as a
+`vecf32` (`SET d.embedding = vecf32(item.vector)`) and builds the FalkorDB
+vector index alongside the full-text index over `Decision.title`; when the
+file is absent (as in CI) the loader creates no vector index and retrieval
+degrades to full-text plus traversal (`docs/graph-schema-notes.md`,
+"Retrieval indexes").
 
 Per-label node counts (identical both runs): Decision 2,309 · Person 1,272 ·
-Message 21,623 · Commit 2,451 · DocVersion 642 · Team 20 · Area 166.
+Message 21,623 · Commit 2,451 · DocVersion 642 · Team 20 · Area 166 ·
+Concept 153.
 Per-type edge counts: `PROPOSED_BY` 2,309 · `EVIDENCED_BY` 25,821 (discussion
 21,623 + implementation 3,556 + revision 642) · `HAS_VERSION` 642 ·
-`ASSOCIATED_TEAM` 1,554 · `AREA` 1,609 · `SUPERSEDES` 3.
+`ASSOCIATED_TEAM` 1,554 · `AREA` 1,609 · `SUPERSEDES` 3 · `OBJECTED` 594 ·
+`SUPPORTED` 1,241 · `MODERATED` 869 · `ABOUT` 1,111 · `RELATES` 53.
 
 The second run re-`MERGE`s every node/edge on its id and changes no count. The
 automated form of this assertion is
@@ -77,13 +84,16 @@ in the graph, not hidden.
 | 16 | Which RFCs supersede which? | `MATCH (a:Decision)-[:SUPERSEDES]->(b:Decision) RETURN a.rfc, b.rfc` | 1426→1401 · 2103→1755 · 3396→1861 |
 | 17 | How many PROPOSED_BY edges? | `MATCH ()-[r:PROPOSED_BY]->() RETURN count(r)` | 2309 |
 | 18 | How many distinct teams? | `MATCH (t:Team) RETURN count(t)` | 20 |
-| 19 | Who objected to RFC 1398? | `MATCH (p:Person)-[o:OBJECTED]->(d:Decision {rfc:1398}) RETURN p.handle` | (no rows — stance edges are Phase 2/3, see below) |
-| 20 | What concepts are about RFC 1398? | `MATCH (d:Decision {rfc:1398})-[:ABOUT]->(c:Concept) RETURN c.name` | (no rows — Concept/`ABOUT` is Phase 2/3) |
+| 19 | Who objected to RFC 1398? | `MATCH (p:Person)-[o:OBJECTED]->(d:Decision {rfc:1398}) RETURN p.handle` | arielb1 (1 OBJECTED of 12 stance edges; evidence `…/pull/1398#issuecomment-162367202`, confidence 0.8) |
+| 20 | What concepts are about RFC 1398? | `MATCH (d:Decision {rfc:1398})-[:ABOUT]->(c:Concept) RETURN c.key` | allocation / machine / traits-libstd |
 
-Rows 19–20 are honest zero-answers, not failures: Phase 1 defers stance and
-Concept derivation to Phases 2/3 (`docs/graph-schema-notes.md`). The §15.3
-reference query is proven end-to-end in CI against a fixture that carries
-`concepts.jsonl` / `stances.jsonl`
-(`ingest/tests/test_graph_integration.py::test_reference_query_returns_expected_rows`);
-on the real corpus it returns no rows because the committed snapshot has no
-enrichment.
+Rows 19–20 read the committed enrichment through the same seams the
+fixture proves: stance edges load from `snapshot/stances.jsonl` via the
+`stances=` seam (`python -m ingest.stances`), `ABOUT`/`RELATES` load from
+`snapshot/concepts.jsonl` / `snapshot/relates.jsonl` via the `concepts=` /
+`relates=` seams (`python -m ingest.concepts --from-labels`). The counts
+above are the proof on the real corpus; the §15.3 reference query is proven
+end-to-end in CI against the fixture
+(`ingest/tests/test_graph_integration.py::test_reference_query_returns_expected_rows`) —
+the fixture's `trait objects` concept key is not in the committed set, so
+that exact query is a fixture assertion, not a real-corpus one.

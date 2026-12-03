@@ -12,7 +12,7 @@ The tracker issue's invariant says "every decision carries
 node labels and relationship types must **exactly match** PRD §15.3. Those pull
 apart, because §15.3 declares only `EVIDENCED_BY`:
 
-- `PRD.md` §15.3 (canonical schema, line 491) declares
+- `PRD.md` §15.3 (canonical schema) declares
   `(:Decision)-[:EVIDENCED_BY {type: discussion|vote|revision|implementation}]->(:Message|DocVersion|Commit|Issue)`
   and no `MENTIONED_IN` relation.
 - `MENTIONED_IN` appears only in PRD prose (lines 34, 78, 174, 263, 388) — it is
@@ -121,8 +121,9 @@ GraphRAG-SDK v1.1.0's connection and storage layer (`FalkorDBConnection` +
 - The parser output is already schema-shaped, so LLM extraction on it is
   redundant.
 
-The SDK's extraction path is reserved for the Phase-2/3 Concept/stance
-derivation behind the same `SCHEMA`.
+The SDK's Concept/stance derivation path shipped as the one-command build
+steps (`python -m ingest.stances`, `python -m ingest.concepts`) behind the
+same `SCHEMA`.
 
 ## Idempotency rides on `MERGE`-on-`id`, not `apply_changes`
 
@@ -136,7 +137,7 @@ pipeline, and there are no per-RFC files (only JSONL).
 ## `id` indexes are required, not an optimisation
 
 The SDK's `MERGE`/`MATCH` on `{id}` full-scans a label when no index exists.
-On the real corpus (28,483 nodes) a relationship batch exceeds the connection's
+On the real corpus (28,636 nodes) a relationship batch exceeds the connection's
 10 s query timeout, the circuit breaker opens, and the relationship load writes
 **zero** edges while still reporting success. `load_payload` therefore creates
 an `id` index per schema label (plus `__Entity__`, which every node carries)
