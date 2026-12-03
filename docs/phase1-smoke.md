@@ -20,8 +20,8 @@ Two consecutive runs over the unchanged `snapshot/`:
 
 | Run | CLI output | `MATCH (n)` | `MATCH ()-[r]->()` |
 |---|---|---|---|
-| 1 | `28636 nodes, 35806 edges, 2309 embeddings` | 28,636 | 35,806 |
-| 2 | `28636 nodes, 35806 edges, 2309 embeddings` | 28,636 | 35,806 |
+| 1 | `29719 nodes, 36983 edges, 2309 embeddings` | 29,719 | 36,983 |
+| 2 | `29719 nodes, 36983 edges, 2309 embeddings` | 29,719 | 36,983 |
 
 The trailing `2309 embeddings` is the committed vector seed:
 `snapshot/decision-embeddings.jsonl` carries a metadata row
@@ -35,11 +35,18 @@ degrades to full-text plus traversal (`docs/graph-schema-notes.md`,
 
 Per-label node counts (identical both runs): Decision 2,309 · Person 1,272 ·
 Message 21,623 · Commit 2,451 · DocVersion 642 · Team 20 · Area 166 ·
-Concept 153.
-Per-type edge counts: `PROPOSED_BY` 2,309 · `EVIDENCED_BY` 25,821 (discussion
-21,623 + implementation 3,556 + revision 642) · `HAS_VERSION` 642 ·
+Concept 153 · Issue 1083.
+Per-type edge counts: `PROPOSED_BY` 2,309 · `EVIDENCED_BY` 26,998 (discussion
+21,623 + implementation 4,733 + revision 642) · `HAS_VERSION` 642 ·
 `ASSOCIATED_TEAM` 1,554 · `AREA` 1,609 · `SUPERSEDES` 3 · `OBJECTED` 594 ·
 `SUPPORTED` 1,241 · `MODERATED` 869 · `ABOUT` 1,111 · `RELATES` 53.
+
+The 4,733 `implementation` edges split into 3,556 Decision→Commit links and
+1,177 Decision→Issue links: the committed `snapshot/issues.jsonl` sample
+(1,083 distinct `rust-lang/rust` issues over 685 referencing RFCs) loads
+through the `issues=` seam as `Issue` nodes plus
+`EVIDENCED_BY {type: "implementation"}` edges, with no LLM and no heuristic
+matching — each row carries its referencing `rfc`.
 
 The second run re-`MERGE`s every node/edge on its id and changes no count. The
 automated form of this assertion is
@@ -55,6 +62,7 @@ automated form of this assertion is
 | Comment sample | What do the first comments look like? | `... RETURN m.comment_id, m.author, m.truncated, m.text_ref ORDER BY m.ts LIMIT 3` | `162336346 / pnkfelix / true`, `162367202 / arielb1 / true`, `162368163 / arielb1 / true` |
 | Version | What is its content hash? | `MATCH (d:Decision {rfc:1398})-[:HAS_VERSION]->(v:DocVersion) RETURN v.sha, v.ts` | `940fa5b8…8752c1`, `2016-04-08T20:58:11Z` |
 | Commit | What commit implemented it? | `MATCH (d:Decision {rfc:1398})-[:EVIDENCED_BY {type:'implementation'}]->(c:Commit) RETURN c.sha ORDER BY c.ts LIMIT 1` | `bdbe73d1…130bcf` (`merge rfc #1398`) |
+| Issue | What implementation issue tracks it? | `MATCH (d:Decision {rfc:2394})-[:EVIDENCED_BY {type:'implementation'}]->(i:Issue) RETURN i.number, i.title` | `50547`, `Tracking issue for async/await (RFC 2394)` |
 | Teams | Which teams own it? | `MATCH (d:Decision {rfc:1398})-[:ASSOCIATED_TEAM]->(t:Team) RETURN t.name` | `T-libs-api`, `T-lang` |
 | Areas | Which areas does it touch? | `MATCH (d:Decision {rfc:1398})-[:AREA]->(a:Area) RETURN a.name` | `A-traits-libstd`, `A-machine`, `A-allocation` |
 

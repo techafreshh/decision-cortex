@@ -111,18 +111,18 @@ to GitHub. Provenance honesty is structural: truncated comment harvests carry
 
 ## The graph, mapped
 
-**28,636 nodes · 35,806 edges** over the whole rust-lang/rfcs corpus:
+**29,719 nodes · 36,983 edges** over the whole rust-lang/rfcs corpus:
 
 | Label / relation | Count | What it is |
 |---|---:|---|
 | `Decision` | 2,309 | every merged (1,130) / active / rejected RFC as a node |
 | `Message` | 21,623 | the debate: PR comments (first 100 per PR, `truncated` flag honest) |
 | `Commit` | 2,451 · `DocVersion` 642 | what shipped it, and the revision evidence |
-| `Person` 1,272 · `Team` 20 · `Area` 166 · `Concept` 153 | participants, teams, areas, and derived topics |
+| `Person` 1,272 · `Team` 20 · `Area` 166 · `Concept` 153 · `Issue` 1,083 | participants, teams, areas, derived topics, and the rust-lang/rust sample |
 | `PROPOSED_BY` / `ASSOCIATED_TEAM` / `AREA` / `HAS_VERSION` | 2,309 / 1,554 / 1,609 / 642 | decision metadata edges |
 | `ABOUT` | 1,111 | decision→topic edges from the committed concept seed |
 | `RELATES {strength}` | 53 | concept pairs co-occurring on ≥ 3 shared RFCs |
-| `EVIDENCED_BY {type}` | 25,821 | discussion · revision · implementation provenance |
+| `EVIDENCED_BY {type}` | 26,998 | discussion · revision · implementation provenance (incl. 1,177 Decision→Issue links) |
 | `OBJECTED` / `SUPPORTED` / `MODERATED {evidence, confidence}` | 594 / 1,241 / 869 | S1-classified stances, every one jumpable to its comment |
 | `SUPERSEDES` | 3 | real supersession chains the Timeline renders |
 
@@ -134,6 +134,7 @@ graph LR
     D -- "EVIDENCED_BY {type}" --> M["Message 21,623"]
     D -- "EVIDENCED_BY {revision}" --> V["DocVersion 642"]
     D -- "EVIDENCED_BY {implementation}" --> C["Commit 2,451"]
+    D -- "EVIDENCED_BY {implementation}" --> I["Issue 1,083"]
     P -- "OBJECTED / SUPPORTED / MODERATED {evidence, conf}" --> D
     D -- "ABOUT" --> K["Concept 153"]
     K -- "RELATES {strength}" --> K2["Concept"]

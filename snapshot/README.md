@@ -7,7 +7,7 @@ Phase 0).
 
 Three newline-terminated JSONL files, one UTF-8 JSON object per line, plus
 committed enrichment artifacts (`stances.jsonl`, `concepts.jsonl`,
-`relates.jsonl`) and the optional retrieval vector seed
+`relates.jsonl`, `issues.jsonl`) and the optional retrieval vector seed
 (`decision-embeddings.jsonl`):
 
 | File | One record per | Key fields |
@@ -18,6 +18,7 @@ committed enrichment artifacts (`stances.jsonl`, `concepts.jsonl`,
 | `decision-embeddings.jsonl` | embedder metadata (first line), then one RFC embedding per line | metadata: `model`, `dimension`; vectors: `rfc`, `vector` (float array) |
 | `concepts.jsonl` | RFC topic link | `rfc`, `key`, `name` (one row per RFC topic, ≤ 3 per RFC) |
 | `relates.jsonl` | co-occurring concept pair | `src_key`, `dst_key`, `strength` (shared-RFC count, kept at ≥ 3) |
+| `issues.jsonl` | RFC→issue implementation link | `rfc`, `number`, `title`, `ts` (one row per referencing pair) |
 | `stances.jsonl` | classified debate stance | `handle`, `rfc`, `stance`, `evidence`, `confidence` |
 
 The three harvest record shapes are pinned by the validators in
@@ -27,7 +28,7 @@ the offline test `ingest/tests/test_snapshot_pipeline.py`; the optional
 [`ingest/embeddings.py`](../ingest/embeddings.py) and exercised by
 `ingest/tests/test_embeddings.py`. The enrichment shapes are read by
 [`ingest/graph.py`](../ingest/graph.py) (`build_payload` `concepts=` /
-`relates=` / `stances=` seams) and exercised by `ingest/tests/test_graph.py`
+`relates=` / `stances=` / `issues=` seams) and exercised by `ingest/tests/test_graph.py`
 and `ingest/tests/test_concepts.py`.
 
 ## Fetch command
@@ -67,6 +68,23 @@ python -m ingest.concepts --from-labels   # deterministic A-label seed, no key
 python -m ingest.stances                  # needs OPENROUTER_API_KEY
 ```
 
+## Implementation evidence (rust-lang/rust issue sample)
+
+`issues.jsonl` is the bounded `rust-lang/rust` sample from PRD §16.5: exactly
+the distinct issue numbers referenced in the committed RFC bodies plus
+markdown (`rust-lang/rust#N`, `rust-lang/rust/issues|pull/N`), harvested once
+for `{title, ts}`. The committed file is reproduced by:
+
+```bash
+GITHUB_TOKEN=<pat> python -m ingest.issues   # public reads only, no new scope
+```
+
+Each row carries its referencing `rfc` (one row per `(rfc, number)` pair),
+so the loader (`build_payload` `issues=` seam) links
+`Decision-[:EVIDENCED_BY {type: "implementation"}]->Issue` with no heuristic
+matching and no LLM. The file is optional: absent, the load yields zero Issue
+nodes/edges and every pre-existing count holds. See
+[`ingest/issues.py`](../ingest/issues.py) and `docs/graph-schema-notes.md`.
 The default `python -m ingest.concepts` (no flag) classifies RFC titles plus a
 bounded content prefix in cheap S1 batches behind the same spend-cap ledger and
 is the regeneration route when a key is available; `--from-labels` maps the
