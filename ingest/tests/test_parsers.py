@@ -50,6 +50,7 @@ MESSAGE_KEYS = {
     "body",
 }
 COMMIT_KEYS = {"sha", "ts", "message", "rfc", "url"}
+ISSUE_KEYS = {"rfc", "number", "title", "ts"}
 PERSON_KEYS = {"handle", "name"}
 
 
@@ -131,6 +132,21 @@ def test_parse_commits_carries_commit_shape_and_rfc() -> None:
         assert set(commit) == COMMIT_KEYS
         assert commit["rfc"] == 100
     assert commits[0]["message"].startswith("Add RFC 100")
+
+
+def test_parse_issues_carries_issue_shape_and_rfc() -> None:
+    issues = parsers.parse_issues(
+        [
+            {"rfc": 200, "number": 623, "title": "A referenced issue", "ts": "2015-01-01T00:00:00Z"},
+            {"rfc": 9999, "number": 4242, "title": "Dangling rfc", "ts": None},
+        ]
+    )
+    assert issues == [
+        {"rfc": 200, "number": 623, "title": "A referenced issue", "ts": "2015-01-01T00:00:00Z"},
+        {"rfc": 9999, "number": 4242, "title": "Dangling rfc", "ts": None},
+    ]
+    for issue in issues:
+        assert set(issue) == ISSUE_KEYS
 
 
 def test_parse_persons_dedupes_and_sorts_handles() -> None:

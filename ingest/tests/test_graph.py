@@ -30,6 +30,8 @@ FIXTURE_NODE_IDS = {
     "concept:trait-objects",
     "docversion:100",
     "docversion:200",
+    "issue:4242",
+    "issue:623",
     "message:5001",
     "message:5002",
     "person:alice",
@@ -49,6 +51,7 @@ FIXTURE_EDGES = {
     ("EVIDENCED_BY", "rfc:100", "docversion:100"),
     ("EVIDENCED_BY", "rfc:200", "commit:abc123"),
     ("EVIDENCED_BY", "rfc:200", "docversion:200"),
+    ("EVIDENCED_BY", "rfc:200", "issue:623"),
     ("EVIDENCED_BY", "rfc:200", "message:5001"),
     ("EVIDENCED_BY", "rfc:200", "message:5002"),
     ("HAS_VERSION", "rfc:100", "docversion:100"),
@@ -177,6 +180,31 @@ def test_stance_concept_and_relates_enrichment() -> None:
     ]
 
 
+def test_issue_implementation_evidence_seam() -> None:
+    payload = graph.build_payload(
+        [_decision(200)],
+        [],
+        [],
+        issues=[
+            {"rfc": 200, "number": 623, "title": "A referenced issue", "ts": "2015-01-01T00:00:00Z"},
+            {"rfc": 9999, "number": 4242, "title": "Dangling rfc", "ts": None},
+        ],
+    )
+
+    graph.validate_payload(payload)
+    assert _node_ids(payload) >= {"issue:623", "issue:4242"}
+    by_id = {node.id: node for node in payload.nodes}
+    assert by_id["issue:623"].properties == {
+        "number": 623,
+        "ts": "2015-01-01T00:00:00Z",
+        "title": "A referenced issue",
+    }
+    evidenced = [edge for edge in payload.edges if edge.type == "EVIDENCED_BY"]
+    assert evidenced == [
+        graph.Edge("rfc:200", "issue:623", "EVIDENCED_BY", {"type": "implementation"})
+    ]
+
+
 def test_ids_namespaced_no_collision() -> None:
     payload = graph.build_payload([_decision(200, author="200")], [], [])
 
@@ -219,12 +247,13 @@ def test_committed_corpus_builds_expected_counts() -> None:
     payload = graph.payload_from_snapshot(SNAPSHOT)
 
     graph.validate_payload(payload)
-    assert len(payload.nodes) == 28_636
+    assert len(payload.nodes) == 29_719
     # 31,938 loader edges plus one stance edge per committed
     # snapshot/stances.jsonl row, one ABOUT edge per committed
-    # snapshot/concepts.jsonl row, and one RELATES edge per committed
-    # snapshot/relates.jsonl row.
-    assert len(payload.edges) == 31_938 + 2_704 + 1_111 + 53 == 35_806
+    # snapshot/concepts.jsonl row, one RELATES edge per committed
+    # snapshot/relates.jsonl row, and one implementation edge per committed
+    # snapshot/issues.jsonl row.
+    assert len(payload.edges) == 31_938 + 2_704 + 1_111 + 53 + 1_177 == 36_983
 
     labels = {}
     for node in payload.nodes:
@@ -238,6 +267,7 @@ def test_committed_corpus_builds_expected_counts() -> None:
         "Team": 20,
         "Area": 166,
         "Concept": 153,
+        "Issue": 1_083,
     }
 
     types = {}
@@ -245,7 +275,7 @@ def test_committed_corpus_builds_expected_counts() -> None:
         types[edge.type] = types.get(edge.type, 0) + 1
     assert types == {
         "PROPOSED_BY": 2_309,
-        "EVIDENCED_BY": 25_821,
+        "EVIDENCED_BY": 26_998,
         "HAS_VERSION": 642,
         "ASSOCIATED_TEAM": 1_554,
         "AREA": 1_609,
