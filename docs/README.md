@@ -247,7 +247,9 @@ The schema is MADR-shaped and GitHub-identity-canonical, so an org's ADRs or
 RFCs are a pipeline re-run, not a rewrite: point `ingest/` at any repo's PRs
 and files; decisions, supersession, and debate come out of the same edges.
 An org that *decides* in public — like the Rust-lang project — gets a brain
-that remembers what was decided, who objected, and why it changed.
+that remembers what was decided, who objected, and why it changed. The
+re-run is documented in [bring-your-own-corpus.md](docs/bring-your-own-corpus.md)
+— commands, schema mapping, limits, and a recorded dry run.
 
 ## Citations
 
