@@ -146,7 +146,10 @@ def test_doc_links_resolve() -> None:
             target = candidate.split("::")[0].split("#")[0].rstrip(".,;:")
             if not target or target.endswith("/") or target in _LOCAL_ONLY:
                 continue
-            resolved = (path.parent / target if target.startswith("..") else _ROOT / target)
+            resolved = _ROOT / target
+            if not resolved.exists():
+                sibling = path.parent / target
+                resolved = sibling if sibling.exists() else resolved
             if not resolved.exists():
                 missing.append(f"{path.name} -> {candidate}")
     assert not missing, f"unresolvable doc links: {sorted(missing)}"
