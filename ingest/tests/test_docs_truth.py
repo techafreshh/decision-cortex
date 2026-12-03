@@ -24,6 +24,7 @@ _TOUCHED = [
     _ROOT / "docs" / "phase1-smoke.md",
     _ROOT / "docs" / "impact-timeline.md",
     _ROOT / "docs" / "graph-schema-notes.md",
+    _ROOT / "docs" / "bring-your-own-corpus.md",
     _ROOT / "docs" / "README.md",
     _ROOT / "AGENTS.md",
     _ROOT / "README.md",
@@ -41,6 +42,10 @@ _BANNED = [
     "3,552 commits",
     "line 491",
     "(no rows",
+    "multi-tenant",
+    "upload flow",
+    "import button",
+    "upload endpoint",
     "28,483",
     "31,938",
 ]
@@ -141,10 +146,23 @@ def test_doc_links_resolve() -> None:
             target = candidate.split("::")[0].split("#")[0].rstrip(".,;:")
             if not target or target.endswith("/") or target in _LOCAL_ONLY:
                 continue
-            resolved = (path.parent / target if target.startswith("..") else _ROOT / target)
+            resolved = _ROOT / target
+            if not resolved.exists():
+                sibling = path.parent / target
+                resolved = sibling if sibling.exists() else resolved
             if not resolved.exists():
                 missing.append(f"{path.name} -> {candidate}")
     assert not missing, f"unresolvable doc links: {sorted(missing)}"
+
+
+def test_byoc_doc_records_dry_run() -> None:
+    """The BYOC doc quotes its dry run consistently (graph name, out dir, counts)."""
+    text = _normalised(_ROOT / "docs" / "bring-your-own-corpus.md")
+    assert text.count("byoc_dryrun") >= 3
+    assert text.count("/tmp/byoc-snapshot") >= 2
+    assert text.count("zircote/adrscope") >= 2
+    for quoted in ("228 nodes", "222 edges", "FALKORDB_GRAPH", "adr/madr"):
+        assert quoted in text, f"bring-your-own-corpus.md missing {quoted!r}"
 
 
 def test_paren_style_links_covered() -> None:
