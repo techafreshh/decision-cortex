@@ -50,6 +50,19 @@ def _normalised(path: Path) -> str:
     return re.sub(r"\s+", " ", path.read_text(encoding="utf-8"))
 
 
+def _path_candidates(text: str) -> list[str]:
+    candidates = re.findall(r"`((?:docs|snapshot|ingest|api|web|verification|infra)/[^`\s)]*?)`", text)
+    candidates += re.findall(r"`(\.\./[^`\s)]*?)`", text)
+    for target in re.findall(r"\[[^\]]*\]\(([^)\s]+)\)", text):
+        cleaned = target.strip()
+        if cleaned.startswith("<") and cleaned.endswith(">"):
+            cleaned = cleaned[1:-1].strip()
+        if not cleaned or "://" in cleaned or cleaned.startswith(("mailto:", "#")):
+            continue
+        candidates.append(cleaned)
+    return candidates
+
+
 def test_no_banned_stale_claims() -> None:
     for path in _TOUCHED:
         text = _normalised(path)
@@ -115,8 +128,7 @@ def test_doc_links_resolve() -> None:
     missing: list[str] = []
     for path in _TOUCHED:
         text = path.read_text(encoding="utf-8")
-        candidates = re.findall(r"`((?:docs|snapshot|ingest|api|web|verification|infra)/[^`\s)]*?)`", text)
-        candidates += re.findall(r"`(\.\./[^`\s)]*?)`", text)
+        candidates = _path_candidates(text)
         for candidate in candidates:
             # A pytest node id (`...py::test_x`), not a file path.
             target = candidate.split("::")[0].split("#")[0].rstrip(".,;:")
@@ -126,3 +138,24 @@ def test_doc_links_resolve() -> None:
             if not resolved.exists():
                 missing.append(f"{path.name} -> {candidate}")
     assert not missing, f"unresolvable doc links: {sorted(missing)}"
+
+
+def test_paren_style_links_covered() -> None:
+    text = (_ROOT / "README.md").read_text(encoding="utf-8")
+    candidates = _path_candidates(text)
+    assert "docs/mcp-notes.md" in candidates
+    assert "docs/README.md" in candidates
+
+    synthetic = (
+        "see [site](https://example.com/x) and [mail](mailto:a@b.c)"
+        " and [frag](#anchor) and [ok](docs/README.md)"
+    )
+    filtered = _path_candidates(synthetic)
+    assert "docs/README.md" in filtered
+    assert not any("example.com" in item for item in filtered)
+    assert not any(item.startswith(("mailto:", "#")) for item in filtered)
+
+    broken = _path_candidates("broken [x](docs/does-not-exist-34.md)")
+    assert broken == ["docs/does-not-exist-34.md"]
+    target = broken[0].split("::")[0].split("#")[0].rstrip(".,;:")
+    assert not (_ROOT / target).exists()
