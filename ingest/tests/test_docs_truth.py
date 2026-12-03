@@ -82,8 +82,8 @@ def test_counts_match_one_real_load() -> None:
     payload = graph.payload_from_snapshot(_SNAPSHOT)
     graph.validate_payload(payload)
 
-    assert len(payload.nodes) == 28_636
-    assert len(payload.edges) == 35_806
+    assert len(payload.nodes) == 29_719
+    assert len(payload.edges) == 36_983
 
     types = Counter(edge.type for edge in payload.edges)
     assert types["OBJECTED"] == 594
@@ -91,10 +91,15 @@ def test_counts_match_one_real_load() -> None:
     assert types["MODERATED"] == 869
     assert types["ABOUT"] == 1_111
     assert types["RELATES"] == 53
+    assert types["EVIDENCED_BY"] == 26_998
+
+    labels = Counter(node.label for node in payload.nodes)
+    assert labels["Issue"] == 1_083
 
     assert len(_snapshot_rows("stances.jsonl")) == 2_704
     assert len(_snapshot_rows("concepts.jsonl")) == 1_111
     assert len(_snapshot_rows("relates.jsonl")) == 53
+    assert len(_snapshot_rows("issues.jsonl")) == 1_177
 
     embedding_rows = _snapshot_rows("decision-embeddings.jsonl")
     assert embedding_rows[0]["model"] == "perplexity/pplx-embed-v1-0.6b"
@@ -103,8 +108,8 @@ def test_counts_match_one_real_load() -> None:
 
     smoke = _normalised(_ROOT / "docs" / "phase1-smoke.md")
     for quoted in (
-        "28,636",
-        "35,806",
+        "29,719",
+        "36,983",
         "2309 embeddings",
         "594",
         "1,241",
@@ -112,6 +117,8 @@ def test_counts_match_one_real_load() -> None:
         "1,111",
         "53",
         "Concept 153",
+        "Issue 1083",
+        "1,177",
         "arielb1",
         "allocation / machine / traits-libstd",
     ):
@@ -119,7 +126,7 @@ def test_counts_match_one_real_load() -> None:
 
     submission = _normalised(_ROOT / "docs" / "README.md")
     assert "2,451 commits" in submission
-    assert "28,636 nodes" in submission
+    assert "29,719 nodes" in submission
 
 
 def test_doc_links_resolve() -> None:

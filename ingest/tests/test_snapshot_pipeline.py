@@ -13,6 +13,8 @@ import urllib.error
 from collections.abc import Iterator
 from pathlib import Path
 
+import pytest
+
 from ingest import fetch_snapshot
 from ingest import snapshot_pipeline as pipeline
 
@@ -108,6 +110,35 @@ def test_fixture_commits_normalize_to_pinned_shape() -> None:
         pipeline.validate_commit(record)
         assert record["rfc"] == 100
         assert record["message"].startswith("Add RFC 100")
+
+
+def test_normalize_issue_maps_github_payload_onto_row_shape() -> None:
+    record = pipeline.normalize_issue(
+        {"number": 623, "title": "A referenced issue", "created_at": "2015-01-01T00:00:00Z"},
+        rfc=200,
+    )
+    assert record == {
+        "rfc": 200,
+        "number": 623,
+        "title": "A referenced issue",
+        "ts": "2015-01-01T00:00:00Z",
+    }
+    pipeline.validate_issue(record)
+
+
+def test_normalize_issue_tolerates_missing_title_and_ts() -> None:
+    record = pipeline.normalize_issue({"number": 7}, rfc=100)
+    assert record == {"rfc": 100, "number": 7, "title": "", "ts": None}
+    pipeline.validate_issue(record)
+
+
+def test_validate_issue_rejects_bad_rows() -> None:
+    with pytest.raises(ValueError, match="missing keys"):
+        pipeline.validate_issue({"rfc": 100, "number": 7})
+    with pytest.raises(TypeError, match="must be ints"):
+        pipeline.validate_issue({"rfc": 100, "number": "7", "title": "t", "ts": None})
+    with pytest.raises(ValueError, match="must be positive"):
+        pipeline.validate_issue({"rfc": 100, "number": 0, "title": "t", "ts": None})
 
 
 def test_cap_comments_clips_and_flags_truncation() -> None:
@@ -230,3 +261,21 @@ def test_committed_corpus_commit_rfc_references_join() -> None:
     rfcs = {record["rfc"] for record in pipeline.read_jsonl(SNAPSHOT / "rfcs.jsonl")}
     commits = pipeline.read_jsonl(SNAPSHOT / "commits.jsonl")
     assert {record["rfc"] for record in commits} <= rfcs
+
+
+def test_committed_issues_join_and_derive_from_extract_refs() -> None:
+    from ingest import issues as issues_module
+
+    rfcs = pipeline.read_jsonl(SNAPSHOT / "rfcs.jsonl")
+    rows = pipeline.read_jsonl(SNAPSHOT / "issues.jsonl")
+    assert rows
+    for record in rows:
+        pipeline.validate_issue(record)
+    rfc_ids = {record["rfc"] for record in rfcs}
+    assert {record["rfc"] for record in rows} <= rfc_ids
+    refs = issues_module.extract_refs(rfcs)
+    assert {(record["rfc"], record["number"]) for record in rows} <= {
+        (rfc, number) for number, rfcs_ in refs.items() for rfc in rfcs_
+    }
+    text = (SNAPSHOT / "issues.jsonl").read_text(encoding="utf-8")
+    assert text.endswith("\n")

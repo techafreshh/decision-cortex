@@ -95,6 +95,21 @@ def parse_person(handle: str) -> dict[str, Any]:
     return {"handle": handle, "name": None}
 
 
+def parse_issue(record: dict[str, Any]) -> dict[str, Any]:
+    """Map one ``issues.jsonl`` row onto an Issue graph dict.
+
+    ``rfc`` rides along for the Decision link; the node itself carries only
+    the schema props ``{number, ts, title}`` (the permalink is derivable as
+    ``https://github.com/rust-lang/rust/issues/{number}``).
+    """
+    return {
+        "rfc": record["rfc"],
+        "number": record["number"],
+        "title": record["title"],
+        "ts": record["ts"],
+    }
+
+
 def _canonical_handle(handle: Any) -> str:
     """Return ``handle`` if it is a canonical GitHub handle, else raise.
 
@@ -120,6 +135,11 @@ def parse_comments(records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
 def parse_commits(records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
     """Map an iterable of ``commits.jsonl`` records onto Commit dicts."""
     return [parse_commit(record) for record in records]
+
+
+def parse_issues(records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Map an iterable of ``issues.jsonl`` rows onto Issue graph dicts."""
+    return [parse_issue(record) for record in records]
 
 
 def parse_persons(

@@ -52,6 +52,7 @@ COMMENT_KEYS = (
     "truncated",
 )
 COMMIT_KEYS = ("sha", "rfc", "ts", "message", "url")
+ISSUE_KEYS = ("rfc", "number", "title", "ts")
 
 _SUPERSEDES_RE = re.compile(r"(?i)supersed(?:es|ing)\s+#(\d+)")
 
@@ -147,6 +148,21 @@ def normalize_commit(commit: dict[str, Any], *, rfc: int) -> dict[str, Any]:
     }
 
 
+def normalize_issue(issue: dict[str, Any], *, rfc: int) -> dict[str, Any]:
+    """Map a raw ``rust-lang/rust`` issue onto the ``issues.jsonl`` row shape.
+
+    One row per ``(rfc, number)`` pair: ``rfc`` is the referencing RFC, not a
+    property of the issue itself. Closed and open issues are both kept; state
+    is not recorded (the ``:Issue`` schema has no state property).
+    """
+    return {
+        "rfc": rfc,
+        "number": issue.get("number"),
+        "title": issue.get("title") or "",
+        "ts": issue.get("created_at"),
+    }
+
+
 def render_jsonl(records: Iterable[dict[str, Any]]) -> str:
     """Render records as UTF-8-safe, newline-terminated JSON lines."""
     return "".join(
@@ -227,6 +243,19 @@ def validate_commit(record: dict[str, Any]) -> None:
         raise ValueError("sha must be non-empty")
     if not isinstance(record["rfc"], int):
         raise TypeError("rfc must be an int")
+
+
+def validate_issue(record: dict[str, Any]) -> None:
+    """Assert the pinned ``issues.jsonl`` row shape."""
+    _require_keys(record, ISSUE_KEYS)
+    if not isinstance(record["rfc"], int) or not isinstance(record["number"], int):
+        raise TypeError("rfc and number must be ints")
+    if record["number"] <= 0:
+        raise ValueError(f"issue number must be positive: {record['number']!r}")
+    if not isinstance(record["title"], str):
+        raise TypeError("title must be a string")
+    if record["ts"] is not None and not isinstance(record["ts"], str):
+        raise TypeError("ts must be a string or null")
 
 
 def _require_keys(record: dict[str, Any], keys: tuple[str, ...]) -> None:

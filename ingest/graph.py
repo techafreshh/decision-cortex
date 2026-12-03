@@ -128,6 +128,10 @@ def concept_id(key: str) -> str:
     return f"concept:{key}"
 
 
+def issue_id(number: int) -> str:
+    return f"issue:{number}"
+
+
 def build_payload(
     decisions: Iterable[dict[str, Any]],
     messages: Iterable[dict[str, Any]],
@@ -137,6 +141,7 @@ def build_payload(
     concepts: Iterable[dict[str, Any]] = (),
     stances: Iterable[dict[str, Any]] = (),
     relates: Iterable[dict[str, Any]] = (),
+    issues: Iterable[dict[str, Any]] = (),
 ) -> Payload:
     """Map parser dicts and enrichment records onto a :class:`Payload`.
 
@@ -146,7 +151,9 @@ def build_payload(
     yield ``Concept`` nodes plus ``ABOUT`` edges; ``stances`` entries carry
     ``rfc``/``handle``/``stance``/``evidence``/``confidence`` and yield the
     stance edge; ``relates`` entries carry ``src_key``/``dst_key``/``strength``
-    and yield ``Concept-RELATES->Concept`` edges. An edge is emitted only when both endpoints are in the node
+    and yield ``Concept-RELATES->Concept`` edges; ``issues`` entries carry
+    ``rfc``/``number``/``title``/``ts`` and yield ``Issue`` nodes plus
+    ``Decision-EVIDENCED_BY {type: "implementation"}->Issue`` edges. An edge is emitted only when both endpoints are in the node
     set, so a dangling reference (e.g. a ``supersedes_rfc`` to an RFC outside
     the payload) is dropped rather than written against a missing node.
     """
@@ -157,6 +164,7 @@ def build_payload(
     concepts = list(concepts)
     stances = list(stances)
     relates = list(relates)
+    issues = list(issues)
 
     nodes: dict[str, Node] = {}
 
@@ -185,6 +193,8 @@ def build_payload(
                 {"key": concept["key"], "name": concept["name"]},
             )
         )
+    for issue in issues:
+        add(_issue_node(issue))
     for person in _persons(decisions, messages, stances):
         add(Node(person_id(person["handle"]), "Person", person))
 
@@ -233,6 +243,13 @@ def build_payload(
         )
     for concept in concepts:
         link(decision_id(concept["rfc"]), concept_id(concept["key"]), "ABOUT")
+    for issue in issues:
+        link(
+            decision_id(issue["rfc"]),
+            issue_id(issue["number"]),
+            "EVIDENCED_BY",
+            {"type": "implementation"},
+        )
     for rel in relates:
         link(
             concept_id(rel["src_key"]),
@@ -298,7 +315,7 @@ def payload_from_snapshot(snapshot_dir: str | Path) -> Payload:
 
     Reads ``rfcs.jsonl``, ``pr-comments.jsonl``, ``commits.jsonl`` and, when
     present, the optional ``concepts.jsonl`` / ``relates.jsonl`` /
-    ``stances.jsonl`` enrichment files. Pure: no database, no network.
+    ``stances.jsonl`` / ``issues.jsonl`` enrichment files. Pure: no database, no network.
     """
     directory = Path(snapshot_dir)
     rfc_records = snapshot_pipeline.read_jsonl(directory / "rfcs.jsonl")
@@ -314,6 +331,7 @@ def payload_from_snapshot(snapshot_dir: str | Path) -> Payload:
         concepts=_read_optional_jsonl(directory / "concepts.jsonl"),
         relates=_read_optional_jsonl(directory / "relates.jsonl"),
         stances=_read_optional_jsonl(directory / "stances.jsonl"),
+        issues=parsers.parse_issues(_read_optional_jsonl(directory / "issues.jsonl")),
     )
 
 
@@ -474,6 +492,18 @@ def _commit_node(commit: dict[str, Any]) -> Node:
         commit_id(commit["sha"]),
         "Commit",
         {"sha": commit["sha"], "ts": commit["ts"], "message": commit["message"]},
+    )
+
+
+def _issue_node(issue: dict[str, Any]) -> Node:
+    return Node(
+        issue_id(issue["number"]),
+        "Issue",
+        {
+            "number": issue["number"],
+            "ts": issue["ts"],
+            "title": issue["title"],
+        },
     )
 
 

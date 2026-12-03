@@ -108,6 +108,30 @@ plus `relates.jsonl`, so the real graph has 153 `Concept` nodes, 1,111
 `ABOUT` edges, and 53 `RELATES` edges (verified through
 `payload_from_snapshot` + `validate_payload`).
 
+## Issues shipped: the rust-lang/rust implementation sample (PRD §16.5)
+
+The §4 stretch sub-corpus is a **corpus-derived sample, not a recency slice**.
+The sample is exactly the distinct `rust-lang/rust` issue numbers referenced
+in the committed RFC bodies plus markdown (`rust-lang/rust#N` and
+`rust-lang/rust/issues|pull/N`), harvested once via GitHub REST for
+`{title, ts}` (`GITHUB_TOKEN=<pat> python -m ingest.issues`, public reads
+only). A recency slice (the N newest issues) was rejected: arbitrary,
+unlinkable to Decisions without keyword guessing, and a fake-implementation
+risk. Closed and open issues are both kept; state is not recorded — the
+`:Issue` schema carries only `{number, ts, title}` (the permalink
+`https://github.com/rust-lang/rust/issues/{number}` is derivable, so no `url`
+is stored).
+
+Each `snapshot/issues.jsonl` row carries its referencing `rfc` — one row per
+`(rfc, number)` pair, deterministic `(number, rfc)`-sorted bytes — so the
+`issues=` seam (`build_payload`, `payload_from_snapshot` optional read,
+`parsers.parse_issues`) links
+`Decision-[:EVIDENCED_BY {type: "implementation"}]->Issue` with no heuristic
+matching and no LLM. The `link()` guard drops a row whose `rfc` is outside
+the payload, exactly like a dangling `supersedes_rfc`. `issues.jsonl` is
+optional: absent, the load yields zero Issue nodes/edges and every
+pre-existing count holds, so the brain stays complete on RFCs alone.
+
 ## Load, don't extract (Phase 1)
 
 Phase 1 loads the already schema-shaped parser dicts deterministically through

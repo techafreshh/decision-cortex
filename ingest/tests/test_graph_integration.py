@@ -149,6 +149,6 @@ def test_reingest_is_count_idempotent() -> None:
     )
     second = asyncio.run(_counts(host, port))
 
-    assert first["nodes"] == 14
-    assert first["edges"] == 16
+    assert first["nodes"] == 16
+    assert first["edges"] == 17
     assert first == second
