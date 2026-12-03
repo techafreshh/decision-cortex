@@ -83,6 +83,25 @@ services:
     depends_on:
       - api
 
+  # Read-only MCP peephole (PRD §16.2): the upstream @falkordb/mcpserver in
+  # HTTP transport on a direct host port, so the web front door is untouched.
+  # No API key is set (no auth, per issue #26); writes are rejected
+  # server-side by the strict-readonly pair plus GRAPH.RO_QUERY.
+  mcp:
+    image: falkordb/mcpserver:latest
+    environment:
+      FALKORDB_HOST: falkordb
+      FALKORDB_PORT: "6379"
+      FALKORDB_DEFAULT_READONLY: "true"
+      FALKORDB_STRICT_READONLY: "true"
+      MCP_TRANSPORT: http
+      MCP_PORT: "8080"
+    ports:
+      - "${MCP_PORT:-3001}:8080"
+    depends_on:
+      falkordb:
+        condition: service_healthy
+
 volumes:
   falkordb-data:
   hf-cache:
