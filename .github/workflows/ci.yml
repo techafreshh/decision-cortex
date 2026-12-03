@@ -18,14 +18,11 @@ on:
       - 'pyproject.toml'
       - '.github/workflows/ci.yml'
   pull_request:
-    paths:
-      - 'ingest/**'
-      - 'snapshot/**'
-      - 'api/**'
-      - 'verification/**'
-      - 'web/**'
-      - 'pyproject.toml'
-      - '.github/workflows/ci.yml'
+    # Deliberately no paths filter: the factory's ["*"] CI gate requires a
+    # check-run on every PR. A filtered event can be skipped when the PR is
+    # opened immediately after the push (the event may see an empty diff),
+    # which let #30 merge with an empty rollup. The jobs self-skip when a
+    # stack is absent, so running on every PR is cheap.
   workflow_dispatch:
 
 permissions:
