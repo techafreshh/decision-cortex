@@ -1,0 +1,1177 @@
+{"number":623,"rfc":1559,"title":"Encode/decode meta_name_values with non-string values","ts":"2011-07-06T00:42:12Z"}
+{"number":2119,"rfc":194,"title":"cfg() and multiple predicates, logic language, etc","ts":"2012-04-03T14:18:24Z"}
+{"number":2800,"rfc":326,"title":"RFC: Make \\xNN mean utf8 code unit, not unicode codepoint.","ts":"2012-07-04T18:48:16Z"}
+{"number":4220,"rfc":2438,"title":"inferred literals and integer-const expressions aren't overflow checked","ts":"2012-12-19T00:13:48Z"}
+{"number":4819,"rfc":369,"title":"Redesign and document the traits/functions related to numbers","ts":"2013-02-06T12:23:56Z"}
+{"number":5016,"rfc":320,"title":"implement \"dynamic drop\" semantics using flags on the stack rather than zeroing","ts":"2013-02-18T23:07:01Z"}
+{"number":5137,"rfc":218,"title":"Add empty structure/Remove structural records","ts":"2013-02-27T05:37:43Z"}
+{"number":5167,"rfc":218,"title":"Require structs to use newtype form or have at least one field","ts":"2013-02-28T11:35:20Z"}
+{"number":5527,"rfc":48,"title":"Trait reform","ts":"2013-03-24T17:38:08Z"}
+{"number":5723,"rfc":192,"title":"Lifetimes can escape in traits / objects","ts":"2013-04-04T18:28:49Z"}
+{"number":6023,"rfc":115,"title":"consider removing the fallback to int for integer inference","ts":"2013-04-23T04:04:14Z"}
+{"number":6515,"rfc":111,"title":"split Index into Index, IndexMut and IndexAssign","ts":"2013-05-15T22:31:43Z"}
+{"number":6568,"rfc":1096,"title":"Add static_assert attribute","ts":"2013-05-17T21:53:26Z"}
+{"number":6670,"rfc":1096,"title":"Implement static_assert attribute","ts":"2013-05-22T05:24:18Z"}
+{"number":6676,"rfc":1096,"title":"Better interface for static assert","ts":"2013-05-22T11:33:44Z"}
+{"number":6973,"rfc":257,"title":"Default arguments and keyword arguments","ts":"2013-06-06T14:09:30Z"}
+{"number":7080,"rfc":529,"title":"RFC: Consider turning `as` into a user-implementable Cast trait ","ts":"2013-06-12T04:48:20Z"}
+{"number":7362,"rfc":68,"title":"Clarify story on *T (unsafe pointers)","ts":"2013-06-24T22:23:24Z"}
+{"number":7526,"rfc":2457,"title":"Statics shadow local variables causing \"refutable pattern error\", and non-obvious bugs.","ts":"2013-07-01T13:08:46Z"}
+{"number":8090,"rfc":344,"title":"std: Rename Iterator adaptor types to drop the -Iterator suffix","ts":"2013-07-28T12:45:39Z"}
+{"number":8122,"rfc":1,"title":"Removing `priv` as a keyword","ts":"2013-07-30T07:06:17Z"}
+{"number":8636,"rfc":495,"title":"Matches on &mut[] move the .. match & don't consider disjointness","ts":"2013-08-20T05:51:00Z"}
+{"number":8861,"rfc":769,"title":"New destructor semantics","ts":"2013-08-29T18:05:18Z"}
+{"number":9461,"rfc":1826,"title":"Canonical urls for deduplication of google results in rustdoc","ts":"2013-09-24T09:11:06Z"}
+{"number":9912,"rfc":254,"title":"Add limited implementation inheritance via traits","ts":"2013-10-17T18:48:41Z"}
+{"number":9940,"rfc":464,"title":"RFC: rename `int` and `uint` to `intptr`/`uintptr`","ts":"2013-10-19T01:09:40Z"}
+{"number":10174,"rfc":2649,"title":"Tuple's are not allowed as lvalues","ts":"2013-10-30T13:11:29Z"}
+{"number":10185,"rfc":1504,"title":"integer to floating point casts can cause undefined behaviour","ts":"2013-10-31T00:20:13Z"}
+{"number":10272,"rfc":369,"title":"Move EnumSet to std?","ts":"2013-11-05T00:42:06Z"}
+{"number":10387,"rfc":369,"title":"Flatten numeric trait hierarchy and allow for user extensibility.","ts":"2013-11-09T20:28:45Z"}
+{"number":10418,"rfc":369,"title":"Add `RangeEnum` trait","ts":"2013-11-11T10:48:20Z"}
+{"number":10502,"rfc":803,"title":"Allow type ascription on patterns and expressions","ts":"2013-11-15T12:35:44Z"}
+{"number":10504,"rfc":112,"title":"Improve symmetry when calling a function with a borrowed parameter","ts":"2013-11-15T18:18:38Z"}
+{"number":10504,"rfc":139,"title":"Improve symmetry when calling a function with a borrowed parameter","ts":"2013-11-15T18:18:38Z"}
+{"number":10520,"rfc":2094,"title":"Permit mutation of `&mut` pointers whose pointees have been borrowed","ts":"2013-11-16T19:45:47Z"}
+{"number":10740,"rfc":230,"title":"Optimize the size of a statically linked binary and library","ts":"2013-11-30T23:02:40Z"}
+{"number":11001,"rfc":344,"title":"Make Iterator naming more consistent","ts":"2013-12-16T15:57:09Z"}
+{"number":11857,"rfc":1044,"title":"We need fs::realpath","ts":"2014-01-27T23:17:01Z"}
+{"number":12056,"rfc":474,"title":"path: Windows paths may contain non-utf8-representable sequences","ts":"2014-02-06T02:05:39Z"}
+{"number":12138,"rfc":2649,"title":"Unpacking tuples through assignment","ts":"2014-02-09T22:12:08Z"}
+{"number":12600,"rfc":522,"title":"Allow using `Self` in impls","ts":"2014-02-27T15:53:01Z"}
+{"number":12769,"rfc":326,"title":"Remove `\\xXX` char escapes from the language","ts":"2014-03-08T21:19:45Z"}
+{"number":12778,"rfc":87,"title":"Parser ambiguity with trait bounds and closure arguments","ts":"2014-03-09T03:48:55Z"}
+{"number":12812,"rfc":49,"title":"Allow attributes on match arms","ts":"2014-03-10T16:46:34Z"}
+{"number":12831,"rfc":151,"title":"by-ref closure capture semantics are a backwards compatibility hazard","ts":"2014-03-11T22:14:38Z"}
+{"number":13231,"rfc":19,"title":"Tracking issue for auto traits","ts":"2014-03-31T20:34:21Z"}
+{"number":13294,"rfc":215,"title":"concat_idents! is not very useful","ts":"2014-04-03T23:13:22Z"}
+{"number":13535,"rfc":26,"title":"Remove priv keyword","ts":"2014-04-15T20:12:41Z"}
+{"number":13660,"rfc":199,"title":"Inconsistent naming of mut methods (get_mut vs. mut_iter)","ts":"2014-04-21T15:59:44Z"}
+{"number":13700,"rfc":42,"title":"add regexp crate to Rust distribution (implements RFC 7)","ts":"2014-04-23T06:57:48Z"}
+{"number":13789,"rfc":50,"title":"Add debug_assert and debug_assert_eq macros","ts":"2014-04-27T01:41:26Z"}
+{"number":13851,"rfc":40,"title":"Make std a facade","ts":"2014-04-29T21:22:50Z"}
+{"number":13885,"rfc":59,"title":"Remove ~, add Box","ts":"2014-05-02T00:00:50Z"}
+{"number":13909,"rfc":2169,"title":"No modulo operator?","ts":"2014-05-03T00:53:31Z"}
+{"number":14028,"rfc":474,"title":"std::path::posix::Path should not automatically normalize","ts":"2014-05-08T04:39:16Z"}
+{"number":14067,"rfc":89,"title":"Loadable lints","ts":"2014-05-09T19:57:51Z"}
+{"number":14180,"rfc":63,"title":"Enforce the file system hierarchy more strictly for modules","ts":"2014-05-13T20:17:00Z"}
+{"number":14181,"rfc":71,"title":"Allow blocks in statics","ts":"2014-05-13T20:20:04Z"}
+{"number":14309,"rfc":79,"title":"Tracking bug for RFC 18 - undefined struct layout","ts":"2014-05-21T00:05:31Z"}
+{"number":14312,"rfc":60,"title":"Rename StrBuf to String","ts":"2014-05-21T02:39:15Z"}
+{"number":14373,"rfc":3,"title":"Implement RFC#2: Unused attribute lint","ts":"2014-05-23T05:50:05Z"}
+{"number":14419,"rfc":201,"title":"A generic way to wrap errors would be useful in the standard library","ts":"2014-05-25T11:00:53Z"}
+{"number":14466,"rfc":1826,"title":"Short doc url don't mention Rust version at all","ts":"2014-05-27T21:09:04Z"}
+{"number":14470,"rfc":109,"title":"Eliminate crate_id's","ts":"2014-05-27T22:48:47Z"}
+{"number":14473,"rfc":85,"title":"Tracking issue for RFC 20 - pattern macros","ts":"2014-05-27T22:56:37Z"}
+{"number":14504,"rfc":90,"title":"Tracking issue for RFC 21 - lexical syntax simplification","ts":"2014-05-29T02:14:12Z"}
+{"number":14516,"rfc":2535,"title":"Add ability to use or-patterns within expressions in match arms","ts":"2014-05-29T13:42:36Z"}
+{"number":14637,"rfc":86,"title":"Implement #[plugin_registrar]","ts":"2014-06-04T07:15:21Z"}
+{"number":14646,"rfc":69,"title":"Tracking issue for RFC 23 - byte string literals","ts":"2014-06-04T19:31:52Z"}
+{"number":14726,"rfc":207,"title":"Add hashmap, hashset, treemap, and treeset macros","ts":"2014-06-07T16:49:08Z"}
+{"number":14803,"rfc":92,"title":"Tracking issue for disallowing struct literals in ambiguous positions","ts":"2014-06-10T22:55:17Z"}
+{"number":14812,"rfc":93,"title":"Remove fmt! i18n (RFC 26)","ts":"2014-06-11T00:37:40Z"}
+{"number":14875,"rfc":1066,"title":"Failing destructors leak resources","ts":"2014-06-13T21:05:23Z"}
+{"number":14875,"rfc":1122,"title":"Failing destructors leak resources","ts":"2014-06-13T21:05:23Z"}
+{"number":14983,"rfc":198,"title":"Make String/str, Vec/[] conversions more ergonomic","ts":"2014-06-17T20:29:20Z"}
+{"number":14987,"rfc":100,"title":"Tracking issue for adding partial_cmp to PartialOrd","ts":"2014-06-17T22:56:40Z"}
+{"number":15023,"rfc":66,"title":"Better temporary lifetimes (tracking issue for RFC 66)","ts":"2014-06-19T00:19:24Z"}
+{"number":15036,"rfc":201,"title":"Serialization errors can only be created from the `Encoder`/`Decoder` methods","ts":"2014-06-19T09:55:13Z"}
+{"number":15060,"rfc":155,"title":"An impl on Vec<T> for trait T causes Vec::from_slice to disappear","ts":"2014-06-20T20:31:25Z"}
+{"number":15171,"rfc":139,"title":"librustc: Remove cross borrowing from mutable `Box`es to `&mut`.","ts":"2014-06-25T06:14:59Z"}
+{"number":15219,"rfc":2535,"title":"Variable labeling of complex match arms should be able to label the whole arm","ts":"2014-06-27T17:41:59Z"}
+{"number":15287,"rfc":107,"title":"Tracking issue for Pattern Guards with Bind-By-Move","ts":"2014-06-30T22:35:53Z"}
+{"number":15470,"rfc":1824,"title":"Allow documentation to be read from an external file","ts":"2014-07-06T04:29:52Z"}
+{"number":15552,"rfc":141,"title":"Implement lifetime elision","ts":"2014-07-09T15:19:08Z"}
+{"number":15628,"rfc":1054,"title":"&str.words should be using the unicode word boundary algorithm","ts":"2014-07-12T11:18:42Z"}
+{"number":15650,"rfc":1445,"title":"Add support for patterns referencing non-trivial statics","ts":"2014-07-13T22:07:39Z"}
+{"number":15701,"rfc":16,"title":"Tracking issue for stmt_expr_attributes: Add attributes to expressions, etc.","ts":"2014-07-15T22:40:32Z"}
+{"number":15701,"rfc":3808,"title":"Tracking issue for stmt_expr_attributes: Add attributes to expressions, etc.","ts":"2014-07-15T22:40:32Z"}
+{"number":15702,"rfc":2405,"title":"Track stability of path components","ts":"2014-07-16T00:02:38Z"}
+{"number":15722,"rfc":168,"title":"Implement new module import sugar","ts":"2014-07-16T17:17:49Z"}
+{"number":15759,"rfc":34,"title":"Tracking RFC 11 - bounded struct typarams","ts":"2014-07-17T22:30:30Z"}
+{"number":15802,"rfc":517,"title":"IO timeout usability improvements","ts":"2014-07-19T05:46:17Z"}
+{"number":16093,"rfc":131,"title":"Implement flexible target specs","ts":"2014-07-30T01:11:56Z"}
+{"number":16094,"rfc":130,"title":"Remove special borrowck treatment of Box","ts":"2014-07-30T01:15:27Z"}
+{"number":16095,"rfc":114,"title":"Implement unboxed closures","ts":"2014-07-30T01:20:19Z"}
+{"number":16135,"rfc":1066,"title":"Vec dtor might want to try harder on failure","ts":"2014-07-31T03:58:27Z"}
+{"number":16135,"rfc":1122,"title":"Vec dtor might want to try harder on failure","ts":"2014-07-31T03:58:27Z"}
+{"number":16230,"rfc":194,"title":"Add a cfg_attr syntax extension","ts":"2014-08-04T00:59:24Z"}
+{"number":16281,"rfc":123,"title":"Rename Share to Sync","ts":"2014-08-05T21:04:04Z"}
+{"number":16293,"rfc":132,"title":"Implement UFCS (Tracking RFC 132)","ts":"2014-08-06T09:13:13Z"}
+{"number":16436,"rfc":430,"title":"API conventions cleanup","ts":"2014-08-12T05:05:32Z"}
+{"number":16461,"rfc":169,"title":" Replace `use id = path;` with `use path as id;`","ts":"2014-08-12T22:13:25Z"}
+{"number":16462,"rfc":192,"title":"Implement generalized object and type parameter bounds","ts":"2014-08-12T22:15:04Z"}
+{"number":16463,"rfc":136,"title":"Feature gate public items in private APIs","ts":"2014-08-12T22:15:36Z"}
+{"number":16464,"rfc":116,"title":"Feature gate import shadowing","ts":"2014-08-12T22:20:04Z"}
+{"number":16541,"rfc":203,"title":"feature request: `Compose` trait for strings and functions","ts":"2014-08-16T22:43:40Z"}
+{"number":16545,"rfc":344,"title":"Lint warning names should be more consistent","ts":"2014-08-17T01:33:04Z"}
+{"number":16610,"rfc":231,"title":"librustc: Require the `ref` keyword to get by-reference closure","ts":"2014-08-19T19:56:34Z"}
+{"number":16640,"rfc":231,"title":"Closure kind inference: infer whether a closure is `Fn`, `FnMut`, etc","ts":"2014-08-20T22:44:07Z"}
+{"number":16713,"rfc":235,"title":"add #[experimental] as_string/as_vec functions","ts":"2014-08-24T00:54:04Z"}
+{"number":16772,"rfc":435,"title":"CString behaves strangely with regard to *const and *mut","ts":"2014-08-26T21:54:41Z"}
+{"number":16779,"rfc":160,"title":"Implement if-let","ts":"2014-08-27T01:56:54Z"}
+{"number":16810,"rfc":199,"title":"Implement conventions for ownership variants","ts":"2014-08-28T05:08:06Z"}
+{"number":16819,"rfc":218,"title":"`#[cfg]` on struct field permits empty unusable struct","ts":"2014-08-28T13:56:13Z"}
+{"number":16948,"rfc":599,"title":"\"Explicit lifetime bound required\" message should give suggestions","ts":"2014-09-02T21:05:01Z"}
+{"number":16950,"rfc":184,"title":"Implement tuple indexing","ts":"2014-09-03T00:29:00Z"}
+{"number":16951,"rfc":164,"title":"Feature gate some slice pattern features","ts":"2014-09-03T01:24:41Z"}
+{"number":16967,"rfc":202,"title":"Futureproof subslice syntax","ts":"2014-09-03T17:27:05Z"}
+{"number":16968,"rfc":212,"title":"Restore int fallback","ts":"2014-09-03T17:33:42Z"}
+{"number":17059,"rfc":155,"title":"Require inherent impls to be located adjacent to their types","ts":"2014-09-07T02:15:02Z"}
+{"number":17151,"rfc":2845,"title":"Conflicting method names in the same trait hierachy can only ever be called with UFCS syntax","ts":"2014-09-10T20:09:54Z"}
+{"number":17177,"rfc":198,"title":"Implement overloaded slice notation","ts":"2014-09-11T21:01:31Z"}
+{"number":17307,"rfc":195,"title":"Implement associated items","ts":"2014-09-16T17:06:01Z"}
+{"number":17320,"rfc":216,"title":"Implement \"entry\" API for maps","ts":"2014-09-16T22:21:16Z"}
+{"number":17323,"rfc":234,"title":"Add variants to the type namespace","ts":"2014-09-16T23:27:40Z"}
+{"number":17325,"rfc":230,"title":"Remove libgreen and runtime abstractions","ts":"2014-09-16T23:30:32Z"}
+{"number":17378,"rfc":216,"title":"implement entry API for HashMap","ts":"2014-09-18T21:08:39Z"}
+{"number":17489,"rfc":221,"title":"Rename task failure to task panic","ts":"2014-09-23T21:10:59Z"}
+{"number":17490,"rfc":194,"title":"Overhaul the `#[cfg(..)]` pattern syntax","ts":"2014-09-23T21:14:55Z"}
+{"number":17583,"rfc":461,"title":"start work on a new implementation of TLS","ts":"2014-09-27T03:39:27Z"}
+{"number":17657,"rfc":135,"title":"Implement where clauses","ts":"2014-09-30T17:47:44Z"}
+{"number":17670,"rfc":255,"title":"Tracking issue for enforcing object safety when coercing to an object","ts":"2014-10-01T02:06:21Z"}
+{"number":17687,"rfc":214,"title":"Tracking issue for `while let`","ts":"2014-10-01T16:35:20Z"}
+{"number":17718,"rfc":246,"title":"Implement global constants, alter the meaning of `static`","ts":"2014-10-02T19:17:03Z"}
+{"number":17747,"rfc":201,"title":"Implement error interoperation","ts":"2014-10-03T18:23:00Z"}
+{"number":17822,"rfc":383,"title":"Lifetime elision on methods can easily create obscure errors.","ts":"2014-10-06T16:13:22Z"}
+{"number":17861,"rfc":341,"title":"Remove virtual structs","ts":"2014-10-07T23:15:39Z"}
+{"number":17862,"rfc":342,"title":"Reserve abstract, virtual, override keywords","ts":"2014-10-07T23:19:06Z"}
+{"number":17863,"rfc":240,"title":"Tighten up conventions with unsafe apis","ts":"2014-10-07T23:47:05Z"}
+{"number":18046,"rfc":379,"title":"Remove reflection","ts":"2014-10-14T22:36:31Z"}
+{"number":18062,"rfc":326,"title":"Restrict \"\\xXX\" to ASCII (0x00 -- 0x7F) ","ts":"2014-10-15T15:38:23Z"}
+{"number":18063,"rfc":1123,"title":"StrSlice should have split_at","ts":"2014-10-15T15:56:05Z"}
+{"number":18073,"rfc":356,"title":"Remove module prefixes from type names","ts":"2014-10-15T19:05:26Z"}
+{"number":18074,"rfc":344,"title":"Propagate recent RFC for naming conventions","ts":"2014-10-15T19:08:20Z"}
+{"number":18102,"rfc":507,"title":"Many feature gates are not checked in macros","ts":"2014-10-16T21:31:01Z"}
+{"number":18117,"rfc":435,"title":"Incorrect const-ness on CString::new argument","ts":"2014-10-17T11:41:01Z"}
+{"number":18125,"rfc":435,"title":"Split CString::new into CString::new and CString::new_owned","ts":"2014-10-17T16:57:16Z"}
+{"number":18219,"rfc":385,"title":"Tracking issue for RFC PR 385 - module system cleanup","ts":"2014-10-22T02:15:06Z"}
+{"number":18241,"rfc":1422,"title":"Trait re-exports fail due to privacy of containing module","ts":"2014-10-22T20:03:19Z"}
+{"number":18264,"rfc":459,"title":"Change the way type variables are printed in diagnostics","ts":"2014-10-23T20:50:18Z"}
+{"number":18424,"rfc":235,"title":"Implement collections reform","ts":"2014-10-29T15:34:44Z"}
+{"number":18465,"rfc":339,"title":"Byte string literals should have a type of a fixed size","ts":"2014-10-30T22:21:35Z"}
+{"number":18466,"rfc":236,"title":"Ensure libraries enforce correct error conventions","ts":"2014-10-30T22:26:21Z"}
+{"number":18469,"rfc":401,"title":"Implement revised coercion rules","ts":"2014-10-30T22:58:19Z"}
+{"number":18473,"rfc":403,"title":"Implement the -l flag for native linking","ts":"2014-10-31T00:01:34Z"}
+{"number":18478,"rfc":390,"title":"Implement namespaced enums","ts":"2014-10-31T04:39:25Z"}
+{"number":18499,"rfc":404,"title":"Tracking issue for RFC: Tweak the compiler's default linkage for dylibs","ts":"2014-10-31T21:55:45Z"}
+{"number":18541,"rfc":3834,"title":"Control visibility of dylib symbols","ts":"2014-11-02T16:56:57Z"}
+{"number":18598,"rfc":982,"title":"Tracking Issue for DST/custom coercions","ts":"2014-11-04T01:25:06Z"}
+{"number":18635,"rfc":378,"title":"Implement parse macro!() / macro![] as expr (RFC 378)","ts":"2014-11-04T23:07:40Z"}
+{"number":18639,"rfc":387,"title":"Implement higher-ranked trait bounds","ts":"2014-11-04T23:53:54Z"}
+{"number":18640,"rfc":369,"title":"Simplify numeric traits","ts":"2014-11-04T23:57:41Z"}
+{"number":18641,"rfc":418,"title":"Un-feature-gate struct variants","ts":"2014-11-05T00:06:52Z"}
+{"number":18700,"rfc":944,"title":"No way to have + or * as separator token in macros","ts":"2014-11-06T16:28:05Z"}
+{"number":18875,"rfc":587,"title":"Finalize unboxed closure feature gates for 1.0","ts":"2014-11-11T16:40:53Z"}
+{"number":18904,"rfc":380,"title":"Stabilize parts of std::fmt","ts":"2014-11-12T19:22:42Z"}
+{"number":19004,"rfc":2229,"title":"Closure tries to borrow &mut to entire struct, when only a field is required","ts":"2014-11-16T14:05:03Z"}
+{"number":19032,"rfc":586,"title":"Coherence and blanket impls interact in a suboptimal fashion with generic impls","ts":"2014-11-17T14:34:08Z"}
+{"number":19088,"rfc":463,"title":"Tracking issue for RFC 463 - tokenise idents immediately after a literal as part of the literal","ts":"2014-11-18T22:40:13Z"}
+{"number":19091,"rfc":430,"title":"Tracking RFC 430 - conform to naming conventions","ts":"2014-11-18T22:57:39Z"}
+{"number":19092,"rfc":438,"title":"Tracking RFC 438 - precedence of + in type grammar","ts":"2014-11-18T23:09:14Z"}
+{"number":19148,"rfc":439,"title":"Implement cmp and ops reform","ts":"2014-11-20T17:13:34Z"}
+{"number":19175,"rfc":461,"title":"Overhaul thread local storage","ts":"2014-11-21T06:35:37Z"}
+{"number":19240,"rfc":834,"title":"Consider building the standard library with Cargo","ts":"2014-11-23T14:45:34Z"}
+{"number":19324,"rfc":445,"title":"Adhere to extension trait conventions","ts":"2014-11-25T23:47:26Z"}
+{"number":19390,"rfc":459,"title":"Tracking issue for RFC 459 - Disallow type/lifetime parameter shadowing","ts":"2014-11-29T02:56:26Z"}
+{"number":19435,"rfc":502,"title":"Iterator reform broke reimplementations of methods now in IteratorExt","ts":"2014-12-01T10:58:07Z"}
+{"number":19469,"rfc":450,"title":"Un-feature gate `if let`, `while let`, tuple indexing","ts":"2014-12-02T22:16:36Z"}
+{"number":19597,"rfc":508,"title":"Provide a syntax extension to derive traits for a newtype","ts":"2014-12-06T16:57:43Z"}
+{"number":19607,"rfc":490,"title":"Tracking issue for RFC 490 - DST syntax changes","ts":"2014-12-06T22:19:09Z"}
+{"number":19610,"rfc":519,"title":"Task panic should default to aborting process","ts":"2014-12-07T03:38:00Z"}
+{"number":19733,"rfc":1122,"title":"Mutable Pointer Aliasing Rules are Unclear for Unsafe Code","ts":"2014-12-11T15:56:41Z"}
+{"number":19733,"rfc":1643,"title":"Mutable Pointer Aliasing Rules are Unclear for Unsafe Code","ts":"2014-12-11T15:56:41Z"}
+{"number":19739,"rfc":446,"title":"Tracking issue for RFC 446 - ES6-style unicode escapes","ts":"2014-12-11T16:51:23Z"}
+{"number":19903,"rfc":509,"title":"Add RingBuf::as_slices as per collections reform v2.","ts":"2014-12-16T04:03:15Z"}
+{"number":19908,"rfc":486,"title":"Tracking issue for `std::ascii` reform (RFC 486)","ts":"2014-12-16T06:09:20Z"}
+{"number":19946,"rfc":509,"title":"[hashmap] Adds `drain`: a way to sneak out the elements while clearing a map.","ts":"2014-12-17T03:33:35Z"}
+{"number":19986,"rfc":509,"title":"Tracking issue for collections reform part 2 (RFC 509)","ts":"2014-12-18T19:06:23Z"}
+{"number":19999,"rfc":520,"title":"Tracking issue for RFC 520: change fixed length array syntax","ts":"2014-12-19T00:41:48Z"}
+{"number":20000,"rfc":522,"title":"Tracking issue for RFC 522: allow `Self` type in impls","ts":"2014-12-19T00:56:58Z"}
+{"number":20008,"rfc":453,"title":"Macro reform (Tracking issue for RFC 453)","ts":"2014-12-19T03:37:20Z"}
+{"number":20013,"rfc":504,"title":"Tracking issue for splitting Show into String and Show (RFC 504)","ts":"2014-12-19T08:08:44Z"}
+{"number":20021,"rfc":2500,"title":"Permit impl methods whose bounds cannot be satisfied to have no body","ts":"2014-12-19T10:36:16Z"}
+{"number":20034,"rfc":474,"title":"Implement path reform","ts":"2014-12-19T17:15:14Z"}
+{"number":20041,"rfc":3254,"title":"Tracking issue for type equality constraints in where clauses","ts":"2014-12-19T20:03:31Z"}
+{"number":20068,"rfc":503,"title":"Tracking issue for prelude stabilization (RFC 503)","ts":"2014-12-20T08:05:45Z"}
+{"number":20314,"rfc":837,"title":"Safe methods in std::io allow reading uninit memory","ts":"2014-12-29T23:39:38Z"}
+{"number":20352,"rfc":526,"title":"Tracking issue for Unicode enforcement in `std::fmt` (RFC 526)","ts":"2014-12-30T23:03:10Z"}
+{"number":20361,"rfc":532,"title":"Tracking issue for RFC #532: change `mod` to `self` in use items","ts":"2014-12-31T02:56:00Z"}
+{"number":20362,"rfc":534,"title":"Tracking Issue for RFC 534: rename deriving to derive","ts":"2014-12-31T03:12:55Z"}
+{"number":20444,"rfc":494,"title":"Tracking issue for stabilize c_str, c_vec (RFC 494)","ts":"2015-01-02T22:50:42Z"}
+{"number":20445,"rfc":507,"title":"Implement stability attribute overhaul","ts":"2015-01-02T22:56:52Z"}
+{"number":20496,"rfc":179,"title":"Implement new &mut pattern syntax","ts":"2015-01-04T01:23:29Z"}
+{"number":20497,"rfc":546,"title":"Remove default Sized bound on trait Self param","ts":"2015-01-04T01:28:49Z"}
+{"number":20561,"rfc":501,"title":"Tracking issue for Consistent no-prelude attribute (RFC 501)","ts":"2015-01-05T05:56:57Z"}
+{"number":20563,"rfc":550,"title":"Macro input future proofing","ts":"2015-01-05T06:51:32Z"}
+{"number":20598,"rfc":447,"title":"Tracking issue for Prohibit unused type parameters in impls (RFC 447)","ts":"2015-01-05T22:46:09Z"}
+{"number":20639,"rfc":544,"title":"Tracking issue for Rename `int/uint` to `isize/usize` (RFC 544)","ts":"2015-01-06T16:56:19Z"}
+{"number":20724,"rfc":558,"title":"Tracking issue for RFC 558: require parentheses for chained comparisons","ts":"2015-01-08T00:21:36Z"}
+{"number":20871,"rfc":587,"title":"Make return type of the `Fn` traits an associated type","ts":"2015-01-10T14:03:02Z"}
+{"number":21019,"rfc":587,"title":"Make the return type of `Fn` trait an associated type","ts":"2015-01-12T16:20:50Z"}
+{"number":21070,"rfc":517,"title":"Tracking issue for RFC 517: IO reform","ts":"2015-01-13T00:30:13Z"}
+{"number":21198,"rfc":769,"title":"new scoping rules for safe dtors may benefit from variance on type params","ts":"2015-01-15T15:12:50Z"}
+{"number":21407,"rfc":736,"title":"Functional record update should respect privacy (or consume a non-Copy source)","ts":"2015-01-19T23:01:26Z"}
+{"number":21432,"rfc":241,"title":"Tracking issue for deref coercions RFC","ts":"2015-01-20T19:02:06Z"}
+{"number":21436,"rfc":565,"title":"Audit fmt::{Display,Debug} implementations (also rename from String/Show)","ts":"2015-01-20T19:59:33Z"}
+{"number":21527,"rfc":587,"title":"Make return type of fn traits an assoc type","ts":"2015-01-22T22:02:05Z"}
+{"number":21657,"rfc":769,"title":" Add `CodeExtent::Remainder` variant; pre-req for new scoping/drop rules.","ts":"2015-01-26T15:17:42Z"}
+{"number":21690,"rfc":3514,"title":"Imprecise floating point operations (fast-math)","ts":"2015-01-27T14:14:37Z"}
+{"number":21748,"rfc":1214,"title":"&[Trait] should probably not be allowed","ts":"2015-01-29T14:26:40Z"}
+{"number":21809,"rfc":3550,"title":"remove Copy impls from remaining iterators","ts":"2015-01-31T16:00:46Z"}
+{"number":21836,"rfc":803,"title":"Implement type ascription.","ts":"2015-02-01T08:02:58Z"}
+{"number":21846,"rfc":936,"title":"Revert \"remove Copy impls from remaining iterators\"","ts":"2015-02-01T21:36:10Z"}
+{"number":21879,"rfc":702,"title":"Tracking issue fo RFC #702: `..` syntax for FullRange","ts":"2015-02-03T01:26:34Z"}
+{"number":21903,"rfc":1733,"title":"Trait bounds are not yet enforced in type definitions","ts":"2015-02-03T18:30:41Z"}
+{"number":21923,"rfc":556,"title":"Audit raw pointer to reference conventions","ts":"2015-02-04T06:06:33Z"}
+{"number":21930,"rfc":533,"title":"Restrictions on moves into and out-from fixed-length arrays.","ts":"2015-02-04T11:50:33Z"}
+{"number":21931,"rfc":469,"title":"Tracking issue for feature-gate box patterns (RFC 469)","ts":"2015-02-04T15:20:21Z"}
+{"number":21953,"rfc":1214,"title":"declaration of non-object-safe trait object type should be invalid","ts":"2015-02-05T03:58:47Z"}
+{"number":21963,"rfc":533,"title":"Forbid some moves out of array elements (RFC #533)","ts":"2015-02-05T14:45:37Z"}
+{"number":21974,"rfc":1214,"title":"Treatment of regions in trait matching is perhaps too simplistic","ts":"2015-02-05T18:38:25Z"}
+{"number":22012,"rfc":809,"title":"Propagate container across object cast","ts":"2015-02-06T17:13:21Z"}
+{"number":22015,"rfc":1013,"title":"std: Add a `net` module for TCP/UDP","ts":"2015-02-06T18:35:24Z"}
+{"number":22020,"rfc":560,"title":"Tracking issue for Integer Overflow (RFC 560)","ts":"2015-02-06T20:46:04Z"}
+{"number":22077,"rfc":1214,"title":"Trait implementation accepts wrong lifetime in method signature with associated type","ts":"2015-02-08T05:10:00Z"}
+{"number":22137,"rfc":593,"title":"Make Self a keyword","ts":"2015-02-10T10:19:24Z"}
+{"number":22141,"rfc":601,"title":"Replace `be` reserved word with `become`","ts":"2015-02-10T12:22:27Z"}
+{"number":22172,"rfc":735,"title":"Partial implementation for UFCS trait-less associated paths.","ts":"2015-02-11T08:32:08Z"}
+{"number":22181,"rfc":809,"title":"`box` and `in` expressions (tracking issue for RFC 809)","ts":"2015-02-11T16:27:32Z"}
+{"number":22203,"rfc":572,"title":"Tracking issue for RFC #572: feature gate unused attributes","ts":"2015-02-12T02:12:26Z"}
+{"number":22211,"rfc":599,"title":"Tracking issue for Introduce a default object lifetime bound (RFC 599)","ts":"2015-02-12T08:14:58Z"}
+{"number":22212,"rfc":738,"title":"Tracking issue for Support variance for type parameters (RFC 738)","ts":"2015-02-12T08:20:32Z"}
+{"number":22246,"rfc":1214,"title":"Associated type lifetime bounds are underconstrained","ts":"2015-02-12T22:11:40Z"}
+{"number":22251,"rfc":458,"title":"Tracking issue for Improve the Send trait (RFC 458)","ts":"2015-02-13T02:55:25Z"}
+{"number":22414,"rfc":832,"title":"Tracking issue:  Add back `Vec::from_elem` (RFC 832)","ts":"2015-02-16T18:38:16Z"}
+{"number":22436,"rfc":1214,"title":"Require assoc types to outlive struct they are referenced from","ts":"2015-02-17T09:42:15Z"}
+{"number":22462,"rfc":1122,"title":"Macro hygiene for patterns breaks due to static/const in scope","ts":"2015-02-17T19:43:05Z"}
+{"number":22467,"rfc":823,"title":"Tracking issue for Simplify `std::hash` (RFC 823)","ts":"2015-02-17T23:40:40Z"}
+{"number":22469,"rfc":592,"title":"Tracking issue for CStr, the dereferenced complement to CString (RFC 592)","ts":"2015-02-18T00:02:51Z"}
+{"number":22470,"rfc":840,"title":"Tracking issue for Get panics out of std::ffi::CString (RFC 840)","ts":"2015-02-18T00:27:16Z"}
+{"number":22479,"rfc":580,"title":"Tracking issue for Rename some of the standard collections for consistency and clarity (RFC 580)","ts":"2015-02-18T04:56:15Z"}
+{"number":22492,"rfc":563,"title":"Remove ndebug and replace with compiler flags (RFC 563)","ts":"2015-02-18T18:53:47Z"}
+{"number":22496,"rfc":544,"title":"Change suffixes to `isize` and `usize`","ts":"2015-02-18T19:39:57Z"}
+{"number":22563,"rfc":735,"title":"Don't require impls next to structs","ts":"2015-02-20T05:50:01Z"}
+{"number":22607,"rfc":517,"title":"Establish conventions for macro internals","ts":"2015-02-20T23:27:45Z"}
+{"number":22741,"rfc":2295,"title":"No way to portably find if OsStr has a particular prefix","ts":"2015-02-23T23:06:59Z"}
+{"number":22816,"rfc":911,"title":"[Pending RFC] Const functions and inherent methods.","ts":"2015-02-25T22:10:57Z"}
+{"number":22930,"rfc":921,"title":"[RFC] Entry API v3: replace Entry::get with Entry::default and Entry::default_with","ts":"2015-03-01T14:54:55Z"}
+{"number":22932,"rfc":2795,"title":"panic!(\"{}\") shouldn't compile","ts":"2015-03-01T15:37:40Z"}
+{"number":23016,"rfc":936,"title":"[RFC] Split `Copy` trait in two traits: `Pod` and `Copy`","ts":"2015-03-04T05:03:27Z"}
+{"number":23034,"rfc":937,"title":"If while let multiple patterns","ts":"2015-03-04T17:14:24Z"}
+{"number":23055,"rfc":574,"title":"Tracking issue for Replace `Vec::drain` by a method that accepts a range parameter (RFC 574)","ts":"2015-03-05T04:53:24Z"}
+{"number":23083,"rfc":640,"title":"Implement Debug Improvments","ts":"2015-03-05T19:58:14Z"}
+{"number":23086,"rfc":1023,"title":"Forward compatibility hazard from coherence rules","ts":"2015-03-05T21:13:33Z"}
+{"number":23121,"rfc":495,"title":"Tracking issue for RFC #495 (features `slice_patterns` and `advanced_slice_patterns`)","ts":"2015-03-06T16:18:11Z"}
+{"number":23121,"rfc":2359,"title":"Tracking issue for RFC #495 (features `slice_patterns` and `advanced_slice_patterns`)","ts":"2015-03-06T16:18:11Z"}
+{"number":23171,"rfc":953,"title":"Overloaded augmented assignments (`a += b`)","ts":"2015-03-08T07:57:45Z"}
+{"number":23369,"rfc":980,"title":"Add read_all to std:io::Read to parallel write_all in std::io::Write.","ts":"2015-03-14T20:10:33Z"}
+{"number":23386,"rfc":978,"title":"Misleading documentation on into_inner methods of I/O writers","ts":"2015-03-15T09:29:20Z"}
+{"number":23416,"rfc":803,"title":"Tracking issue for RFC 803, \"Type ascription\"","ts":"2015-03-16T18:12:35Z"}
+{"number":23416,"rfc":3307,"title":"Tracking issue for RFC 803, \"Type ascription\"","ts":"2015-03-16T18:12:35Z"}
+{"number":23420,"rfc":968,"title":"Implement tweak to closure grammar","ts":"2015-03-16T20:16:14Z"}
+{"number":23442,"rfc":1122,"title":"associated type does not live long enough","ts":"2015-03-17T13:52:27Z"}
+{"number":23442,"rfc":1214,"title":"associated type does not live long enough","ts":"2015-03-17T13:52:27Z"}
+{"number":23508,"rfc":921,"title":"Tracking issue for Entry API V3","ts":"2015-03-19T06:20:37Z"}
+{"number":23533,"rfc":940,"title":"Tweak how hyphens in crate names are allowed","ts":"2015-03-19T22:12:07Z"}
+{"number":23535,"rfc":1122,"title":"Replace zeroing-on-drop with filling-on-drop.","ts":"2015-03-19T23:26:21Z"}
+{"number":23547,"rfc":909,"title":"Tracking issue for Move `std::thread_local::*` into `std::thread` (RFC 909)","ts":"2015-03-20T06:08:43Z"}
+{"number":23549,"rfc":2700,"title":"Stabilize std::num","ts":"2015-03-20T06:53:26Z"}
+{"number":23567,"rfc":529,"title":"Implement generic conversion traits","ts":"2015-03-20T21:26:18Z"}
+{"number":23606,"rfc":1062,"title":"Implement associated constants","ts":"2015-03-22T11:36:39Z"}
+{"number":23606,"rfc":2700,"title":"Implement associated constants","ts":"2015-03-22T11:36:39Z"}
+{"number":23790,"rfc":1521,"title":"make Copy: Clone","ts":"2015-03-27T19:03:07Z"}
+{"number":23820,"rfc":2930,"title":"Fix massive performance issue in read_to_end","ts":"2015-03-29T02:02:18Z"}
+{"number":23872,"rfc":879,"title":"Lex binary and octal literals more eagerly.","ts":"2015-03-30T23:11:24Z"}
+{"number":23911,"rfc":979,"title":"Tracking issue for \"Align the count parameter of splitn with other languages\" (RFC 979)","ts":"2015-03-31T22:32:22Z"}
+{"number":23947,"rfc":2700,"title":"Re-add min_value, max_value methods","ts":"2015-04-01T18:37:00Z"}
+{"number":24010,"rfc":1733,"title":"Error extending Fn trait then using it as a trait object: the value of the associated type `Output must be specified","ts":"2015-04-03T16:04:35Z"}
+{"number":24111,"rfc":911,"title":"const fn tracking issue (RFC 911)","ts":"2015-04-06T14:25:48Z"}
+{"number":24118,"rfc":888,"title":"Implement compiler fences","ts":"2015-04-06T17:43:15Z"}
+{"number":24133,"rfc":1057,"title":"Add `Sync` to the bounds in `io::Error`","ts":"2015-04-07T00:55:10Z"}
+{"number":24184,"rfc":1058,"title":"Replace slice methods tail(), init() with pop_first(), pop_last()","ts":"2015-04-08T05:25:38Z"}
+{"number":24222,"rfc":1048,"title":"Deprecate std::fs::soft_link in favor of platform-specific versions","ts":"2015-04-09T07:36:14Z"}
+{"number":24263,"rfc":639,"title":"discriminant_value intrinsic -- tracking issue for 639","ts":"2015-04-10T10:06:36Z"}
+{"number":24263,"rfc":1696,"title":"discriminant_value intrinsic -- tracking issue for 639","ts":"2015-04-10T10:06:36Z"}
+{"number":24266,"rfc":218,"title":"Empty struct with braces tracking issue (RFC 218)","ts":"2015-04-10T13:26:42Z"}
+{"number":24278,"rfc":1122,"title":"name-based comparison in new label-shadowing check has likely hygiene issues.","ts":"2015-04-10T15:35:20Z"}
+{"number":24292,"rfc":1066,"title":"std::thread::JoinGuard (and scoped) are unsound because of reference cycles","ts":"2015-04-10T18:19:14Z"}
+{"number":24346,"rfc":2091,"title":"Backtrace does not include file and line number on non-Linux platforms","ts":"2015-04-12T10:48:23Z"}
+{"number":24443,"rfc":771,"title":"Tracking issue for Std::iter::{once, empty} (RFC 771)","ts":"2015-04-15T04:26:52Z"}
+{"number":24451,"rfc":1122,"title":"Rename test option --nocapture to --no-capture","ts":"2015-04-15T07:44:17Z"}
+{"number":24456,"rfc":1066,"title":"`mem::forget` is unsafe, but can be written in entirely safe code","ts":"2015-04-15T10:37:05Z"}
+{"number":24461,"rfc":1214,"title":"Prohibit unconstrained lifetimes that appear in associated types","ts":"2015-04-15T13:31:22Z"}
+{"number":24538,"rfc":1030,"title":"Add Default/ToOwned/IntoIterator to the prelude","ts":"2015-04-17T21:16:51Z"}
+{"number":24543,"rfc":1054,"title":"Rename str::words to str::split_whitespace","ts":"2015-04-17T23:50:42Z"}
+{"number":24564,"rfc":1505,"title":"Provide support for arbitrary width atomics from 16bit to 2x word size (u16, u32, u64, u128)","ts":"2015-04-18T18:50:20Z"}
+{"number":24564,"rfc":1543,"title":"Provide support for arbitrary width atomics from 16bit to 2x word size (u16, u32, u64, u128)","ts":"2015-04-18T18:50:20Z"}
+{"number":24622,"rfc":1214,"title":"Mismatched assumptions for interaction between associated type and lifetime in trait","ts":"2015-04-20T11:06:49Z"}
+{"number":24645,"rfc":1102,"title":"Consider renaming `.connect()` to `.join()`","ts":"2015-04-20T23:12:15Z"}
+{"number":24796,"rfc":1044,"title":"Tracking issue for std::fs extensions (RFC #1044)","ts":"2015-04-24T23:40:46Z"}
+{"number":24874,"rfc":1040,"title":"Tracking issue for Duration Reform (RFC 1040)","ts":"2015-04-27T22:30:45Z"}
+{"number":24910,"rfc":1096,"title":"Remove #[static_assert]","ts":"2015-04-28T20:51:03Z"}
+{"number":24928,"rfc":1102,"title":"[Not serious] Language not unstable enough","ts":"2015-04-29T03:43:10Z"}
+{"number":25186,"rfc":1066,"title":"Tracking issue for Alter mem::forget to be safe (RFC 1066)","ts":"2015-05-07T17:23:40Z"}
+{"number":25212,"rfc":1156,"title":"dropck: must assume `Box<Trait + 'a>` has a destructor of interest.","ts":"2015-05-08T13:25:25Z"}
+{"number":25359,"rfc":1119,"title":"libcore/Result - Add an `expect` method that prints a message and the `Err` value","ts":"2015-05-13T06:13:59Z"}
+{"number":25570,"rfc":1229,"title":"Const indexing and friends","ts":"2015-05-18T14:39:59Z"}
+{"number":25619,"rfc":1047,"title":"Implement socket timeouts","ts":"2015-05-19T18:33:12Z"}
+{"number":25628,"rfc":1129,"title":"[RFC] add IndexAssign trait","ts":"2015-05-19T23:31:08Z"}
+{"number":25662,"rfc":1236,"title":"Unclear safety of `std::thread::catch_panic`","ts":"2015-05-20T21:30:51Z"}
+{"number":25664,"rfc":1372,"title":"rust-lang repos that do not declare licenses","ts":"2015-05-20T22:33:53Z"}
+{"number":25664,"rfc":2044,"title":"rust-lang repos that do not declare licenses","ts":"2015-05-20T22:33:53Z"}
+{"number":25692,"rfc":1214,"title":"[[T]] is allowed in structs","ts":"2015-05-21T22:54:06Z"}
+{"number":25701,"rfc":1214,"title":"[WIP] Check more things for well-formedness","ts":"2015-05-22T12:13:34Z"}
+{"number":25733,"rfc":2133,"title":"ICE when passing large fixed-size array as T:Clone via T:Copy","ts":"2015-05-23T15:02:30Z"}
+{"number":25839,"rfc":1123,"title":"Implement str::split_at (RFC 1123)","ts":"2015-05-27T21:03:10Z"}
+{"number":25860,"rfc":1214,"title":"Implied bounds on nested references + variance = soundness hole","ts":"2015-05-28T17:37:18Z"}
+{"number":25976,"rfc":839,"title":"Implement Extend<&T> where T: Copy for collections","ts":"2015-06-02T23:33:34Z"}
+{"number":25977,"rfc":1014,"title":"Don't panic when stdout doesn't exist","ts":"2015-06-02T23:38:19Z"}
+{"number":26179,"rfc":1131,"title":"Meta tracking issue for branch hints (RFC 1131)","ts":"2015-06-10T15:24:34Z"}
+{"number":26438,"rfc":1156,"title":"Tracking issue for Adjust default object bounds (RFC 1156)","ts":"2015-06-19T20:34:25Z"}
+{"number":26470,"rfc":1359,"title":"std: Allow to spawn a process as a session leader on UNIX","ts":"2015-06-21T14:56:05Z"}
+{"number":26473,"rfc":1193,"title":"Change `missing_docs` lint to detect const and static items","ts":"2015-06-21T16:28:59Z"}
+{"number":26499,"rfc":2295,"title":"Add starts_with and ends_with to OsStr","ts":"2015-06-22T12:32:12Z"}
+{"number":26598,"rfc":1177,"title":"Allow using an undeclared '_ as an anonymous input or inference region.","ts":"2015-06-26T17:19:13Z"}
+{"number":26656,"rfc":1238,"title":"dropck can be bypassed via a trait object method","ts":"2015-06-29T16:25:51Z"}
+{"number":26697,"rfc":1152,"title":"Add conversions from Box<str> and String","ts":"2015-07-01T02:08:52Z"}
+{"number":26743,"rfc":1212,"title":"Add a method `lines_any` to `BufRead`","ts":"2015-07-02T19:06:59Z"}
+{"number":26772,"rfc":1252,"title":"Fix different behaviour of OpenOptions between Windows en Linux","ts":"2015-07-04T16:59:29Z"}
+{"number":26809,"rfc":1291,"title":"liblibc: correct Linux ioctl request type","ts":"2015-07-05T22:15:44Z"}
+{"number":26848,"rfc":1229,"title":"allow constant evaluation of function calls","ts":"2015-07-07T11:12:30Z"}
+{"number":26900,"rfc":1102,"title":"Rename SliceConcatExt::connect to join","ts":"2015-07-08T21:36:47Z"}
+{"number":26905,"rfc":1234,"title":"DST coercions are prevented by phantom data","ts":"2015-07-08T23:25:01Z"}
+{"number":26906,"rfc":1058,"title":"Rename slice::{tail, init} per RFC 1058","ts":"2015-07-08T23:33:23Z"}
+{"number":26925,"rfc":2133,"title":"`#[derive]` sometimes uses incorrect bounds (aka lack of \"perfect derive\")","ts":"2015-07-09T21:58:55Z"}
+{"number":26925,"rfc":3107,"title":"`#[derive]` sometimes uses incorrect bounds (aka lack of \"perfect derive\")","ts":"2015-07-09T21:58:55Z"}
+{"number":26950,"rfc":2930,"title":"Add specializations of read_to_end for Stdin and File using uninitialised buffers","ts":"2015-07-10T21:41:30Z"}
+{"number":27000,"rfc":1209,"title":"syntax: Allow semi tokens after macro ty/path","ts":"2015-07-12T22:56:37Z"}
+{"number":27060,"rfc":1240,"title":"repr(packed) allows invalid unaligned loads","ts":"2015-07-16T03:15:21Z"}
+{"number":27060,"rfc":1399,"title":"repr(packed) allows invalid unaligned loads","ts":"2015-07-16T03:15:21Z"}
+{"number":27062,"rfc":1174,"title":"Add IntoRaw{Fd, Socket, Handle} traits","ts":"2015-07-16T04:38:45Z"}
+{"number":27215,"rfc":1228,"title":"desugaring-based placement-in (just in, no box); take-5 branch","ts":"2015-07-22T13:39:55Z"}
+{"number":27245,"rfc":873,"title":"Allow macros in type positions","ts":"2015-07-23T20:21:50Z"}
+{"number":27259,"rfc":1193,"title":"Implement a cap on lints on the rustc CLI","ts":"2015-07-24T16:04:55Z"}
+{"number":27260,"rfc":2834,"title":"rustc: Add a --cap-lints flag to the compiler","ts":"2015-07-24T16:06:59Z"}
+{"number":27336,"rfc":213,"title":"Tracking Issue for RFC 213: Default Type Parameter Fallback","ts":"2015-07-27T22:17:02Z"}
+{"number":27336,"rfc":1398,"title":"Tracking Issue for RFC 213: Default Type Parameter Fallback","ts":"2015-07-27T22:17:02Z"}
+{"number":27336,"rfc":2321,"title":"Tracking Issue for RFC 213: Default Type Parameter Fallback","ts":"2015-07-27T22:17:02Z"}
+{"number":27389,"rfc":1183,"title":"Tracking issue for changing the global, default allocator (RFC 1974)","ts":"2015-07-29T21:37:51Z"}
+{"number":27389,"rfc":1974,"title":"Tracking issue for changing the global, default allocator (RFC 1974)","ts":"2015-07-29T21:37:51Z"}
+{"number":27394,"rfc":1184,"title":"Tracking issue for `no_std` (RFC #1184)","ts":"2015-07-30T01:45:40Z"}
+{"number":27578,"rfc":1219,"title":"Tracking issue for the `use_group_as` RFC","ts":"2015-08-07T10:34:57Z"}
+{"number":27579,"rfc":1214,"title":"Projections, lifetimes, and WF tracking issue (RFC 1214)","ts":"2015-08-07T12:03:57Z"}
+{"number":27585,"rfc":980,"title":"Tracking issue for `read_exact` (RFC #980)","ts":"2015-08-07T16:31:07Z"}
+{"number":27640,"rfc":1260,"title":"Exporting a function as main does not work as expected","ts":"2015-08-10T15:52:31Z"}
+{"number":27711,"rfc":1257,"title":"Tracking issue for `drain` stabilization","ts":"2015-08-12T17:45:38Z"}
+{"number":27719,"rfc":1236,"title":"Tracking issue for `recover` stabilization","ts":"2015-08-12T17:57:12Z"}
+{"number":27721,"rfc":528,"title":"Tracking issue for string `Pattern` API","ts":"2015-08-12T17:59:54Z"}
+{"number":27721,"rfc":2295,"title":"Tracking issue for string `Pattern` API","ts":"2015-08-12T17:59:54Z"}
+{"number":27721,"rfc":2500,"title":"Tracking issue for string `Pattern` API","ts":"2015-08-12T17:59:54Z"}
+{"number":27730,"rfc":2307,"title":"Tracking issue for `NonZero`/`Unique`/`Shared` stabilization","ts":"2015-08-12T18:13:15Z"}
+{"number":27731,"rfc":1199,"title":"Tracking issue for SIMD support","ts":"2015-08-12T18:15:44Z"}
+{"number":27733,"rfc":1660,"title":"Tracking issue for `borrow_state` stabilization","ts":"2015-08-12T18:17:17Z"}
+{"number":27741,"rfc":1192,"title":"Tracking issue for `step_by` stabilization","ts":"2015-08-12T18:26:05Z"}
+{"number":27752,"rfc":3173,"title":"Tracking issue for `float_extras` stabilization","ts":"2015-08-12T18:50:30Z"}
+{"number":27762,"rfc":1291,"title":"libc: Fix backcompat with crates.io version","ts":"2015-08-12T22:35:58Z"}
+{"number":27779,"rfc":809,"title":"Tracking issue for placement new","ts":"2015-08-13T00:11:27Z"}
+{"number":27779,"rfc":1228,"title":"Tracking issue for placement new","ts":"2015-08-13T00:11:27Z"}
+{"number":27779,"rfc":2387,"title":"Tracking issue for placement new","ts":"2015-08-13T00:11:27Z"}
+{"number":27783,"rfc":2480,"title":"Tracking issue for location of facade crates","ts":"2015-08-13T00:27:54Z"}
+{"number":27794,"rfc":2570,"title":"Tracking issue for extra linked list methods","ts":"2015-08-13T05:18:53Z"}
+{"number":27840,"rfc":1211,"title":"Tracking issue for MIR (RFC #1211)","ts":"2015-08-14T20:47:46Z"}
+{"number":27855,"rfc":1258,"title":"Add macros for getting values of configuration flags","ts":"2015-08-16T11:13:19Z"}
+{"number":28032,"rfc":1212,"title":"Implement new semantics for lines(), deprecate lines_any()","ts":"2015-08-27T00:04:32Z"}
+{"number":28044,"rfc":1666,"title":"WIP: Hash and Hasher update for faster common case hashing","ts":"2015-08-27T16:57:15Z"}
+{"number":28050,"rfc":1194,"title":"Set recovery methods","ts":"2015-08-27T20:49:13Z"}
+{"number":28096,"rfc":1291,"title":"Improve safety & usability of |size_t| and |ssize_t|.","ts":"2015-08-30T10:03:17Z"}
+{"number":28179,"rfc":3325,"title":"#[no_mangle] is unsafe in the presence of name collisions","ts":"2015-09-02T23:36:33Z"}
+{"number":28235,"rfc":953,"title":"Tracking issue for overloaded `+=` operators (RFC 953) (feature augmented_assignments)","ts":"2015-09-04T18:35:51Z"}
+{"number":28235,"rfc":1135,"title":"Tracking issue for overloaded `+=` operators (RFC 953) (feature augmented_assignments)","ts":"2015-09-04T18:35:51Z"}
+{"number":28236,"rfc":1135,"title":"Tracking issue for raw fat pointer comparisons (RFC #1135)","ts":"2015-09-04T18:47:47Z"}
+{"number":28237,"rfc":1192,"title":"Tracking issue for `..=` inclusive ranges (RFC #1192) -- originally `...`","ts":"2015-09-04T18:52:38Z"}
+{"number":28237,"rfc":1980,"title":"Tracking issue for `..=` inclusive ranges (RFC #1192) -- originally `...`","ts":"2015-09-04T18:52:38Z"}
+{"number":28238,"rfc":1229,"title":"Tracking issue for constant prop not causing add'l errors (RFC #1229)","ts":"2015-09-04T19:11:53Z"}
+{"number":28325,"rfc":1422,"title":"Rules governing references to private types in public APIs not enforced in impls","ts":"2015-09-09T22:01:50Z"}
+{"number":28450,"rfc":1422,"title":"Type alias can be used to bypass privacy check","ts":"2015-09-16T21:56:44Z"}
+{"number":28498,"rfc":1238,"title":"Nonparametric dropck (tracking issue for RFC 1238)","ts":"2015-09-18T19:06:28Z"}
+{"number":28514,"rfc":1422,"title":"Private trait's methods reachable through a public subtrait","ts":"2015-09-19T11:15:11Z"}
+{"number":28628,"rfc":1241,"title":"Tracking issue for forbidding wildcard deps on crates.io","ts":"2015-09-24T15:03:43Z"}
+{"number":28937,"rfc":1260,"title":"Tracking issue for Allow a re-export for `main` (RFC 1260)","ts":"2015-10-09T22:26:02Z"}
+{"number":28979,"rfc":2457,"title":"Tracking issue for non-ASCII identifiers (feature \"non_ascii_idents\")","ts":"2015-10-12T01:50:52Z"}
+{"number":28982,"rfc":1359,"title":"Add a method to set the controlling tty of child processes (unix).","ts":"2015-10-12T04:36:01Z"}
+{"number":29139,"rfc":1666,"title":"Make short string hashing 30% faster by splitting Hash::hash_end from Hash::hash","ts":"2015-10-18T09:25:07Z"}
+{"number":29406,"rfc":1685,"title":"parser: require argument names in trait methods","ts":"2015-10-27T18:05:18Z"}
+{"number":29453,"rfc":1307,"title":"Add Capacity/length methods for OsString","ts":"2015-10-29T17:21:49Z"}
+{"number":29553,"rfc":2287,"title":"Tracking issue for #[bench] and benchmarking support","ts":"2015-11-04T01:42:28Z"}
+{"number":29596,"rfc":2951,"title":"Tracking issue for `link_args` stabilization","ts":"2015-11-05T00:41:03Z"}
+{"number":29603,"rfc":3834,"title":"Tracking issue for the `linkage` feature","ts":"2015-11-05T02:05:01Z"}
+{"number":29661,"rfc":2532,"title":"Tracking issue for RFC 2532, \"Associated type defaults\"","ts":"2015-11-06T18:21:43Z"}
+{"number":29661,"rfc":3245,"title":"Tracking issue for RFC 2532, \"Associated type defaults\"","ts":"2015-11-06T18:21:43Z"}
+{"number":29668,"rfc":1422,"title":"Non-exported type in exported type signature does not error","ts":"2015-11-07T04:49:30Z"}
+{"number":29717,"rfc":2045,"title":"Tracking issue for `cfg_target_feature`","ts":"2015-11-09T16:54:48Z"}
+{"number":29722,"rfc":2836,"title":"Tracking issue for `asm` (inline assembly)","ts":"2015-11-09T17:08:24Z"}
+{"number":29864,"rfc":1268,"title":"Tracking issue for allowing overlapping implementations for marker trait","ts":"2015-11-16T17:09:56Z"}
+{"number":29866,"rfc":1288,"title":"Expand the std::time module","ts":"2015-11-16T18:16:54Z"}
+{"number":29935,"rfc":1270,"title":"Tracking issue for `#[deprecated]`","ts":"2015-11-19T18:37:07Z"}
+{"number":30014,"rfc":1252,"title":"Tracking issue for OpenOptions expansion","ts":"2015-11-23T22:26:17Z"}
+{"number":30050,"rfc":1415,"title":"fs::metadata - Value too large for defined data type","ts":"2015-11-25T04:16:38Z"}
+{"number":30079,"rfc":1422,"title":"Private structure can escape from its module through impl for another private structure","ts":"2015-11-27T00:58:26Z"}
+{"number":30170,"rfc":1398,"title":"if huge requested align, alloc_system heap::allocate on OS X returns unaligned values","ts":"2015-12-02T20:04:48Z"}
+{"number":30206,"rfc":1423,"title":"Implement `#[deprecated]` attribute (RFC 1270)","ts":"2015-12-04T17:02:27Z"}
+{"number":30449,"rfc":1328,"title":"Custom panic handlers in the standard library","ts":"2015-12-17T22:20:00Z"}
+{"number":30450,"rfc":1384,"title":"Tracking issue for RFC amendment #1384","ts":"2015-12-17T23:10:03Z"}
+{"number":30459,"rfc":2500,"title":"str's trim_left and trim_right implicitly assume LTR text","ts":"2015-12-18T13:09:46Z"}
+{"number":30476,"rfc":2145,"title":"Inferred types should be checked for privacy violations","ts":"2015-12-19T13:26:55Z"}
+{"number":30667,"rfc":1440,"title":"UnsafeCell allows types with destructors to end up in statics.","ts":"2016-01-01T03:52:17Z"}
+{"number":30724,"rfc":1398,"title":"Feature gate defaulted type parameters appearing outside of types","ts":"2016-01-05T21:27:46Z"}
+{"number":30923,"rfc":1462,"title":"macro future-proofing regression: `$a:ty [ b ]` is now rejected","ts":"2016-01-14T23:31:08Z"}
+{"number":30942,"rfc":1331,"title":"Canonical Rust grammar distinct from parser (tracking issue for RFC #1331)","ts":"2016-01-15T19:45:17Z"}
+{"number":30962,"rfc":1467,"title":"Don't make atomic loads and stores volatile","ts":"2016-01-16T20:18:31Z"}
+{"number":31117,"rfc":1473,"title":"default flexible targets path to /etc/rustc/","ts":"2016-01-22T16:42:40Z"}
+{"number":31135,"rfc":550,"title":"Add `[` to the follow set for `ty`","ts":"2016-01-22T21:29:32Z"}
+{"number":31179,"rfc":2338,"title":"Allow enum variants to be used through a type alias of the enum","ts":"2016-01-25T06:57:12Z"}
+{"number":31337,"rfc":1560,"title":"Items shadow glob-imported reexports","ts":"2016-02-01T02:24:29Z"}
+{"number":31398,"rfc":1359,"title":"Tracking issue for CommandExt::before_exec","ts":"2016-02-04T00:22:36Z"}
+{"number":31434,"rfc":1445,"title":"Restrict use of constants in patterns (RFC 1445)","ts":"2016-02-05T19:02:02Z"}
+{"number":31436,"rfc":243,"title":"Tracking issue for `?` operator  (RFC 243, `question_mark`)","ts":"2016-02-05T20:53:16Z"}
+{"number":31436,"rfc":1859,"title":"Tracking issue for `?` operator  (RFC 243, `question_mark`)","ts":"2016-02-05T20:53:16Z"}
+{"number":31536,"rfc":2521,"title":"std `c_void` and libc `c_void` are different types","ts":"2016-02-10T13:18:35Z"}
+{"number":31548,"rfc":1317,"title":"Tracking issue for the Rust Language Server","ts":"2016-02-11T00:51:19Z"}
+{"number":31549,"rfc":1415,"title":"Tracking issue for deprecating std::os::*::raw types","ts":"2016-02-11T00:58:19Z"}
+{"number":31755,"rfc":1419,"title":"Tracking issue for <[T]>::copy_from_slice","ts":"2016-02-18T18:42:40Z"}
+{"number":31756,"rfc":1467,"title":"Tracking issue for ptr::{read,write}_volatile","ts":"2016-02-18T18:57:58Z"}
+{"number":31757,"rfc":1506,"title":"Make future-compat lint `match_of_unit_variant_via_paren_dotdot` deny by default","ts":"2016-02-18T19:41:04Z"}
+{"number":31766,"rfc":1461,"title":"Tracking issue for adding some net2 methods to std","ts":"2016-02-18T21:48:09Z"}
+{"number":31767,"rfc":1443,"title":"Tracking issue for compare_exchange","ts":"2016-02-18T22:17:13Z"}
+{"number":31783,"rfc":1560,"title":"resolve: Privacy rules for re-exports can be too restrictive","ts":"2016-02-20T08:01:30Z"}
+{"number":31844,"rfc":1210,"title":"Tracking issue for specialization (RFC 1210)","ts":"2016-02-23T17:35:55Z"}
+{"number":31844,"rfc":2532,"title":"Tracking issue for specialization (RFC 1210)","ts":"2016-02-23T17:35:55Z"}
+{"number":32104,"rfc":3397,"title":"Include images in rustdoc output","ts":"2016-03-07T19:47:02Z"}
+{"number":32213,"rfc":1560,"title":"[WIP] Implement RFC 1560.","ts":"2016-03-12T12:16:27Z"}
+{"number":32310,"rfc":1432,"title":"Tracking issue for {Vec,String}::splice","ts":"2016-03-17T16:23:33Z"}
+{"number":32311,"rfc":1434,"title":"Tracking issue for Range*::contains","ts":"2016-03-17T16:26:09Z"}
+{"number":32312,"rfc":1479,"title":"Tracking issue for Unix Sockets in the standard library","ts":"2016-03-17T16:28:41Z"}
+{"number":32313,"rfc":1498,"title":"Tracking issue for Ipv6Addr octet methods","ts":"2016-03-17T16:32:25Z"}
+{"number":32330,"rfc":3425,"title":"Unsound projection when late-bound-region appears only in return type","ts":"2016-03-18T08:32:22Z"}
+{"number":32408,"rfc":1201,"title":"Tracking issue for naked fns (RFC #1201)","ts":"2016-03-21T19:38:24Z"}
+{"number":32408,"rfc":2972,"title":"Tracking issue for naked fns (RFC #1201)","ts":"2016-03-21T19:38:24Z"}
+{"number":32408,"rfc":3270,"title":"Tracking issue for naked fns (RFC #1201)","ts":"2016-03-21T19:38:24Z"}
+{"number":32409,"rfc":1422,"title":"Tracking issue for `pub(restricted)` privacy (RFC #1422)","ts":"2016-03-21T19:42:57Z"}
+{"number":32630,"rfc":1552,"title":"Tracking issue for {VecDeque,LinkedList}::contains","ts":"2016-03-31T00:50:23Z"}
+{"number":32770,"rfc":2028,"title":"Private enum variants","ts":"2016-04-06T14:44:46Z"}
+{"number":32773,"rfc":2963,"title":"rustdoc: Remove the json-{input, output} format","ts":"2016-04-06T16:42:29Z"}
+{"number":32836,"rfc":1444,"title":"Untagged unions (tracking issue for RFC 1444)","ts":"2016-04-08T20:42:25Z"}
+{"number":32836,"rfc":1663,"title":"Untagged unions (tracking issue for RFC 1444)","ts":"2016-04-08T20:42:25Z"}
+{"number":32837,"rfc":1513,"title":"Pluggable panic implementations (tracking issue for RFC 1513)","ts":"2016-04-08T20:46:01Z"}
+{"number":32838,"rfc":1398,"title":"Allocator traits and std::heap","ts":"2016-04-08T20:56:09Z"}
+{"number":32976,"rfc":1543,"title":"Tracking issue for #[cfg(target_has_atomic = ...)]","ts":"2016-04-14T23:54:49Z"}
+{"number":32999,"rfc":1581,"title":"[WIP] Implement FusedIterator","ts":"2016-04-15T17:20:46Z"}
+{"number":33132,"rfc":1510,"title":"Tracking issue for adding a new cdylib crate type","ts":"2016-04-21T16:19:05Z"}
+{"number":33134,"rfc":1535,"title":"Tracking issue for -C overflow-checks","ts":"2016-04-21T16:21:39Z"}
+{"number":33135,"rfc":1590,"title":"Allow lifetimes to be passed to macros","ts":"2016-04-21T16:24:12Z"}
+{"number":33138,"rfc":1592,"title":"Short-cut `T: Sized` trait selection for ADTs","ts":"2016-04-21T20:10:55Z"}
+{"number":33156,"rfc":1440,"title":"permit `Drop` types in constants (tracking issue for RFC #1440)","ts":"2016-04-22T21:01:21Z"}
+{"number":33158,"rfc":1399,"title":"`#[repr(packed(N))]` (tracking issue for RFC 1399)","ts":"2016-04-22T23:27:18Z"}
+{"number":33158,"rfc":3718,"title":"`#[repr(packed(N))]` (tracking issue for RFC 1399)","ts":"2016-04-22T23:27:18Z"}
+{"number":33416,"rfc":1521,"title":"Document that T: Copy + Clone should have \"obvious\" Clone impl","ts":"2016-05-04T23:26:04Z"}
+{"number":33417,"rfc":1542,"title":"Tracking issue for TryFrom/TryInto traits","ts":"2016-05-04T23:28:52Z"}
+{"number":33626,"rfc":1358,"title":"implement `#[repr(align)]` (tracking issue for RFC 1358)","ts":"2016-05-13T23:13:22Z"}
+{"number":33627,"rfc":1492,"title":"`..` in tuple-like patterns (tracking issue for RFC 1492)","ts":"2016-05-13T23:21:18Z"}
+{"number":33642,"rfc":1618,"title":"Ergonomic format_args!","ts":"2016-05-14T19:10:57Z"}
+{"number":33880,"rfc":2091,"title":"cell::Ref::clone not hardened against \"optimized mem::forget in a loop\" attacks.","ts":"2016-05-26T15:24:22Z"}
+{"number":34070,"rfc":1636,"title":"Update reference to indicate stabilization of `deprecated` attribute.","ts":"2016-06-04T02:58:18Z"}
+{"number":34111,"rfc":1642,"title":"move `temporary_cstring_as_ptr` from clippy to rustc","ts":"2016-06-06T15:09:33Z"}
+{"number":34271,"rfc":1826,"title":"Simplify rustdoc URLs","ts":"2016-06-14T09:07:34Z"}
+{"number":34303,"rfc":1590,"title":"Tracking issue for adding a `lifetime` specifier to `macro_rules!`","ts":"2016-06-16T12:51:33Z"}
+{"number":34365,"rfc":3668,"title":"Some more pattern cleanup and bugfixing","ts":"2016-06-19T17:07:43Z"}
+{"number":34511,"rfc":1522,"title":"Tracking issue for `impl Trait` (RFC 1522, RFC 1951, RFC 2071)","ts":"2016-06-27T20:51:36Z"}
+{"number":34511,"rfc":2250,"title":"Tracking issue for `impl Trait` (RFC 1522, RFC 1951, RFC 2071)","ts":"2016-06-27T20:51:36Z"}
+{"number":34511,"rfc":2515,"title":"Tracking issue for `impl Trait` (RFC 1522, RFC 1951, RFC 2071)","ts":"2016-06-27T20:51:36Z"}
+{"number":34537,"rfc":2834,"title":"Tracking issue for `private_in_public` compatibility lint.","ts":"2016-06-28T22:01:41Z"}
+{"number":34596,"rfc":2834,"title":"Future-incompatible warnings should always print a warning, even if lints are allowed","ts":"2016-07-01T15:57:55Z"}
+{"number":34761,"rfc":1327,"title":"`#[may_dangle]`, a refined dropck escape hatch (tracking issue for RFC 1327)","ts":"2016-07-11T10:32:09Z"}
+{"number":34785,"rfc":1696,"title":"[RFC accepted] add wrapper for discriminant_value intrinsic","ts":"2016-07-12T17:19:32Z"}
+{"number":34826,"rfc":1644,"title":"Tracking issue for enabling new error format by default","ts":"2016-07-14T18:57:16Z"}
+{"number":34827,"rfc":1644,"title":"Tracking issue for --explain expansion","ts":"2016-07-14T18:58:37Z"}
+{"number":34981,"rfc":1559,"title":"Allow all literals in attributes (Tracking Issue for RFC #1559)","ts":"2016-07-22T21:03:13Z"}
+{"number":34987,"rfc":1721,"title":"MUSL dynamic linking support","ts":"2016-07-23T00:19:00Z"}
+{"number":35020,"rfc":1826,"title":"rustdoc: simplify URLs","ts":"2016-07-25T03:04:08Z"}
+{"number":35056,"rfc":1859,"title":"Carrier trait for testing, DON'T LAND","ts":"2016-07-26T23:10:43Z"}
+{"number":35070,"rfc":1660,"title":"Tracking issue for RefCell::{try_borrow, try_borrow_mut}","ts":"2016-07-27T16:44:46Z"}
+{"number":35073,"rfc":1653,"title":"Tracking issue for the assert_ne and debug_assert_ne macros","ts":"2016-07-27T17:20:04Z"}
+{"number":35083,"rfc":3218,"title":"`{Result,Option}::expect()` hurt the readability of Rust code","ts":"2016-07-28T09:10:39Z"}
+{"number":35118,"rfc":1504,"title":"Tracking issue for 128-bit integer support (RFC 1504)","ts":"2016-07-29T19:56:34Z"}
+{"number":35119,"rfc":1548,"title":"Tracking issue for global-asm support (RFC 1548)","ts":"2016-07-29T20:12:13Z"}
+{"number":35120,"rfc":1560,"title":"Tracking issue for changes to name resolution (RFC 1560)","ts":"2016-07-29T20:17:45Z"}
+{"number":35121,"rfc":1216,"title":"Tracking issue for promoting `!` to a type (RFC 1216)","ts":"2016-07-29T20:28:10Z"}
+{"number":35236,"rfc":1946,"title":"rustdoc: redirect URLs","ts":"2016-08-03T01:55:07Z"}
+{"number":35238,"rfc":2117,"title":"Fix debug line number info for macro expansions.","ts":"2016-08-03T06:36:23Z"}
+{"number":35602,"rfc":1581,"title":"FusedIterator marker trait for iter::Fuse specialization","ts":"2016-08-11T20:49:05Z"}
+{"number":35603,"rfc":1649,"title":"Tracking issue for Atomic*::{get_mut, into_inner}","ts":"2016-08-11T20:56:32Z"}
+{"number":35625,"rfc":1576,"title":"Tracking issue for `literal` fragment specifier (RFC 1576)","ts":"2016-08-12T20:33:13Z"}
+{"number":35626,"rfc":1506,"title":"Tracking issue for \"clarified ADT kinds\" (RFC 1506)","ts":"2016-08-12T20:35:41Z"}
+{"number":35651,"rfc":1719,"title":"Provide a macro like std::file!() just for the function name","ts":"2016-08-13T14:04:59Z"}
+{"number":35729,"rfc":1679,"title":"Tracking issue for the `SliceIndex` trait","ts":"2016-08-16T21:17:33Z"}
+{"number":35774,"rfc":1640,"title":"Tracking issue for check methods on Duration","ts":"2016-08-18T02:26:31Z"}
+{"number":35853,"rfc":3086,"title":"nested macros don't allow repetitions in binding patterns","ts":"2016-08-20T09:59:38Z"}
+{"number":35896,"rfc":1561,"title":"Tracking issue for \"macro naming and modularisation\" (RFC #1561)","ts":"2016-08-22T13:52:38Z"}
+{"number":35897,"rfc":1623,"title":"Tracking issue for static lifetime in statics (RFC #1623)","ts":"2016-08-22T14:02:27Z"}
+{"number":35900,"rfc":1681,"title":"Tracking issue for \"Macros 1.1\" (RFC #1681)","ts":"2016-08-22T16:37:11Z"}
+{"number":35943,"rfc":2052,"title":"Error causes can't be downcast","ts":"2016-08-23T17:56:53Z"}
+{"number":36186,"rfc":1736,"title":"Implement `replace_with`, a function similar to the one provided by the `take_mut` crate.","ts":"2016-09-01T09:54:18Z"}
+{"number":36193,"rfc":2521,"title":"Move std::os::raw to libcore?","ts":"2016-09-01T17:25:47Z"}
+{"number":36671,"rfc":1773,"title":"Add OsStringExt::from_wide_ptr for windows","ts":"2016-09-23T15:06:58Z"}
+{"number":36887,"rfc":2834,"title":"Tracking issue for future-incompatibility lint `invalid_type_param_default`","ts":"2016-10-01T12:26:53Z"}
+{"number":36963,"rfc":1974,"title":"Switch the default global allocator to System, remove alloc_jemalloc, use jemallocator in rustc","ts":"2016-10-04T16:33:24Z"}
+{"number":37143,"rfc":1769,"title":"DO NOT MERGE: experimental implementation of Entry API RFC","ts":"2016-10-13T16:02:51Z"}
+{"number":37339,"rfc":1624,"title":"Tracking issue for RFC 1624: `break` with values for `loop`","ts":"2016-10-22T03:04:45Z"}
+{"number":37340,"rfc":1682,"title":"Tracking issue for RFC 1682: field init shorthand","ts":"2016-10-22T05:21:44Z"}
+{"number":37403,"rfc":1717,"title":"Tracking issue for #[link(kind)] connecting libraries on Windows","ts":"2016-10-25T16:00:42Z"}
+{"number":37406,"rfc":1721,"title":"Tracking issue for customizing CRT linkage","ts":"2016-10-25T16:28:23Z"}
+{"number":37499,"rfc":1665,"title":"Tracking issue for Windows subsystem support","ts":"2016-10-31T15:54:32Z"}
+{"number":37928,"rfc":1828,"title":"Document RFC 1623: static lifetime elision.","ts":"2016-11-22T01:21:17Z"}
+{"number":37955,"rfc":1725,"title":"Tracking issue for ptr::{read,write}_unaligned","ts":"2016-11-23T05:58:08Z"}
+{"number":38078,"rfc":2500,"title":"Nested associated type projection is overly conservative","ts":"2016-11-29T23:14:07Z"}
+{"number":38079,"rfc":2045,"title":"Add new #[target_feature = \"...\"] attribute.","ts":"2016-11-30T00:03:16Z"}
+{"number":38356,"rfc":1566,"title":"Tracking issue for RFC 1566: Procedural macros","ts":"2016-12-13T23:24:51Z"}
+{"number":38465,"rfc":3246,"title":"calling convention for MSP430 interrupts","ts":"2016-12-19T04:51:37Z"}
+{"number":38864,"rfc":1647,"title":"Tracking issue for 'Allow `Self` to appear in the where clause of trait impls'","ts":"2017-01-06T04:46:30Z"}
+{"number":38865,"rfc":1414,"title":"Tracking issue: Rvalue static promotion","ts":"2017-01-06T05:31:25Z"}
+{"number":39153,"rfc":2117,"title":"Code in block passed to macro has line number of macro invocation","ts":"2017-01-18T10:10:53Z"}
+{"number":39229,"rfc":1869,"title":"Add `eprint!` and `eprintln!` macros to the prelude.","ts":"2017-01-21T18:41:29Z"}
+{"number":39229,"rfc":2091,"title":"Add `eprint!` and `eprintln!` macros to the prelude.","ts":"2017-01-21T18:41:29Z"}
+{"number":39264,"rfc":1651,"title":"Tracking issue for RFC 1651: Extend Cell to non-Copy types ","ts":"2017-01-23T23:21:50Z"}
+{"number":39412,"rfc":1584,"title":"Tracking issue: declarative macros 2.0","ts":"2017-01-30T20:33:24Z"}
+{"number":39458,"rfc":1941,"title":"Distinguish guesses from suggestions","ts":"2017-02-02T09:54:00Z"}
+{"number":39588,"rfc":1828,"title":"Tracking issue for RFC 1828: Rust Bookshelf","ts":"2017-02-06T18:14:34Z"}
+{"number":39817,"rfc":1558,"title":"Tracking issue for RFC 1558: Allow coercing non-capturing closures to function pointers","ts":"2017-02-14T14:51:57Z"}
+{"number":39849,"rfc":1937,"title":"implement `catch` expressions","ts":"2017-02-15T16:22:47Z"}
+{"number":39987,"rfc":2386,"title":"#[used] attribute","ts":"2017-02-20T21:13:44Z"}
+{"number":40029,"rfc":2195,"title":"#[repr(X)] should inhibit enum layout optimization","ts":"2017-02-22T11:12:09Z"}
+{"number":40180,"rfc":3246,"title":"Tracking issue for the `x86-interrupt` calling convention","ts":"2017-03-01T18:04:22Z"}
+{"number":40264,"rfc":2091,"title":"Ignore more frames on backtrace unwinding.","ts":"2017-03-04T18:21:03Z"}
+{"number":40289,"rfc":2386,"title":"Tracking issue for the `#[used]` attribute","ts":"2017-03-06T04:03:54Z"}
+{"number":40300,"rfc":2295,"title":"OsStr: compare prefix","ts":"2017-03-06T17:17:26Z"}
+{"number":40475,"rfc":1845,"title":"Tracking issue for `From<&[T]> for Rc` & co","ts":"2017-03-13T16:27:41Z"}
+{"number":40528,"rfc":1869,"title":"Tracking issue for addition of eprint/eprintln macros","ts":"2017-03-14T21:24:56Z"}
+{"number":40552,"rfc":3127,"title":"Enable --remap-path-prefix for absolute paths by default","ts":"2017-03-15T18:30:22Z"}
+{"number":40585,"rfc":1884,"title":"Tracking issue for unstable sort in libcore","ts":"2017-03-16T20:56:22Z"}
+{"number":40673,"rfc":1860,"title":"Tracking issue for ManuallyDrop","ts":"2017-03-20T14:18:12Z"}
+{"number":40872,"rfc":1695,"title":"Tracking issue for the addition of the compile_error! macro","ts":"2017-03-28T04:36:23Z"}
+{"number":41078,"rfc":3216,"title":"Confusing type error due to strange inferred type for a closure argument","ts":"2017-04-05T05:40:38Z"}
+{"number":41307,"rfc":1985,"title":"Remove jquery dependency","ts":"2017-04-14T23:23:17Z"}
+{"number":41414,"rfc":2107,"title":"`catch` blocks are not `Ok`-wrapping their value","ts":"2017-04-20T06:47:30Z"}
+{"number":41517,"rfc":1733,"title":"Tracking issue for trait aliases","ts":"2017-04-24T22:45:38Z"}
+{"number":41517,"rfc":2580,"title":"Tracking issue for trait aliases","ts":"2017-04-24T22:45:38Z"}
+{"number":41517,"rfc":3654,"title":"Tracking issue for trait aliases","ts":"2017-04-24T22:45:38Z"}
+{"number":41615,"rfc":1866,"title":"Tracking issue for RFC 1866: More readable assert_eq","ts":"2017-04-29T01:28:43Z"}
+{"number":41616,"rfc":1824,"title":"Tracking issue for RFC 1824: Proposal for default crate recommendation ranking","ts":"2017-04-29T01:38:40Z"}
+{"number":41619,"rfc":1868,"title":"Tracking issue for RFC 1868: A portability lint","ts":"2017-04-29T03:20:09Z"}
+{"number":41628,"rfc":2386,"title":"dead code lint considers #[used] items unused","ts":"2017-04-29T12:00:46Z"}
+{"number":41686,"rfc":1685,"title":"Tracking issue for RFC#1685: Deprecate anonymous parameters ","ts":"2017-05-01T22:05:35Z"}
+{"number":41875,"rfc":1849,"title":"Tracking issue for non_static_type_id","ts":"2017-05-10T11:14:40Z"}
+{"number":42183,"rfc":1951,"title":"Tracking issue for RFC 1951: Finalize syntax and parameter scoping for `impl Trait`, while expanding it to arguments","ts":"2017-05-24T01:06:26Z"}
+{"number":42295,"rfc":2091,"title":"Slow backtrace on panic, nightly 2017-05-28","ts":"2017-05-29T14:37:52Z"}
+{"number":42313,"rfc":1398,"title":"Allocator integration","ts":"2017-05-30T14:49:43Z"}
+{"number":42327,"rfc":3058,"title":"Tracking issue for `ops::Try` (`try_trait` feature)","ts":"2017-05-31T08:23:55Z"}
+{"number":42515,"rfc":2045,"title":"`cfg_target_feature` and `target_feature` don't interact properly","ts":"2017-06-07T20:43:52Z"}
+{"number":42516,"rfc":2094,"title":"tracking issue for lifetime inference error work (E0495)","ts":"2017-06-07T21:20:28Z"}
+{"number":42561,"rfc":2043,"title":"add an `is_aligned` intrinsic to rust","ts":"2017-06-09T09:39:07Z"}
+{"number":42640,"rfc":2005,"title":"tracking issue for default binding modes in match (RFC 2005, match_default_bindings)","ts":"2017-06-13T20:25:37Z"}
+{"number":42808,"rfc":2116,"title":"Binary size blowup presumably because of allocator integration","ts":"2017-06-21T18:07:01Z"}
+{"number":43034,"rfc":1857,"title":"Tracking issue for RFC 1857: Stabilize drop order","ts":"2017-07-03T18:29:33Z"}
+{"number":43035,"rfc":1985,"title":"Tracking issue for RFC 1985: Tiered browser support","ts":"2017-07-03T18:32:10Z"}
+{"number":43036,"rfc":1758,"title":"Tracking issue for RFC 1758: Specify `repr(transparent)`","ts":"2017-07-03T18:57:51Z"}
+{"number":43036,"rfc":2271,"title":"Tracking issue for RFC 1758: Specify `repr(transparent)`","ts":"2017-07-03T18:57:51Z"}
+{"number":43038,"rfc":1789,"title":"Tracking issue for RFC 1789: Conversions from `&mut T` to `&Cell<T>`","ts":"2017-07-03T20:42:51Z"}
+{"number":43122,"rfc":2033,"title":"Tracking issue for RFC 2033: Experimentally add coroutines to Rust","ts":"2017-07-08T15:56:48Z"}
+{"number":43234,"rfc":2094,"title":"non-lexical lifetimes (NLL) tracking issue","ts":"2017-07-14T11:19:52Z"}
+{"number":43301,"rfc":1937,"title":"Tracking issue for RFC 1937: `?` in `main`","ts":"2017-07-17T22:34:53Z"}
+{"number":43302,"rfc":1940,"title":"Tracking issue for RFC 1940: allow `#[must_use]` on functions","ts":"2017-07-17T22:40:34Z"}
+{"number":43461,"rfc":2044,"title":"Tracking issue for RFC 2044: dual-MIT/Apache2 licensing","ts":"2017-07-24T21:57:50Z"}
+{"number":43466,"rfc":1946,"title":"Tracking issue for RFC 1946 - intra-rustdoc links","ts":"2017-07-25T03:35:26Z"}
+{"number":43467,"rfc":1861,"title":"Tracking issue for RFC 1861: Extern types","ts":"2017-07-25T04:12:37Z"}
+{"number":43467,"rfc":2580,"title":"Tracking issue for RFC 1861: Extern types","ts":"2017-07-25T04:12:37Z"}
+{"number":43561,"rfc":2027,"title":"Tracking issue for tweaks to dyn compatibility (RFC 2027)","ts":"2017-07-30T20:27:25Z"}
+{"number":43570,"rfc":2057,"title":"Tracking issue for RefCell::{replace, swap}","ts":"2017-07-31T15:46:26Z"}
+{"number":43690,"rfc":2132,"title":"Generate builtin impls for `Clone`","ts":"2017-08-05T17:48:06Z"}
+{"number":43781,"rfc":3631,"title":"rustdoc: Tracking issue for `#[doc(cfg)]` and automatically documented `#[cfg]`s","ts":"2017-08-10T02:43:23Z"}
+{"number":43890,"rfc":2116,"title":"add try_reserve and try_reserve_exact to Vec","ts":"2017-08-15T19:44:45Z"}
+{"number":43941,"rfc":1966,"title":"Tracking issue for Unsafe Pointer Methods reform","ts":"2017-08-17T16:09:07Z"}
+{"number":44095,"rfc":1961,"title":"Tracking issue for clamp RFC","ts":"2017-08-26T05:28:34Z"}
+{"number":44097,"rfc":1961,"title":"Add clamp functions","ts":"2017-08-26T06:09:34Z"}
+{"number":44100,"rfc":2025,"title":"Tracking issue for RFC 2025: Enabled nested method calls","ts":"2017-08-26T18:18:48Z"}
+{"number":44101,"rfc":1925,"title":"Tracking issue for RFC 1925: Allow an optional vert at the beginning of a match branch ","ts":"2017-08-26T18:24:42Z"}
+{"number":44109,"rfc":2008,"title":"Tracking issue for RFC 2008: Future-proofing enums/structs with #[non_exhaustive] attribute","ts":"2017-08-26T22:38:29Z"}
+{"number":44136,"rfc":2963,"title":"Tracking issue for rustdoc deprecations/cleanup","ts":"2017-08-28T20:48:38Z"}
+{"number":44265,"rfc":1598,"title":"🔬 Tracking issue for generic associated types (GAT)","ts":"2017-09-02T07:22:59Z"}
+{"number":44265,"rfc":2523,"title":"🔬 Tracking issue for generic associated types (GAT)","ts":"2017-09-02T07:22:59Z"}
+{"number":44282,"rfc":3999,"title":"export_name works for msvc x86_64 toolchain, but not i686","ts":"2017-09-03T04:43:40Z"}
+{"number":44367,"rfc":2325,"title":"repr(simd) is unsound","ts":"2017-09-06T14:22:15Z"}
+{"number":44370,"rfc":2351,"title":"paper cut: is a slice / Iterator sorted?","ts":"2017-09-06T17:06:07Z"}
+{"number":44488,"rfc":2043,"title":"Tracking issue for RFC 2043: Add `align_offset` intrinsic (formerly: and `[T]::align_to` function)","ts":"2017-09-11T15:43:10Z"}
+{"number":44489,"rfc":2070,"title":"Tracking issue for RFC 2070: stable mechanism to specify the behavior of panic! in no-std applications ","ts":"2017-09-11T15:46:38Z"}
+{"number":44489,"rfc":2480,"title":"Tracking issue for RFC 2070: stable mechanism to specify the behavior of panic! in no-std applications ","ts":"2017-09-11T15:46:38Z"}
+{"number":44490,"rfc":2132,"title":"Tracking issue for RFC 2132: copy_closures/clone_closures","ts":"2017-09-11T15:52:41Z"}
+{"number":44491,"rfc":2089,"title":"🔬 Tracking issue for RFC 2089: Extended Implied bounds","ts":"2017-09-11T15:56:14Z"}
+{"number":44491,"rfc":2500,"title":"🔬 Tracking issue for RFC 2089: Extended Implied bounds","ts":"2017-09-11T15:56:14Z"}
+{"number":44493,"rfc":2093,"title":"Tracking issue for RFC 2093: Infer `T: 'x` outlives requirements on structs ","ts":"2017-09-11T16:05:34Z"}
+{"number":44494,"rfc":2128,"title":"Tracking issue for RFC 2128: Nested groups in imports","ts":"2017-09-11T16:10:38Z"}
+{"number":44495,"rfc":2086,"title":"Tracking issue for RFC 2086: Allow Irrefutable Patterns in if-let and while-let statements","ts":"2017-09-11T16:14:34Z"}
+{"number":44496,"rfc":2133,"title":"Tracking issue for RFC 2133: compiler-generated Clone impls for Arrays and Tuples ","ts":"2017-09-11T16:21:55Z"}
+{"number":44524,"rfc":2115,"title":"Tracking issue for RFC 2115: In-band lifetime bindings","ts":"2017-09-12T18:51:46Z"}
+{"number":44580,"rfc":2000,"title":"Tracking issue for const generics (RFC 2000)","ts":"2017-09-14T23:17:36Z"}
+{"number":44581,"rfc":2052,"title":"Tracking issue for RFC 2052: Epochs","ts":"2017-09-14T23:26:44Z"}
+{"number":44660,"rfc":2126,"title":"Tracking issue for RFC 2126: Clarify and streamline paths and visibility","ts":"2017-09-17T18:52:57Z"}
+{"number":44662,"rfc":2113,"title":"Tracking issue for RFC 2113: `dyn Trait` Syntax for Trait Objects: Take 2 ","ts":"2017-09-17T20:55:26Z"}
+{"number":44663,"rfc":1977,"title":"Tracking issue for RFC 1977: public & private dependencies","ts":"2017-09-17T22:53:27Z"}
+{"number":44663,"rfc":3516,"title":"Tracking issue for RFC 1977: public & private dependencies","ts":"2017-09-17T22:53:27Z"}
+{"number":44663,"rfc":3873,"title":"Tracking issue for RFC 1977: public & private dependencies","ts":"2017-09-17T22:53:27Z"}
+{"number":44663,"rfc":3875,"title":"Tracking issue for RFC 1977: public & private dependencies","ts":"2017-09-17T22:53:27Z"}
+{"number":44687,"rfc":1826,"title":"Tracking Issue for RFC 1826:  Change the default URL of doc.rust-lang.org","ts":"2017-09-18T22:04:25Z"}
+{"number":44690,"rfc":2103,"title":"Tracking issue: RFC 2103 - attributes for tools","ts":"2017-09-19T03:58:18Z"}
+{"number":44690,"rfc":3389,"title":"Tracking issue: RFC 2103 - attributes for tools","ts":"2017-09-19T03:58:18Z"}
+{"number":44690,"rfc":3421,"title":"Tracking issue: RFC 2103 - attributes for tools","ts":"2017-09-19T03:58:18Z"}
+{"number":44732,"rfc":1990,"title":"Tracking issue: rfc 1990 - add external doc attribute to rustc","ts":"2017-09-21T04:18:36Z"}
+{"number":44751,"rfc":2226,"title":"Added additional formatting options for slices","ts":"2017-09-21T18:20:53Z"}
+{"number":44838,"rfc":2011,"title":"Tracking issue for RFC 2011: Generic assert","ts":"2017-09-25T14:14:57Z"}
+{"number":44839,"rfc":2045,"title":"Tracking issue for RFC 2045: improving `#[target_feature]`","ts":"2017-09-25T14:18:52Z"}
+{"number":44874,"rfc":3519,"title":"Tracking issue for RFC 3519: `arbitrary_self_types`","ts":"2017-09-26T20:52:56Z"}
+{"number":44930,"rfc":2137,"title":"Tracking issue for RFC 2137: Support defining C-compatible variadic functions in Rust (c_variadic)","ts":"2017-09-29T17:49:45Z"}
+{"number":44931,"rfc":2141,"title":"Tracking issue for RFC 2141: Add support to Cargo for alternative registries","ts":"2017-09-29T18:09:20Z"}
+{"number":45225,"rfc":2307,"title":"Refactor type memory layouts and ABIs, to be more general and easier to optimize.","ts":"2017-10-12T02:34:06Z"}
+{"number":45294,"rfc":2250,"title":"syntax: Lower priority of `+` in `impl Trait`/`dyn Trait`","ts":"2017-10-15T00:45:29Z"}
+{"number":45367,"rfc":2325,"title":"rustc: Add support for some more x86 SIMD ops","ts":"2017-10-18T17:34:57Z"}
+{"number":45860,"rfc":2124,"title":"Tracking issue for Option::filter (feature `option_filter`)","ts":"2017-11-08T08:59:23Z"}
+{"number":45905,"rfc":2314,"title":"std: Add a new wasm32-unknown-unknown target","ts":"2017-11-10T09:01:06Z"}
+{"number":46043,"rfc":2834,"title":"Tracking issue for `safe_packed_borrows` compatibility lint","ts":"2017-11-16T17:10:34Z"}
+{"number":46123,"rfc":2195,"title":"Implement the special repr(C)-non-clike-enum layout","ts":"2017-11-20T17:31:54Z"}
+{"number":46188,"rfc":3484,"title":"ill-typed unused FFI declarations can cause UB","ts":"2017-11-22T18:29:24Z"}
+{"number":46233,"rfc":2226,"title":"Make fmt::DebugList and friends forward formatting parameters","ts":"2017-11-24T08:59:41Z"}
+{"number":46439,"rfc":3873,"title":"Replace libbacktrace with a native Rust library","ts":"2017-12-02T02:13:56Z"}
+{"number":46450,"rfc":2234,"title":"Libtest json output","ts":"2017-12-02T15:51:53Z"}
+{"number":46871,"rfc":3058,"title":"why  havn't  implemented Error trait for std::option::NoneError ?","ts":"2017-12-20T10:10:27Z"}
+{"number":46882,"rfc":2341,"title":"Replace all const evaluation with miri","ts":"2017-12-20T16:22:23Z"}
+{"number":46907,"rfc":2478,"title":"Allow non-alphabetic underscores in camel case","ts":"2017-12-21T13:18:16Z"}
+{"number":46952,"rfc":2307,"title":"Rename std::ptr::Shared to NonNull and stabilize it","ts":"2017-12-22T18:56:41Z"}
+{"number":47027,"rfc":2521,"title":"Types in std::os::raw should be same as libc crate","ts":"2017-12-26T22:40:06Z"}
+{"number":47046,"rfc":2285,"title":"Implement RFC 1946 - intra-rustdoc links","ts":"2017-12-28T11:34:21Z"}
+{"number":47046,"rfc":2963,"title":"Implement RFC 1946 - intra-rustdoc links","ts":"2017-12-28T11:34:21Z"}
+{"number":47336,"rfc":2969,"title":"Tracking issue for Box::into_raw_non_null","ts":"2018-01-10T20:11:21Z"}
+{"number":47409,"rfc":2305,"title":"Some DCE issues with ThinLTO leaving in construction of unused parameters","ts":"2018-01-13T09:46:57Z"}
+{"number":47526,"rfc":2305,"title":"Panic related strings are still in binary with custom panic_fmt","ts":"2018-01-17T21:37:07Z"}
+{"number":47562,"rfc":2306,"title":"Add the identity function as core::convert::identity","ts":"2018-01-19T02:37:01Z"}
+{"number":47741,"rfc":2528,"title":"Struct initializer `..x` syntax should work for other structs with structurally equal subset of fields","ts":"2018-01-25T15:41:53Z"}
+{"number":47752,"rfc":2298,"title":"Implement `?` macro repetition","ts":"2018-01-25T20:53:33Z"}
+{"number":47809,"rfc":2091,"title":"Tracking issue for RFC 2091: Implicit caller location","ts":"2018-01-27T17:46:00Z"}
+{"number":47929,"rfc":2330,"title":"Lifetime elision rules","ts":"2018-02-01T11:24:41Z"}
+{"number":48018,"rfc":2325,"title":"rustc: Add `#[rustc_args_required_const]`","ts":"2018-02-05T18:53:18Z"}
+{"number":48043,"rfc":2116,"title":"Tracking issue for `try_reserve`: RFC 2116 fallible collection allocation","ts":"2018-02-07T03:48:29Z"}
+{"number":48054,"rfc":2145,"title":"Tracking issue for RFC #2145: Type privacy and private-in-public lints ","ts":"2018-02-07T17:47:07Z"}
+{"number":48055,"rfc":1909,"title":"Tracking issue for RFC #1909: Unsized Rvalues  (unsized_locals, unsized_fn_params)","ts":"2018-02-07T17:51:23Z"}
+{"number":48055,"rfc":2580,"title":"Tracking issue for RFC #1909: Unsized Rvalues  (unsized_locals, unsized_fn_params)","ts":"2018-02-07T17:51:23Z"}
+{"number":48075,"rfc":2298,"title":"tracking issue for `?` macro repetition","ts":"2018-02-08T18:07:39Z"}
+{"number":48078,"rfc":2325,"title":"Disallow function pointers to #[rustc_args_required_const] ","ts":"2018-02-08T21:13:14Z"}
+{"number":48214,"rfc":2056,"title":"Tracking issue for RFC #2056: Allow trivial constraints to appear in where clauses (`feature(trivial_bounds)`)","ts":"2018-02-14T16:50:24Z"}
+{"number":48214,"rfc":3399,"title":"Tracking issue for RFC #2056: Allow trivial constraints to appear in where clauses (`feature(trivial_bounds)`)","ts":"2018-02-14T16:50:24Z"}
+{"number":48215,"rfc":2175,"title":"Tracking issue for RFC #2175: or-patterns in if / while let expressions ","ts":"2018-02-14T16:52:24Z"}
+{"number":48216,"rfc":2166,"title":"Tracking issue for RFC #2166: impl-only-use ","ts":"2018-02-14T16:54:03Z"}
+{"number":48500,"rfc":2359,"title":"Support parentheses in patterns under feature gate","ts":"2018-02-24T12:36:30Z"}
+{"number":48547,"rfc":2314,"title":"Compiler Performance Tracking Issue","ts":"2018-02-26T15:06:48Z"}
+{"number":48552,"rfc":3624,"title":"Lower the priority of unstable methods when picking a candidate.","ts":"2018-02-26T19:07:12Z"}
+{"number":48556,"rfc":2325,"title":"Tracking issue for stable SIMD in Rust","ts":"2018-02-26T21:10:03Z"}
+{"number":48572,"rfc":2945,"title":"rustc: Tweak funclet cleanups of ffi functions","ts":"2018-02-27T03:53:58Z"}
+{"number":48584,"rfc":2226,"title":"Tracking issue for hexadecimal integers with fmt::Debug output","ts":"2018-02-27T14:28:38Z"}
+{"number":48589,"rfc":2151,"title":"Tracking issue for RFC 2151, Raw Identifiers","ts":"2018-02-27T18:53:22Z"}
+{"number":48594,"rfc":2046,"title":"Tracking issue for RFC 2046, label-break-value","ts":"2018-02-27T19:39:26Z"}
+{"number":48683,"rfc":2282,"title":"Tracking issue for RFC 2282 - Cargo profile dependencies","ts":"2018-03-02T20:24:28Z"}
+{"number":48683,"rfc":2657,"title":"Tracking issue for RFC 2282 - Cargo profile dependencies","ts":"2018-03-02T20:24:28Z"}
+{"number":48821,"rfc":2341,"title":"Tracking issue for RFC 2341, Allow locals and destructuring in const fn","ts":"2018-03-07T16:30:35Z"}
+{"number":49048,"rfc":2169,"title":"Tracking issue for RFC 2169: Euclidean Modulo","ts":"2018-03-15T15:25:51Z"}
+{"number":49137,"rfc":2307,"title":"Tracking issue for std::num::NonZero* types","ts":"2018-03-18T14:18:43Z"}
+{"number":49146,"rfc":2342,"title":"Tracking issue for RFC 2342, \"Allow `if` and `match` in constants\"","ts":"2018-03-18T20:46:53Z"}
+{"number":49147,"rfc":2203,"title":"Tracking issue for RFC 2203, \"Constants in array repeat expressions\"","ts":"2018-03-18T20:54:11Z"}
+{"number":49147,"rfc":3073,"title":"Tracking issue for RFC 2203, \"Constants in array repeat expressions\"","ts":"2018-03-18T20:54:11Z"}
+{"number":49150,"rfc":2349,"title":"Tracking issue for Pin APIs (RFC 2349)","ts":"2018-03-18T22:01:30Z"}
+{"number":49303,"rfc":2300,"title":"Tracking issue for RFC 2300, \"`Self` in type definitions\"","ts":"2018-03-23T13:22:54Z"}
+{"number":49305,"rfc":3114,"title":"Stabilize TryFrom / TryInto, and tweak impls for integers","ts":"2018-03-23T13:41:32Z"}
+{"number":49359,"rfc":3455,"title":"Tracking issue for libtest JSON output","ts":"2018-03-25T13:47:02Z"}
+{"number":49359,"rfc":3558,"title":"Tracking issue for libtest JSON output","ts":"2018-03-25T13:47:02Z"}
+{"number":49387,"rfc":2391,"title":"Implement a sandbox for environment variables and files","ts":"2018-03-26T17:14:02Z"}
+{"number":49499,"rfc":3058,"title":"Swap the 2 variants of Option<T>","ts":"2018-03-30T09:45:39Z"}
+{"number":49680,"rfc":2457,"title":"We shouldn't even try to resolve irrefutable patterns as constants","ts":"2018-04-05T04:32:00Z"}
+{"number":49683,"rfc":2338,"title":"Tracking issue for RFC 2338, \"Type alias enum variants\"","ts":"2018-04-05T08:44:22Z"}
+{"number":49699,"rfc":2420,"title":"Removed 'proc' from the reserved keywords list","ts":"2018-04-05T17:47:54Z"}
+{"number":49802,"rfc":2295,"title":"Tracking issue for  RFC 2295, \"Extend Pattern API to OsStr\"","ts":"2018-04-09T08:57:54Z"}
+{"number":49802,"rfc":2500,"title":"Tracking issue for  RFC 2295, \"Extend Pattern API to OsStr\"","ts":"2018-04-09T08:57:54Z"}
+{"number":49803,"rfc":2196,"title":"Tracking issue for RFC 2196, \"metabuild: semantic build scripts for Cargo\"","ts":"2018-04-09T09:05:42Z"}
+{"number":49804,"rfc":2102,"title":"Tracking issue for RFC 2102, \"Unnamed fields of struct and union type\"","ts":"2018-04-09T09:16:12Z"}
+{"number":49896,"rfc":2405,"title":"Add inherent methods in libcore for [T], [u8], str, f32, and f64","ts":"2018-04-12T07:58:08Z"}
+{"number":49942,"rfc":2405,"title":"Regression in 1.26: cannot find function `assert_test_result` in module `self::test`","ts":"2018-04-13T15:24:42Z"}
+{"number":50008,"rfc":3627,"title":"How to move out selected pattern constituents while keeping the others as implicit refs with match_default_bindings?","ts":"2018-04-16T20:04:29Z"}
+{"number":50297,"rfc":2318,"title":"Tracking issue for eRFC 2318, Custom test frameworks","ts":"2018-04-28T06:44:32Z"}
+{"number":50297,"rfc":3455,"title":"Tracking issue for eRFC 2318, Custom test frameworks","ts":"2018-04-28T06:44:32Z"}
+{"number":50412,"rfc":2388,"title":"Tracking issue for RFC 2388, reserve the `try` keyword and resolve `do catch { .. }` syntax question with `try { .. }`","ts":"2018-05-03T07:34:10Z"}
+{"number":50547,"rfc":2394,"title":"Tracking issue for async/await (RFC 2394)","ts":"2018-05-08T21:33:09Z"}
+{"number":50814,"rfc":3027,"title":"Segfault or wrong values from `const FOO: u32 = 0 - 1; println!(\"{}\", FOO);`","ts":"2018-05-16T23:06:56Z"}
+{"number":50907,"rfc":2591,"title":"Exhaustive integer patterns tracking issue","ts":"2018-05-19T22:18:15Z"}
+{"number":50912,"rfc":2591,"title":"Exhaustive integer matching","ts":"2018-05-20T01:36:27Z"}
+{"number":51114,"rfc":2294,"title":"Tracking issue for RFC 2294, \"if let guard\"","ts":"2018-05-27T22:23:41Z"}
+{"number":51115,"rfc":2421,"title":"Tracking issue for RFC 2421, \"Keyword unreservations (pure, sizeof, alignof, offsetof)\"","ts":"2018-05-27T22:31:09Z"}
+{"number":51263,"rfc":2592,"title":"Add Future and task system to the standard library","ts":"2018-05-31T23:47:17Z"}
+{"number":51418,"rfc":3114,"title":"Tracking issue for the 2018 edition’s prelude","ts":"2018-06-07T18:30:01Z"}
+{"number":51450,"rfc":2471,"title":"Add lint warning for inner function marked as `#[test]`","ts":"2018-06-09T01:25:44Z"}
+{"number":51540,"rfc":2480,"title":"Tracking issue for the #[alloc_error_handler] attribute (for no_std + liballoc)","ts":"2018-06-13T18:33:09Z"}
+{"number":51569,"rfc":2480,"title":"Make the public API of the alloc crate a subset of std","ts":"2018-06-15T02:13:48Z"}
+{"number":51606,"rfc":2477,"title":"Add GroupBy and GroupByMut iterators to the slice","ts":"2018-06-17T11:22:37Z"}
+{"number":51846,"rfc":2480,"title":"Move HashMap to liballoc","ts":"2018-06-27T14:01:22Z"}
+{"number":51992,"rfc":2397,"title":"Tracking issue for RFC 2397, \"#[do_not_recommend]\"","ts":"2018-07-02T17:09:07Z"}
+{"number":51994,"rfc":2302,"title":"Tracking issue for RFC 2302, Tuple struct construction with `Self(v1, v2, ..)`","ts":"2018-07-02T17:35:56Z"}
+{"number":51998,"rfc":2296,"title":"Tracking issue for RFC 2296, `Option::replace`","ts":"2018-07-02T18:13:07Z"}
+{"number":51999,"rfc":2345,"title":"Tracking issue for RFC 2345, \"Allow panicking in constants\" (const_panic)","ts":"2018-07-02T18:25:03Z"}
+{"number":52000,"rfc":2344,"title":"Tracking issue for RFC 2344, \"Allow `loop` in constant evaluation\"","ts":"2018-07-02T18:32:03Z"}
+{"number":52024,"rfc":2515,"title":"Implement existential types","ts":"2018-07-03T17:46:51Z"}
+{"number":52355,"rfc":3791,"title":"Add the -Zcrate-attr=foo unstable rustc option","ts":"2018-07-13T20:55:59Z"}
+{"number":52652,"rfc":2797,"title":"Abort instead of unwinding past FFI functions","ts":"2018-07-23T21:12:13Z"}
+{"number":52652,"rfc":2945,"title":"Abort instead of unwinding past FFI functions","ts":"2018-07-23T21:12:13Z"}
+{"number":52662,"rfc":2289,"title":"Tracking issue for RFC 2289, \"Associated type bounds\"","ts":"2018-07-24T11:46:04Z"}
+{"number":52662,"rfc":3654,"title":"Tracking issue for RFC 2289, \"Associated type bounds\"","ts":"2018-07-24T11:46:04Z"}
+{"number":52711,"rfc":2510,"title":"Change ManuallyDrop<T> to a lang item.","ts":"2018-07-25T18:24:09Z"}
+{"number":52839,"rfc":2521,"title":"Move std::os::raw into core","ts":"2018-07-30T00:19:13Z"}
+{"number":53120,"rfc":2126,"title":"(Modules) Tracking issue for `crate` as a visibility modifier","ts":"2018-08-06T18:33:56Z"}
+{"number":53120,"rfc":3273,"title":"(Modules) Tracking issue for `crate` as a visibility modifier","ts":"2018-08-06T18:33:56Z"}
+{"number":53224,"rfc":2476,"title":"Uplift lints from clippy to rustc","ts":"2018-08-09T15:12:42Z"}
+{"number":53454,"rfc":2627,"title":"Issues with crt2.o and dllcrt2.o from mingw.","ts":"2018-08-17T19:24:42Z"}
+{"number":53485,"rfc":2351,"title":"Tracking issue for RFC 2351, \"Add `is_sorted` to the standard library\"","ts":"2018-08-19T08:44:12Z"}
+{"number":53487,"rfc":2504,"title":"Tracking issue for RFC 2504, \"Fix the Error trait\"","ts":"2018-08-19T08:51:09Z"}
+{"number":53488,"rfc":2229,"title":"Tracking issue for RFC 2229, \"Closures Capture Disjoint Fields\"","ts":"2018-08-19T08:56:56Z"}
+{"number":53491,"rfc":1892,"title":"Tracking issue for RFC 1892, \"Deprecate uninitialized in favor of a new MaybeUninit type\"","ts":"2018-08-19T10:19:08Z"}
+{"number":53500,"rfc":2306,"title":"Tracking issue for RFC 2306, \"Add core::convert::identity\"","ts":"2018-08-19T16:17:59Z"}
+{"number":53639,"rfc":2582,"title":"Consider deprecation of UB-happy `static mut`","ts":"2018-08-23T15:27:18Z"}
+{"number":53667,"rfc":2497,"title":"Tracking issue for eRFC 2497, \"if- and while-let-chains, take 2\"","ts":"2018-08-24T12:25:32Z"}
+{"number":53668,"rfc":2497,"title":"Tracking issue for eRFC 2497, \"if- and while-let-chains, take 2\", edition changes","ts":"2018-08-24T12:29:28Z"}
+{"number":53851,"rfc":3027,"title":"Limit the promotion of const fns to the libstd and the `rustc_promotable` attribute","ts":"2018-08-31T11:54:03Z"}
+{"number":53856,"rfc":2521,"title":"Tracking issue for RFC 2521, \"Unify std::os::raw::c_void and libc::c_void via libcore\"","ts":"2018-08-31T14:48:12Z"}
+{"number":53911,"rfc":2471,"title":"Tracking issue for RFC 2471, \"Add lint warning for inner function marked as `#[test]`\"","ts":"2018-09-02T21:23:19Z"}
+{"number":53912,"rfc":2603,"title":"[LLVM] Segfault / \"llvm::thinLTOInternalizeModule ... Assertion `GS != DefinedGlobals.end()' failed\".","ts":"2018-09-03T01:34:35Z"}
+{"number":54185,"rfc":3278,"title":"tracking issue for `infer_static_outlives_requirements` (RFC 2093 spinoff)","ts":"2018-09-13T14:15:33Z"}
+{"number":54190,"rfc":2603,"title":"Building standard library with LLD fails on Windows with \"undefined symbol\" errors","ts":"2018-09-13T15:36:32Z"}
+{"number":54191,"rfc":3958,"title":"rustdoc does not warn about broken links if they contain `.` or `[]`","ts":"2018-09-13T15:48:32Z"}
+{"number":54306,"rfc":2361,"title":"Tracking issue for RFC 2361, \"Simpler alternative dbg!() macro\"","ts":"2018-09-17T19:48:21Z"}
+{"number":54445,"rfc":2856,"title":"Tracking issue for Rust working groups","ts":"2018-09-21T18:38:45Z"}
+{"number":54502,"rfc":2438,"title":"Tracking issue for RFC 2438, \"Deny the `overflowing_literals` lint for the 2018 edition\"","ts":"2018-09-23T13:06:07Z"}
+{"number":54503,"rfc":2383,"title":"Tracking issue for RFC 2383, \"Lint Reasons RFC\"","ts":"2018-09-23T13:12:47Z"}
+{"number":54504,"rfc":2437,"title":"Tracking issue for RFC 2437, \"Rustfmt stability\"","ts":"2018-09-23T13:24:11Z"}
+{"number":54726,"rfc":3791,"title":"Tracking issue for custom inner attributes","ts":"2018-10-01T17:55:02Z"}
+{"number":54726,"rfc":3808,"title":"Tracking issue for custom inner attributes","ts":"2018-10-01T17:55:02Z"}
+{"number":54881,"rfc":2539,"title":"Tracking issue for RFC 2539, \"#[cfg_attr] expanding to multiple attributes\"","ts":"2018-10-07T02:45:43Z"}
+{"number":54882,"rfc":2412,"title":"Tracking issue for RFC 2412, \"The optimize attribute\"","ts":"2018-10-07T02:54:48Z"}
+{"number":54883,"rfc":2535,"title":"Tracking issue for RFC 2535, 2530, 2175, \"Or patterns, i.e `Foo(Bar(x) | Baz(x))`\"","ts":"2018-10-07T03:10:39Z"}
+{"number":54912,"rfc":2526,"title":"Tracking issue for RFC 2526, \"Support underscores as constant names\"","ts":"2018-10-08T15:16:34Z"}
+{"number":55043,"rfc":2585,"title":"Unchecked thread spawning","ts":"2018-10-13T15:48:53Z"}
+{"number":55149,"rfc":2514,"title":"Tracking issue for RFC 2514, \"Union initialization and Drop\"","ts":"2018-10-17T14:24:05Z"}
+{"number":55437,"rfc":2451,"title":"Tracking issue for RFC 2451, \"Re-Rebalancing Coherence\"","ts":"2018-10-28T10:37:30Z"}
+{"number":55467,"rfc":2457,"title":"Tracking issue for RFC 2457, \"Allow non-ASCII identifiers\"","ts":"2018-10-29T10:27:17Z"}
+{"number":55467,"rfc":2840,"title":"Tracking issue for RFC 2457, \"Allow non-ASCII identifiers\"","ts":"2018-10-29T10:27:17Z"}
+{"number":55467,"rfc":2923,"title":"Tracking issue for RFC 2457, \"Allow non-ASCII identifiers\"","ts":"2018-10-29T10:27:17Z"}
+{"number":55762,"rfc":2615,"title":"Add File::open_with() function to open files with options (e.g. read/write)","ts":"2018-11-07T16:46:15Z"}
+{"number":55766,"rfc":2592,"title":"[Stabilization] Pin APIs","ts":"2018-11-07T18:39:12Z"}
+{"number":55786,"rfc":2592,"title":"[Stabilization] Stablize using some arbitrary self types defined in std","ts":"2018-11-08T15:22:13Z"}
+{"number":55890,"rfc":3847,"title":"Include llc with the llvm-tools component","ts":"2018-11-12T08:16:03Z"}
+{"number":55982,"rfc":2945,"title":"rustc: Switch `extern` functions to abort by default on panic","ts":"2018-11-15T15:07:42Z"}
+{"number":56306,"rfc":2951,"title":"Need to be able to explicitly set --whole-archive linker flag when building a binary","ts":"2018-11-28T08:14:49Z"}
+{"number":56345,"rfc":2500,"title":"Tracking issue for RFC 2500, \"Needle API (née Pattern API)\"","ts":"2018-11-29T16:47:12Z"}
+{"number":56371,"rfc":3847,"title":"Shipping clang as a rustup component","ts":"2018-11-30T10:02:34Z"}
+{"number":57715,"rfc":2235,"title":"Tracking issue for RFC 2235, \"Implement Debug, Eq, PartialEq, and Hash for libc structs\"","ts":"2019-01-17T22:13:22Z"}
+{"number":57837,"rfc":2951,"title":"RUSTFLAGS Linker Flags Order","ts":"2019-01-22T15:24:08Z"}
+{"number":57893,"rfc":2857,"title":"builtin trait-object impl and user written ones can unsoundly overlap","ts":"2019-01-25T12:59:05Z"}
+{"number":57967,"rfc":2879,"title":"Introduce Rust symbol mangling scheme.","ts":"2019-01-29T09:09:59Z"}
+{"number":58175,"rfc":2480,"title":"Add atomic module to alloc::sync","ts":"2019-02-05T01:25:47Z"}
+{"number":58315,"rfc":2633,"title":"Implement unstable ffi_return_twice attribute","ts":"2019-02-08T20:14:46Z"}
+{"number":58533,"rfc":2570,"title":"Tracking issue for LinkedList cursors","ts":"2019-02-17T09:55:38Z"}
+{"number":58608,"rfc":2658,"title":"Warning period for detecting nested impl trait","ts":"2019-02-20T21:43:38Z"}
+{"number":58713,"rfc":2627,"title":"Tracking issue for RFC 2627: #[link(kind=\"raw-dylib\")]","ts":"2019-02-24T23:10:49Z"}
+{"number":58760,"rfc":2945,"title":"Tracking issue for unwind allowed/abort ","ts":"2019-02-26T19:11:53Z"}
+{"number":58794,"rfc":2945,"title":"Default behavior of unwinding in FFI functions","ts":"2019-02-28T00:17:32Z"}
+{"number":58933,"rfc":2480,"title":"Move alloc::prelude::* to alloc::prelude::v1, make alloc a subset of std","ts":"2019-03-05T09:02:57Z"}
+{"number":59014,"rfc":2658,"title":"Tracking issue for `nested_impl_trait` compatibility lint","ts":"2019-03-08T14:32:32Z"}
+{"number":59113,"rfc":2592,"title":"Tracking issue for RFC 2592, futures_api","ts":"2019-03-11T19:58:20Z"}
+{"number":59154,"rfc":3718,"title":"E0587 error on packed and aligned structures from C","ts":"2019-03-13T04:40:04Z"}
+{"number":59658,"rfc":2834,"title":"Minimum lint levels for C-future-compatibility issues","ts":"2019-04-03T03:27:35Z"}
+{"number":60405,"rfc":2645,"title":"Tracking issue for RFC 2645, \"Transparent Unions\" (formerly:  and Enums)","ts":"2019-04-30T10:04:20Z"}
+{"number":60406,"rfc":2565,"title":"Tracking issue for RFC 2565, \"Attributes in formal function parameter position\"","ts":"2019-04-30T10:09:24Z"}
+{"number":60553,"rfc":2363,"title":"Tracking issue for RFC 2363, \"Allow arbitrary enums to have explicit discriminants\"","ts":"2019-05-05T07:21:24Z"}
+{"number":60670,"rfc":3498,"title":"Tracking issue for existential lifetimes","ts":"2019-05-09T13:42:09Z"}
+{"number":60705,"rfc":2603,"title":"Tracking issue for RFC 2603, \"Rust Symbol Mangling (v0)\"","ts":"2019-05-10T16:03:46Z"}
+{"number":60705,"rfc":2879,"title":"Tracking issue for RFC 2603, \"Rust Symbol Mangling (v0)\"","ts":"2019-05-10T16:03:46Z"}
+{"number":60715,"rfc":2944,"title":"Request: Make `std::marker::Freeze` pub again","ts":"2019-05-10T21:19:39Z"}
+{"number":61486,"rfc":3161,"title":"Value mangling","ts":"2019-06-03T11:07:46Z"}
+{"number":61821,"rfc":3027,"title":"Duplicated errors on UB inside a promoted","ts":"2019-06-14T01:26:47Z"}
+{"number":62195,"rfc":2969,"title":"Tracking issue for `Vec::leak`","ts":"2019-06-27T23:10:54Z"}
+{"number":62254,"rfc":2359,"title":"Tracking issue for `#![feature(slice_patterns)]`","ts":"2019-06-30T21:07:53Z"}
+{"number":62254,"rfc":2707,"title":"Tracking issue for `#![feature(slice_patterns)]`","ts":"2019-06-30T21:07:53Z"}
+{"number":62290,"rfc":2394,"title":"Tracking issue for `#![feature(async_closure)]` (RFC 2394 / RFC 3668)","ts":"2019-07-02T01:58:21Z"}
+{"number":62290,"rfc":3668,"title":"Tracking issue for `#![feature(async_closure)]` (RFC 2394 / RFC 3668)","ts":"2019-07-02T01:58:21Z"}
+{"number":62411,"rfc":3535,"title":"Tracking issue for `indirect_structural_match` compatibility lint","ts":"2019-07-05T13:50:10Z"}
+{"number":62482,"rfc":2696,"title":"Tracking issue for debug_map_key_value","ts":"2019-07-07T23:36:13Z"}
+{"number":63063,"rfc":2071,"title":"Tracking issue for RFC 2515, \"Permit impl Trait in type aliases\"","ts":"2019-07-28T06:12:00Z"}
+{"number":63063,"rfc":2515,"title":"Tracking issue for RFC 2515, \"Permit impl Trait in type aliases\"","ts":"2019-07-28T06:12:00Z"}
+{"number":63063,"rfc":3185,"title":"Tracking issue for RFC 2515, \"Permit impl Trait in type aliases\"","ts":"2019-07-28T06:12:00Z"}
+{"number":63065,"rfc":2071,"title":"Tracking issue for `impl Trait` in `const` and `static` items and `let` bindings","ts":"2019-07-28T06:36:47Z"}
+{"number":63068,"rfc":2574,"title":"Tracking issue for RFC 2574, \"SIMD vectors in FFI\"","ts":"2019-07-28T07:52:37Z"}
+{"number":63118,"rfc":107,"title":"Stabilize `bind_by_move_pattern_guards` in Rust 1.39.0","ts":"2019-07-29T23:42:07Z"}
+{"number":63178,"rfc":3058,"title":"Tracking Issue for Iterator::try_find","ts":"2019-08-01T00:06:56Z"}
+{"number":63818,"rfc":3467,"title":"Resolve unsound interaction between noalias and self-referential data (incl. generators, async fn)","ts":"2019-08-22T22:19:01Z"}
+{"number":63909,"rfc":2753,"title":"fix nounwind attribute logic","ts":"2019-08-26T07:20:49Z"}
+{"number":64102,"rfc":2360,"title":"Tracking issue for `std::hint::black_box`","ts":"2019-09-02T20:44:25Z"}
+{"number":64490,"rfc":2582,"title":"Tracking issue for RFC 2582, `&raw [mut | const] $place` (raw_ref_op)","ts":"2019-09-15T16:13:35Z"}
+{"number":64586,"rfc":3627,"title":"Match ergonomics means bindings have different types in patterns and match arm; cannot deref references in pattern","ts":"2019-09-18T17:03:04Z"}
+{"number":64796,"rfc":2523,"title":"Tracking issue for RFC 2523, `#[cfg(version(..))]`","ts":"2019-09-26T02:28:32Z"}
+{"number":64796,"rfc":3857,"title":"Tracking issue for RFC 2523, `#[cfg(version(..))]`","ts":"2019-09-26T02:28:32Z"}
+{"number":64797,"rfc":2523,"title":" Tracking issue for RFC 2523, `#[cfg(accessible(::path::to::thing))]`","ts":"2019-09-26T02:30:49Z"}
+{"number":64797,"rfc":3143,"title":" Tracking issue for RFC 2523, `#[cfg(accessible(::path::to::thing))]`","ts":"2019-09-26T02:30:49Z"}
+{"number":64797,"rfc":3537,"title":" Tracking issue for RFC 2523, `#[cfg(accessible(::path::to::thing))]`","ts":"2019-09-26T02:30:49Z"}
+{"number":64797,"rfc":4004,"title":" Tracking issue for RFC 2523, `#[cfg(accessible(::path::to::thing))]`","ts":"2019-09-26T02:30:49Z"}
+{"number":65262,"rfc":2495,"title":"Tracking issue for RFC 2495, \"Minimum Supported Rust Version\"","ts":"2019-10-10T05:54:12Z"}
+{"number":65338,"rfc":2795,"title":"[WIP] Add implicit named arguments for fmt macros","ts":"2019-10-12T14:21:24Z"}
+{"number":65442,"rfc":3617,"title":"Closure-like blocks capture all generic type and const parameters","ts":"2019-10-15T17:00:25Z"}
+{"number":65452,"rfc":2873,"title":"Inline assembly with tied operands of different sizes","ts":"2019-10-15T22:34:28Z"}
+{"number":65512,"rfc":3114,"title":"Tracking issue for vNext edition prelude","ts":"2019-10-17T19:14:23Z"}
+{"number":65816,"rfc":2969,"title":"Tracking issue for `vec_into_raw_parts`","ts":"2019-10-25T15:18:03Z"}
+{"number":65991,"rfc":3324,"title":"Tracking issue for dyn upcasting coercion","ts":"2019-10-31T02:41:44Z"}
+{"number":66079,"rfc":3791,"title":"Tracking issue for `#![register_tool]`","ts":"2019-11-04T11:17:57Z"}
+{"number":66079,"rfc":3808,"title":"Tracking issue for `#![register_tool]`","ts":"2019-11-04T11:17:57Z"}
+{"number":66909,"rfc":2828,"title":"async-await keywords are not documented in the libstd docs","ts":"2019-11-30T16:13:03Z"}
+{"number":67074,"rfc":3873,"title":"Add options to --extern flag.","ts":"2019-12-06T02:29:16Z"}
+{"number":67191,"rfc":3027,"title":"Replace our fragile safety scheme around erroneous constants","ts":"2019-12-10T10:15:44Z"}
+{"number":67534,"rfc":3027,"title":"Promotion creates invalid constants that are never used in invalid ways","ts":"2019-12-22T19:31:45Z"}
+{"number":67724,"rfc":2837,"title":"Tracking issue for RFC 2837: \"Demote Apple 32bit targets to Tier 3\"","ts":"2019-12-30T09:04:29Z"}
+{"number":67792,"rfc":3710,"title":"Tracking issue for closed RFC 2632, `impl const Trait for Ty` and `[const]` (conditionally const) syntax (`const_trait_impl`)","ts":"2020-01-02T00:37:24Z"}
+{"number":67792,"rfc":3762,"title":"Tracking issue for closed RFC 2632, `impl const Trait for Ty` and `[const]` (conditionally const) syntax (`const_trait_impl`)","ts":"2020-01-02T00:37:24Z"}
+{"number":67984,"rfc":2795,"title":"Tracking issue for format_args_capture","ts":"2020-01-07T19:23:24Z"}
+{"number":68123,"rfc":2847,"title":"Implement Cursor for linked lists. (RFC 2570).","ts":"2020-01-11T08:57:42Z"}
+{"number":68490,"rfc":2700,"title":"Tracking issue for RFC 2700: numeric constants as associated consts","ts":"2020-01-23T19:46:17Z"}
+{"number":69098,"rfc":2396,"title":"Tracking issue for target_feature 1.1 RFC","ts":"2020-02-12T15:34:23Z"}
+{"number":69171,"rfc":2873,"title":"Implement new asm! syntax from RFC 2850","ts":"2020-02-14T21:02:49Z"}
+{"number":70042,"rfc":2920,"title":"Use explicit promotion for constants in repeat expressions","ts":"2020-03-16T13:57:26Z"}
+{"number":70173,"rfc":2843,"title":"Tracking Issue for LLVM-style inline assembly (`llvm_asm`)","ts":"2020-03-20T07:12:16Z"}
+{"number":70941,"rfc":3058,"title":"Resolving `Ok`-wrapping for `try` blocks","ts":"2020-04-09T01:48:26Z"}
+{"number":70941,"rfc":3721,"title":"Resolving `Ok`-wrapping for `try` blocks","ts":"2020-04-09T01:48:26Z"}
+{"number":71009,"rfc":3873,"title":"De-stabilize target spec JSON ","ts":"2020-04-10T22:32:55Z"}
+{"number":71009,"rfc":3874,"title":"De-stabilize target spec JSON ","ts":"2020-04-10T22:32:55Z"}
+{"number":71126,"rfc":2909,"title":"Tracking Issue for `destructuring_assignment`","ts":"2020-04-14T13:55:26Z"}
+{"number":71156,"rfc":2909,"title":"Implement destructuring assignment","ts":"2020-04-14T23:01:30Z"}
+{"number":71249,"rfc":2834,"title":"Tracking Issue for cargo report future-incompat","ts":"2020-04-17T15:42:05Z"}
+{"number":71668,"rfc":2585,"title":"Tracking Issue for \"unsafe blocks in unsafe fn\" (RFC #2585)","ts":"2020-04-29T13:02:25Z"}
+{"number":71688,"rfc":2585,"title":"Allow `Downcast` projections unconditionally in const-checking","ts":"2020-04-29T17:37:31Z"}
+{"number":71800,"rfc":3027,"title":"Make const_err a future-incompatibility lint and eventually a hard error","ts":"2020-05-02T12:07:05Z"}
+{"number":72016,"rfc":2873,"title":"Tracking Issue for inline assembly (`asm!`)","ts":"2020-05-08T14:17:38Z"}
+{"number":72016,"rfc":2972,"title":"Tracking Issue for inline assembly (`asm!`)","ts":"2020-05-08T14:17:38Z"}
+{"number":72175,"rfc":3128,"title":"Document FromRawFd unsafety","ts":"2020-05-13T20:18:49Z"}
+{"number":72212,"rfc":3999,"title":"static `extern \"stdcall\" fn()` causes linker error on i686-msvc","ts":"2020-05-14T19:45:47Z"}
+{"number":72359,"rfc":2920,"title":"`unsafe` blocks do not apply to array length expressions they contain","ts":"2020-05-19T18:59:52Z"}
+{"number":72493,"rfc":3216,"title":" move leak-check to during coherence, candidate eval","ts":"2020-05-23T09:53:31Z"}
+{"number":73001,"rfc":3591,"title":"Free `default()` forwarding to `Default::default()`","ts":"2020-06-04T21:07:38Z"}
+{"number":73319,"rfc":2951,"title":"Linked native libraries are sometimes deduplicated and sometimes not deduplicated","ts":"2020-06-13T17:48:46Z"}
+{"number":73527,"rfc":3999,"title":"`cargo +nightly-i686-pc-windows-msvc build` crashes with very little info on what caused the error","ts":"2020-06-20T00:53:08Z"}
+{"number":73632,"rfc":3993,"title":"Formal support for linking rlibs using a non-Rust linker","ts":"2020-06-22T20:51:06Z"}
+{"number":73767,"rfc":2963,"title":"Refactor librustdoc html backend","ts":"2020-06-26T13:56:43Z"}
+{"number":73908,"rfc":3671,"title":"Tracking issue for supporting macOS on Apple Silicon (a.k.a arm64, M1, M2, aarch64)","ts":"2020-07-01T02:00:26Z"}
+{"number":73958,"rfc":3834,"title":"Ability from the top-level of the compilation not to mark #[no_mangle] items exported from shared library","ts":"2020-07-02T08:34:49Z"}
+{"number":74056,"rfc":3007,"title":"Add Arguments::as_str().","ts":"2020-07-05T09:48:30Z"}
+{"number":74182,"rfc":3854,"title":"Add support for `#[doc(since=\"version\")]` attribute","ts":"2020-07-09T14:20:24Z"}
+{"number":74465,"rfc":2788,"title":"Tracking Issue for `once_cell`","ts":"2020-07-18T00:07:30Z"}
+{"number":74622,"rfc":3007,"title":"Add std::panic::panic_any.","ts":"2020-07-22T10:21:35Z"}
+{"number":74727,"rfc":2867,"title":"Tracking Issue for `#[instruction_set]` attribute (RFC 2867)","ts":"2020-07-24T19:40:05Z"}
+{"number":74851,"rfc":2975,"title":"struct@ will resolve anything in the type namespace including things like mods and traits","ts":"2020-07-28T00:11:31Z"}
+{"number":74860,"rfc":3128,"title":"[android] Add support for android's file descriptor ownership tagging to libstd.","ts":"2020-07-28T04:01:37Z"}
+{"number":74990,"rfc":2945,"title":"Tracking Issue for \"C-unwind ABI\", RFC 2945","ts":"2020-07-31T21:11:17Z"}
+{"number":75079,"rfc":2975,"title":"Disallow linking to items with a mismatched disambiguator","ts":"2020-08-03T00:46:42Z"}
+{"number":75435,"rfc":3196,"title":"Add `std::io::input` simple input function.","ts":"2020-08-12T02:11:25Z"}
+{"number":75435,"rfc":3799,"title":"Add `std::io::input` simple input function.","ts":"2020-08-12T02:11:25Z"}
+{"number":75461,"rfc":3027,"title":"Cleanup CTFE error reporting code & centralize promoted error reporting logic","ts":"2020-08-12T18:35:09Z"}
+{"number":75497,"rfc":3791,"title":"Add an option to exclude source code from docs","ts":"2020-08-13T20:21:26Z"}
+{"number":75502,"rfc":3027,"title":"Use implicit (not explicit) rules for promotability by default in `const fn`","ts":"2020-08-13T21:25:15Z"}
+{"number":75744,"rfc":3058,"title":"Tracking issue for `ControlFlow` enum, for use with `try_fold` and in `Try`","ts":"2020-08-20T14:42:20Z"}
+{"number":75835,"rfc":3884,"title":"Tracking Issue for the `extern \"cmse-nonsecure-entry\"` ABI","ts":"2020-08-23T12:24:29Z"}
+{"number":75914,"rfc":3817,"title":"Promote aarch64-pc-windows-msvc to Tier 2 Development Platform","ts":"2020-08-25T17:46:03Z"}
+{"number":76001,"rfc":2920,"title":"Tracking Issue for inline const patterns (RFC 2920)","ts":"2020-08-27T19:43:09Z"}
+{"number":76158,"rfc":3874,"title":"Stabilise link-self-contained option","ts":"2020-08-31T13:20:21Z"}
+{"number":76411,"rfc":3027,"title":"Some promotion cleanup","ts":"2020-09-06T14:35:52Z"}
+{"number":76578,"rfc":2963,"title":"rustdoc: Tracking issue for the JSON backend","ts":"2020-09-10T17:19:01Z"}
+{"number":76578,"rfc":3705,"title":"rustdoc: Tracking issue for the JSON backend","ts":"2020-09-10T17:19:01Z"}
+{"number":76614,"rfc":3058,"title":"change the order of type arguments on ControlFlow","ts":"2020-09-11T21:39:38Z"}
+{"number":76901,"rfc":2500,"title":"Implement RFC 2500 Needle API (Part 1)","ts":"2020-09-19T03:19:01Z"}
+{"number":76901,"rfc":3154,"title":"Implement RFC 2500 Needle API (Part 1)","ts":"2020-09-19T03:19:01Z"}
+{"number":76969,"rfc":3128,"title":"Make RawFd implement the RawFd traits","ts":"2020-09-20T11:22:22Z"}
+{"number":77384,"rfc":3156,"title":"Start working on proof of concept for exposing Backtrace in core","ts":"2020-10-01T02:43:54Z"}
+{"number":77452,"rfc":3130,"title":"Permit ty::Bool in const generics for v0 mangling","ts":"2020-10-02T13:44:07Z"}
+{"number":77526,"rfc":3027,"title":"stop promoting union field accesses in 'const'","ts":"2020-10-04T13:39:32Z"}
+{"number":77554,"rfc":3130,"title":"Support signed integers and `char` in v0 mangling","ts":"2020-10-04T23:30:03Z"}
+{"number":77716,"rfc":3180,"title":"Revert \"Allow dynamic linking for iOS/tvOS targets.\"","ts":"2020-10-08T19:23:43Z"}
+{"number":78069,"rfc":3007,"title":"Fix const core::panic!(non_literal_str).","ts":"2020-10-18T12:21:07Z"}
+{"number":78088,"rfc":3007,"title":"Add lint for panic!(\"{}\")","ts":"2020-10-18T21:39:05Z"}
+{"number":78119,"rfc":3007,"title":"Throw core::panic!(\"message\") as &str instead of String.","ts":"2020-10-19T20:39:07Z"}
+{"number":78251,"rfc":2959,"title":"Tracking Issue for RFC 2959: Promote aarch64-unknown-linux-gnu to a Tier-1 Rust target","ts":"2020-10-22T21:55:14Z"}
+{"number":78333,"rfc":3007,"title":"error: cannot find macro `panic` in this scope","ts":"2020-10-24T20:31:23Z"}
+{"number":78343,"rfc":3007,"title":"Qualify `panic!` as `core::panic!` in non-built-in `core` macros","ts":"2020-10-25T01:40:16Z"}
+{"number":78356,"rfc":3007,"title":"format_args!() could 'inline' literal arguments","ts":"2020-10-25T13:18:37Z"}
+{"number":78429,"rfc":3311,"title":"[librustdoc] Only split lang string on `,`, ` `, and `\\t`","ts":"2020-10-27T02:26:50Z"}
+{"number":78485,"rfc":2930,"title":"Tracking Issue for RFC 2930 (read-buf)","ts":"2020-10-28T13:12:46Z"}
+{"number":78779,"rfc":3058,"title":"Introduce `TypeVisitor::BreakTy`","ts":"2020-11-05T17:14:57Z"}
+{"number":78802,"rfc":2832,"title":"Implement network primitives with ideal Rust layout, not C system layout","ts":"2020-11-06T07:52:13Z"}
+{"number":79023,"rfc":2996,"title":"Add `core::stream::Stream`","ts":"2020-11-13T17:56:35Z"}
+{"number":79024,"rfc":2996,"title":"Tracking Issue for #![feature(async_iterator)]","ts":"2020-11-13T18:01:49Z"}
+{"number":79024,"rfc":3208,"title":"Tracking Issue for #![feature(async_iterator)]","ts":"2020-11-13T18:01:49Z"}
+{"number":79540,"rfc":3028,"title":"Allow building rustdoc without first building rustc (MVP)","ts":"2020-11-29T21:11:36Z"}
+{"number":79713,"rfc":3058,"title":"array::try_map","ts":"2020-12-04T23:06:58Z"}
+{"number":80162,"rfc":3007,"title":"Tracking Issue for RFC 3007: Making core and std's panic identical in Rust 2021","ts":"2020-12-18T18:11:51Z"}
+{"number":80619,"rfc":3027,"title":"Tracking Issue for infallible promotion","ts":"2021-01-02T13:56:10Z"}
+{"number":80970,"rfc":2992,"title":"Tracking Issue for cfg-target-abi","ts":"2021-01-13T04:58:19Z"}
+{"number":81391,"rfc":3884,"title":"Tracking Issue for the `extern \"cmse-nonsecure-call\"` ABI","ts":"2021-01-25T19:20:56Z"}
+{"number":81490,"rfc":2951,"title":"Tracking Issue for linking modifiers for native libraries ","ts":"2021-01-28T20:10:48Z"}
+{"number":81513,"rfc":2580,"title":"Tracking Issue for pointer metadata APIs","ts":"2021-01-29T12:42:03Z"}
+{"number":81996,"rfc":3718,"title":"repr(C) on MSVC targets does not always match MSVC type layout when ZST are involved","ts":"2021-02-11T16:06:10Z"}
+{"number":82151,"rfc":3180,"title":"`undefined reference to` linker error when using dylibs","ts":"2021-02-15T14:55:48Z"}
+{"number":82322,"rfc":3058,"title":"[FOR CRATER ONLY] New implementation of Try per RFC#3058 -- No result-to-option","ts":"2021-02-20T10:40:29Z"}
+{"number":82450,"rfc":3013,"title":"Tracking Issue for RFC 3013: Checking conditional compilation at compile time","ts":"2021-02-23T18:08:13Z"}
+{"number":82499,"rfc":3325,"title":"Add allow-by-default lints for all attributes with unsafe behaviors","ts":"2021-02-24T21:31:08Z"}
+{"number":83227,"rfc":3052,"title":"Tracking Issue for RFC 3052: make the authors field optional","ts":"2021-03-17T10:40:03Z"}
+{"number":83310,"rfc":3014,"title":"Tracking Issue for `must_not_suspend` lint (RFC #3014)","ts":"2021-03-19T23:36:58Z"}
+{"number":83527,"rfc":3086,"title":"Tracking Issue for RFC 3086: macro metavariable expressions","ts":"2021-03-26T19:50:19Z"}
+{"number":84045,"rfc":3535,"title":"Deny float matches","ts":"2021-04-10T02:32:25Z"}
+{"number":84161,"rfc":2841,"title":"Tracking Issue for `-C export-executable-symbols`","ts":"2021-04-13T16:07:44Z"}
+{"number":84266,"rfc":3140,"title":"alloc: Add unstable Cfg feature `no_global_oom_handling","ts":"2021-04-17T02:51:02Z"}
+{"number":84277,"rfc":3058,"title":"Tracking Issue for `try_trait_v2`, A new design for the `?` desugaring (RFC#3058)","ts":"2021-04-17T18:35:36Z"}
+{"number":84277,"rfc":3721,"title":"Tracking Issue for `try_trait_v2`, A new design for the `?` desugaring (RFC#3058)","ts":"2021-04-17T18:35:36Z"}
+{"number":84978,"rfc":3101,"title":"Tracking Issue for RFC 3101: Reserved Prefixes","ts":"2021-05-06T10:00:09Z"}
+{"number":85463,"rfc":3127,"title":"remap libstd paths in backtraces for test crates","ts":"2021-05-19T10:02:05Z"}
+{"number":85563,"rfc":3558,"title":"Tracking Issue for libtest's JUnit reporter","ts":"2021-05-21T19:01:52Z"}
+{"number":85684,"rfc":3114,"title":"Tracking issue for edition-specific preludes","ts":"2021-05-25T16:44:31Z"}
+{"number":85811,"rfc":3085,"title":"Tracking Issue for RFC 3085: Edition 2021","ts":"2021-05-29T15:18:59Z"}
+{"number":85833,"rfc":3123,"title":"Scrape code examples from examples/ directory for Rustdoc","ts":"2021-05-30T16:47:46Z"}
+{"number":86461,"rfc":3324,"title":"Refactor vtable format for upcoming trait_upcasting feature.","ts":"2021-06-19T03:06:30Z"}
+{"number":86555,"rfc":2528,"title":"Tracking Issue for RFC 2528: type-changing struct update syntax","ts":"2021-06-22T21:05:24Z"}
+{"number":87074,"rfc":3128,"title":"Tracking Issue for RFC 3128: I/O Safety","ts":"2021-07-12T03:08:11Z"}
+{"number":87194,"rfc":3161,"title":"rustc_symbol_mangling: support structural constants and &str in v0.","ts":"2021-07-16T15:33:47Z"}
+{"number":87323,"rfc":3558,"title":"`cargo test` does not report failures when a test exits the process","ts":"2021-07-20T20:55:43Z"}
+{"number":87335,"rfc":3137,"title":"Tracking Issue for RFC 3137: let-else statements","ts":"2021-07-21T01:48:54Z"}
+{"number":87357,"rfc":3153,"title":"Update my name/email in .mailmap","ts":"2021-07-21T23:56:54Z"}
+{"number":87479,"rfc":3245,"title":"GATs: Decide whether to have defaults for `where Self: 'a`","ts":"2021-07-26T14:00:27Z"}
+{"number":87517,"rfc":3107,"title":"Tracking Issue for RFC 3107: derive_default_enum","ts":"2021-07-27T16:15:22Z"}
+{"number":87555,"rfc":2509,"title":"Tracking Issue for RFC2509: concat_bytes!()","ts":"2021-07-28T15:41:18Z"}
+{"number":87555,"rfc":3348,"title":"Tracking Issue for RFC2509: concat_bytes!()","ts":"2021-07-28T15:41:18Z"}
+{"number":87652,"rfc":2972,"title":"Validate that naked functions are never inlined","ts":"2021-07-31T07:20:19Z"}
+{"number":87740,"rfc":2972,"title":"Disable unused variable lint for naked functions","ts":"2021-08-03T21:12:43Z"}
+{"number":87742,"rfc":2972,"title":"Validate FFI-safety warnings on naked functions","ts":"2021-08-03T21:47:55Z"}
+{"number":87745,"rfc":3127,"title":"--remap-path-prefix no longer works for compiler messages","ts":"2021-08-03T23:04:42Z"}
+{"number":87772,"rfc":2972,"title":"Move naked function ABI check to its own lint","ts":"2021-08-04T19:27:15Z"}
+{"number":87825,"rfc":3127,"title":"--remap-path-prefix doesn't map paths to `.pdb` files, even in release mode","ts":"2021-08-06T17:17:24Z"}
+{"number":87919,"rfc":2316,"title":"Tracking Issue for \"Overconstraining and omitting unsafe in impls of unsafe trait methods\" (RFC 2316)","ts":"2021-08-10T16:50:41Z"}
+{"number":88728,"rfc":3173,"title":"Added next_up and next_down for f32/f64.","ts":"2021-09-07T16:56:48Z"}
+{"number":88791,"rfc":3123,"title":"rustdoc: Tracking issue for scraping code examples from the `examples/` directory","ts":"2021-09-09T20:13:12Z"}
+{"number":88867,"rfc":3119,"title":"Tracking issue for RFC 3119: Rust-lang crate ownership policy","ts":"2021-09-11T18:39:15Z"}
+{"number":88967,"rfc":3624,"title":"Stabilizing Iterator::intersperse breaks a large number of crates","ts":"2021-09-15T14:15:59Z"}
+{"number":89151,"rfc":2845,"title":"Tracking Issue for RFC: Supertrait Item Shadowing","ts":"2021-09-21T16:29:19Z"}
+{"number":89151,"rfc":3624,"title":"Tracking Issue for RFC: Supertrait Item Shadowing","ts":"2021-09-21T16:29:19Z"}
+{"number":89653,"rfc":3296,"title":"Tracking Issue for LLVM Control Flow Integrity (CFI) Support for Rust","ts":"2021-10-07T23:04:50Z"}
+{"number":89653,"rfc":3855,"title":"Tracking Issue for LLVM Control Flow Integrity (CFI) Support for Rust","ts":"2021-10-07T23:04:50Z"}
+{"number":90957,"rfc":2972,"title":"Tracking Issue for RFC #2972: Constrained Naked Functions ","ts":"2021-11-16T19:28:01Z"}
+{"number":91399,"rfc":3173,"title":"Tracking Issue for `float_next_up_down`","ts":"2021-11-30T19:27:23Z"}
+{"number":91611,"rfc":3185,"title":"Tracking Issue for async_fn_in_trait, return_position_impl_trait_in_trait","ts":"2021-12-06T23:34:04Z"}
+{"number":91611,"rfc":3425,"title":"Tracking Issue for async_fn_in_trait, return_position_impl_trait_in_trait","ts":"2021-12-06T23:34:04Z"}
+{"number":91632,"rfc":3791,"title":"Tracking issue for future-incompatibility lint `deprecated_cfg_attr_crate_type_name`","ts":"2021-12-07T15:47:01Z"}
+{"number":91966,"rfc":3216,"title":"Confusing compiler error for function taking closure returning reference","ts":"2021-12-15T13:52:50Z"}
+{"number":92122,"rfc":3184,"title":"Tracking issue for thread local Cell methods","ts":"2021-12-20T12:35:34Z"}
+{"number":92985,"rfc":3849,"title":"Filter adapter for `LendingIterator` requires Polonius","ts":"2022-01-16T22:37:10Z"}
+{"number":93203,"rfc":3151,"title":"Tracking Issue for scoped threads","ts":"2022-01-22T14:52:22Z"}
+{"number":93754,"rfc":3855,"title":"Tracking Issue for control-flow enforcement technology (CET)","ts":"2022-02-08T01:24:40Z"}
+{"number":93857,"rfc":3228,"title":"Tracking Issue for process_set_process_group","ts":"2022-02-10T12:59:45Z"}
+{"number":94785,"rfc":3416,"title":"Tracking Issue for `#![feature(deprecated_suggestion)]`","ts":"2022-03-09T21:29:39Z"}
+{"number":94785,"rfc":3485,"title":"Tracking Issue for `#![feature(deprecated_suggestion)]`","ts":"2022-03-09T21:29:39Z"}
+{"number":95051,"rfc":3271,"title":"vec: add try_* methods and a try_vec! macro to make Vec usable in without infallible allocation methods","ts":"2022-03-17T19:44:03Z"}
+{"number":95228,"rfc":3559,"title":"Tracking Issue for strict_provenance","ts":"2022-03-23T03:32:07Z"}
+{"number":95939,"rfc":3191,"title":"Tracking Issue for `debugger_visualizer`","ts":"2022-04-11T14:16:27Z"}
+{"number":96024,"rfc":3192,"title":"Tracking Issue for Provider API","ts":"2022-04-13T20:42:28Z"}
+{"number":96024,"rfc":3460,"title":"Tracking Issue for Provider API","ts":"2022-04-13T20:42:28Z"}
+{"number":96024,"rfc":3461,"title":"Tracking Issue for Provider API","ts":"2022-04-13T20:42:28Z"}
+{"number":96373,"rfc":3721,"title":"Tracking Issue for experimental `yeet` expressions (`feature(yeet_expr)`)","ts":"2022-04-25T00:21:02Z"}
+{"number":96901,"rfc":3239,"title":"Tracking Issue for  RFC 3239: Add target configuration","ts":"2022-05-10T14:47:04Z"}
+{"number":96909,"rfc":3239,"title":"RFC3239: Implement `cfg(target)` - Part 1","ts":"2022-05-10T17:07:15Z"}
+{"number":96909,"rfc":3276,"title":"RFC3239: Implement `cfg(target)` - Part 1","ts":"2022-05-10T17:07:15Z"}
+{"number":97362,"rfc":3216,"title":"Tracking Issue for RFC 3216: \"Allow using `for<'a>` syntax when declaring closures\"","ts":"2022-05-24T16:51:55Z"}
+{"number":98449,"rfc":3834,"title":"Private `#[no_mangle]` symbols are exported from a `cdylib`","ts":"2022-06-24T09:38:39Z"}
+{"number":99604,"rfc":3559,"title":"`repr(Rust)` unions (including `MaybeUninit`) do not preserve padding bytes","ts":"2022-07-22T13:57:43Z"}
+{"number":100625,"rfc":2832,"title":"Add `IpDisplayBuffer` helper struct.","ts":"2022-08-16T12:44:42Z"}
+{"number":100640,"rfc":2832,"title":"Use `DisplayBuffer` for socket addresses.","ts":"2022-08-16T18:34:26Z"}
+{"number":100706,"rfc":3245,"title":"Tracking Issue for refined trait implementations","ts":"2022-08-18T02:19:50Z"}
+{"number":100743,"rfc":3718,"title":"#[repr(align(N))] fields not allowed in #[repr(packed(M>=N))] structs","ts":"2022-08-19T09:03:40Z"}
+{"number":101607,"rfc":3348,"title":"Add `cstr!` macro.","ts":"2022-09-09T10:19:17Z"}
+{"number":101728,"rfc":3307,"title":"Tracking Issue for De-RFC 3307: Remove type ascription","ts":"2022-09-12T17:00:54Z"}
+{"number":101983,"rfc":3336,"title":"Scoped threads violate 'dereferenceable for function call' requirement of references","ts":"2022-09-18T16:18:25Z"}
+{"number":102810,"rfc":3331,"title":"PhantomData behavior is very surprising w.r.t. lack of Drop implications","ts":"2022-10-08T12:41:20Z"}
+{"number":103413,"rfc":3417,"title":"PhantomData: fix documentation wrt interaction with dropck","ts":"2022-10-22T20:07:14Z"}
+{"number":104265,"rfc":2832,"title":"Move IpAddr, SocketAddr and V4+V6 related types to `core`","ts":"2022-11-10T23:32:46Z"}
+{"number":104288,"rfc":3498,"title":"Higher-ranked TAITs in the defining scope are not supported","ts":"2022-11-11T15:19:59Z"}
+{"number":104288,"rfc":3617,"title":"Higher-ranked TAITs in the defining scope are not supported","ts":"2022-11-11T15:19:59Z"}
+{"number":104991,"rfc":3631,"title":"rustdoc should simplify rendered cfg conditions by making use of Boolean algebra on a best effort basis","ts":"2022-11-27T21:48:51Z"}
+{"number":105077,"rfc":3323,"title":"Tracking Issue for Restrictions","ts":"2022-11-29T23:36:02Z"}
+{"number":105336,"rfc":3338,"title":"Tracking Issue for Style Evolution (RFC 3338)","ts":"2022-12-05T21:56:32Z"}
+{"number":105647,"rfc":3627,"title":"`mut` keyword alone unexpectedly dereferences value in pattern matching","ts":"2022-12-13T03:09:26Z"}
+{"number":105723,"rfc":3348,"title":"Tracking Issue for `c\"…\"` string literals","ts":"2022-12-14T23:19:55Z"}
+{"number":106180,"rfc":3467,"title":"make &mut !Unpin not dereferenceable, and Box<!Unpin> not noalias","ts":"2022-12-27T12:07:59Z"}
+{"number":106655,"rfc":3308,"title":"Tracking Issue for `#![feature(offset_of)]`","ts":"2023-01-09T22:56:35Z"}
+{"number":108221,"rfc":3791,"title":"rustc_interface: Add a new query `pre_configure`","ts":"2023-02-18T19:59:33Z"}
+{"number":108443,"rfc":2832,"title":"Tracking Issue for ip_in_core","ts":"2023-02-25T03:29:30Z"}
+{"number":109417,"rfc":3654,"title":"Tracking Issue for return type notation","ts":"2023-03-20T23:18:30Z"}
+{"number":109736,"rfc":2788,"title":"Tracking Issue for `lazy_cell`","ts":"2023-03-29T19:50:23Z"}
+{"number":109737,"rfc":2788,"title":"Tracking Issue for `once_cell_try`","ts":"2023-03-29T19:50:45Z"}
+{"number":110290,"rfc":3999,"title":"random Empty/Tombstone LLVM assertion error on i686-msvc CI","ts":"2023-04-13T15:21:51Z"}
+{"number":110503,"rfc":3391,"title":"Tracking Issue for result_ffi_guarantees (RFC 3391)","ts":"2023-04-18T19:44:59Z"}
+{"number":110624,"rfc":3556,"title":"+whole-archive link modifier not behaving as expected on macOS","ts":"2023-04-20T21:00:51Z"}
+{"number":111540,"rfc":3127,"title":"Tracking Issue for trim-paths RFC 3127","ts":"2023-05-13T17:34:50Z"}
+{"number":111996,"rfc":3368,"title":"Tracking Issue for `#![feature(diagnostic_namespace)]`","ts":"2023-05-26T15:31:11Z"}
+{"number":112194,"rfc":3425,"title":"RPITIT is allowed to name any in-scope lifetime parameter, unlike inherent RPIT methods","ts":"2023-06-02T01:42:22Z"}
+{"number":112480,"rfc":3999,"title":"MSVC on x86-32 Windows fails to align variables to their required alignment","ts":"2023-06-10T00:09:33Z"}
+{"number":112545,"rfc":3627,"title":"Mutable let-else binding produces dereferenced type when deconstructing references","ts":"2023-06-12T09:47:57Z"}
+{"number":112788,"rfc":3407,"title":"Tracking Issue for Explicit Tail Calls","ts":"2023-06-19T10:32:52Z"}
+{"number":113091,"rfc":3631,"title":"Don't merge cfg and doc(cfg) attributes for re-exports","ts":"2023-06-27T11:16:46Z"}
+{"number":113369,"rfc":3855,"title":"Tracking Issue for stabilisation of `-Z branch-protection`","ts":"2023-07-05T15:21:49Z"}
+{"number":113464,"rfc":3192,"title":"core/any: remove Provider trait, rename Demand to Request","ts":"2023-07-07T22:05:16Z"}
+{"number":113464,"rfc":3461,"title":"core/any: remove Provider trait, rename Demand to Request","ts":"2023-07-07T22:05:16Z"}
+{"number":113527,"rfc":3355,"title":"Tracking Issue for the Rust specification","ts":"2023-07-10T09:15:52Z"}
+{"number":114479,"rfc":3514,"title":"Tracking issue: 32bit x86 targets without SSE2 have unsound floating point behavior","ts":"2023-08-04T18:46:10Z"}
+{"number":114479,"rfc":3983,"title":"Tracking issue: 32bit x86 targets without SSE2 have unsound floating point behavior","ts":"2023-08-04T18:46:10Z"}
+{"number":114581,"rfc":3467,"title":"Miri violation in std/src/sys/sgx/waitqueue/unsafe_list.rs","ts":"2023-08-07T12:22:39Z"}
+{"number":114903,"rfc":3855,"title":"Tracking Issue for stabilizing stack smashing protection (i.e., -Z stack-protector)","ts":"2023-08-16T17:51:39Z"}
+{"number":115567,"rfc":3514,"title":"Tracking issue: 32bit x86 targets lose float NaN payload in return values","ts":"2023-09-05T12:42:07Z"}
+{"number":115590,"rfc":3399,"title":"Tracking Issue for attributes on where-clause bounds","ts":"2023-09-06T03:39:56Z"}
+{"number":115919,"rfc":3514,"title":"Return f32 and f64 in XMM0 instead of FP0 on i686","ts":"2023-09-17T19:46:08Z"}
+{"number":116040,"rfc":3617,"title":"Consider alias bounds when computing liveness in NLL (and opaque captures)","ts":"2023-09-21T18:09:27Z"}
+{"number":116471,"rfc":3662,"title":"rustdoc: use JS to inline target type impl docs into alias","ts":"2023-10-06T04:10:57Z"}
+{"number":116592,"rfc":3855,"title":"Tracking Issue for `no-jump-tables`","ts":"2023-10-10T06:24:58Z"}
+{"number":116733,"rfc":3498,"title":"Consider alias bounds when computing liveness in NLL (but this time sound hopefully)","ts":"2023-10-14T15:06:37Z"}
+{"number":116733,"rfc":3617,"title":"Consider alias bounds when computing liveness in NLL (but this time sound hopefully)","ts":"2023-10-14T15:06:37Z"}
+{"number":116837,"rfc":3771,"title":"Avoid having `rustc_smir` depend on `rustc_interface` or `rustc_driver`","ts":"2023-10-17T08:08:00Z"}
+{"number":116852,"rfc":3855,"title":"Retpoline support in `rustc` (target features or dedicated flags)","ts":"2023-10-17T16:24:52Z"}
+{"number":116907,"rfc":3349,"title":"Tracking Issue for unicode and escape codes in literals","ts":"2023-10-18T22:03:48Z"}
+{"number":116909,"rfc":3453,"title":"Tracking Issue for `f16` and `f128` float types","ts":"2023-10-18T22:19:47Z"}
+{"number":116930,"rfc":3535,"title":"patterns: reject raw pointers that are not just integers","ts":"2023-10-19T06:37:41Z"}
+{"number":116972,"rfc":3716,"title":"`-Zregparm=3` support in `rustc`","ts":"2023-10-20T12:14:04Z"}
+{"number":116973,"rfc":3716,"title":"Tracking issue: `-Zreg-struct-return` support in `rustc`","ts":"2023-10-20T12:14:07Z"}
+{"number":117078,"rfc":3513,"title":"Tracking Issue for `gen` blocks and functions (`gen_blocks`)","ts":"2023-10-23T10:19:47Z"}
+{"number":117258,"rfc":3501,"title":"Tracking Issue for RFC 3501: Edition 2024","ts":"2023-10-27T02:07:01Z"}
+{"number":117587,"rfc":3498,"title":"Tracking Issue for Lifetime Capture Rules 2024 (RFC 3498)","ts":"2023-11-04T19:50:48Z"}
+{"number":117715,"rfc":3519,"title":"`self: &Box<Self>` produces confusing error due to failure to spot elided lifetime","ts":"2023-11-08T15:54:50Z"}
+{"number":118018,"rfc":3718,"title":"Support for both packed and aligned (in repr(C)","ts":"2023-11-17T21:09:26Z"}
+{"number":118166,"rfc":3336,"title":"Tracking Issue for MaybeDangling","ts":"2023-11-22T06:00:41Z"}
+{"number":118166,"rfc":3712,"title":"Tracking Issue for MaybeDangling","ts":"2023-11-22T06:00:41Z"}
+{"number":118212,"rfc":3530,"title":"Tracking Issue for function delegation (`fn_delegation`, RFC 3530)","ts":"2023-11-23T13:32:30Z"}
+{"number":119398,"rfc":3535,"title":"consts in patterns in const contexts with feature  `effects` causes warning (soon: error) about not implementing PartialEq","ts":"2023-12-29T00:00:07Z"}
+{"number":120141,"rfc":3727,"title":"Tracking Issue for enum access in offset_of","ts":"2024-01-19T20:20:24Z"}
+{"number":120362,"rfc":3535,"title":"Tracking Issue for RFC 3535: Constants in Patterns","ts":"2024-01-26T02:36:04Z"}
+{"number":120363,"rfc":3373,"title":"Tracking Issue for RFC 3373: Avoid non-local definitions in functions","ts":"2024-01-26T02:57:13Z"}
+{"number":120363,"rfc":3581,"title":"Tracking Issue for RFC 3373: Avoid non-local definitions in functions","ts":"2024-01-26T02:57:13Z"}
+{"number":120509,"rfc":3671,"title":"Re-enable M1 runners on GitHub Actions","ts":"2024-01-30T19:29:12Z"}
+{"number":121042,"rfc":3509,"title":"Tracking Issue for the 2024 prelude","ts":"2024-02-13T17:45:28Z"}
+{"number":121243,"rfc":3559,"title":"Tracking Issue for rust_has_provenance","ts":"2024-02-17T19:59:01Z"}
+{"number":121346,"rfc":3606,"title":"Propagate temporary lifetime extension into if and match.","ts":"2024-02-20T14:47:56Z"}
+{"number":121659,"rfc":3958,"title":"rustdoc: check parsing diffs between pulldown-cmark 0.9.6 and 0.10","ts":"2024-02-27T01:21:59Z"}
+{"number":121718,"rfc":3617,"title":"refining_impl_trait: Decide whether explicit opt-in is needed","ts":"2024-02-28T01:07:38Z"}
+{"number":121970,"rfc":3716,"title":"Compiler does not recognize the `reserve-x18` target feature","ts":"2024-03-04T10:30:48Z"}
+{"number":122100,"rfc":3590,"title":"Better comment for implicit captures in RPITIT","ts":"2024-03-06T18:33:09Z"}
+{"number":122305,"rfc":3873,"title":"Add metadata to targets","ts":"2024-03-10T19:51:20Z"}
+{"number":122349,"rfc":3243,"title":"Tracking Issue for Packages as (optional) namespaces","ts":"2024-03-11T21:57:24Z"}
+{"number":123076,"rfc":3627,"title":"Tracking Issue for match ergonomics 2024 (RFC 3627)","ts":"2024-03-26T05:03:34Z"}
+{"number":123115,"rfc":3543,"title":"Tracking Issue for RFC 3543 patchable-function-entry","ts":"2024-03-27T00:37:18Z"}
+{"number":123430,"rfc":3621,"title":"Tracking issue for RFC 3621: `derive(CoercePointee)`","ts":"2024-04-03T20:43:42Z"}
+{"number":123432,"rfc":3617,"title":"Tracking issue for `precise_capturing` syntax","ts":"2024-04-03T22:09:44Z"}
+{"number":123499,"rfc":3855,"title":"Tracking Issue for `feature(cfg_ub_checks)` and `-Zub-checks`","ts":"2024-04-05T15:49:39Z"}
+{"number":123615,"rfc":3716,"title":"Tracking Issue for stabilizing the sanitizers (e.g., AddressSanitizer, LeakSanitizer, MemorySanitizer, ThreadSanitizer)","ts":"2024-04-08T03:13:30Z"}
+{"number":123646,"rfc":2593,"title":"Tracking Issue for pattern types (`pattern_types`)","ts":"2024-04-08T20:47:45Z"}
+{"number":123735,"rfc":3593,"title":"Tracking Issue for RFC 3593: Reserve unprefixed guarded string literals in Edition 2024","ts":"2024-04-10T18:46:36Z"}
+{"number":123739,"rfc":3606,"title":"Tracking Issue for RFC 3606: Drop temporaries in tail expressions before local variables","ts":"2024-04-10T19:38:14Z"}
+{"number":123741,"rfc":3550,"title":"Tracking Issue for RFC 3550: New range types","ts":"2024-04-10T20:13:35Z"}
+{"number":123743,"rfc":3484,"title":"Tracking Issue for RFC 3484: Unsafe Extern Blocks","ts":"2024-04-10T20:23:23Z"}
+{"number":123757,"rfc":3325,"title":"Tracking Issue for RFC 3325: unsafe attributes","ts":"2024-04-10T21:33:15Z"}
+{"number":125119,"rfc":3642,"title":"Tracking Issue for `#[global_registration]`","ts":"2024-05-14T13:01:01Z"}
+{"number":125418,"rfc":3632,"title":"Tracking Issue for externally implementable items","ts":"2024-05-22T18:27:39Z"}
+{"number":125418,"rfc":3635,"title":"Tracking Issue for externally implementable items","ts":"2024-05-22T18:27:39Z"}
+{"number":125418,"rfc":3645,"title":"Tracking Issue for externally implementable items","ts":"2024-05-22T18:27:39Z"}
+{"number":125735,"rfc":3467,"title":"Tracking Issue for RFC 3467: UnsafePinned","ts":"2024-05-29T19:10:04Z"}
+{"number":125836,"rfc":3617,"title":"Syntax for precise capturing: `impl Trait + use<..>`","ts":"2024-06-01T04:06:25Z"}
+{"number":127054,"rfc":3668,"title":"Reorder trait bound modifiers *after* `for<...>` binder in trait bounds","ts":"2024-06-27T18:03:15Z"}
+{"number":127979,"rfc":3716,"title":"Incorrect behavior on Windows with dylibs and ThinLTO","ts":"2024-07-19T17:21:09Z"}
+{"number":128288,"rfc":3514,"title":"Tracking Issue for `float_semantics` RFC 3514","ts":"2024-07-27T21:14:57Z"}
+{"number":128464,"rfc":3848,"title":"Tracking issue: Support for pointers with `asm_const`","ts":"2024-07-31T21:45:04Z"}
+{"number":128534,"rfc":3873,"title":"Move the standard library to a separate workspace ","ts":"2024-08-02T10:54:57Z"}
+{"number":128911,"rfc":3771,"title":"`tests/run-make/dump-ice-to-disk` is flakey on i686-mingw","ts":"2024-08-10T01:08:23Z"}
+{"number":128973,"rfc":3771,"title":"gdb on e.g. aarch64-unknown-linux-gnu/windows-gnu cannot print unused by-value non-immediate arguments","ts":"2024-08-11T14:55:46Z"}
+{"number":128981,"rfc":3771,"title":"The debuginfo test harness does not load pretty-printers for windows-gnu","ts":"2024-08-11T18:05:50Z"}
+{"number":129893,"rfc":3716,"title":"-Csoft-float flag is unsound","ts":"2024-09-02T14:13:04Z"}
+{"number":129967,"rfc":3637,"title":"Tracking issue for RFC 3637: Guard patterns","ts":"2024-09-04T21:28:33Z"}
+{"number":130676,"rfc":3662,"title":"rustdoc: Tracking issue for mergeable cross-crate info","ts":"2024-09-21T21:28:28Z"}
+{"number":130780,"rfc":3804,"title":"Remove unstable cfg `target(...)` compact feature","ts":"2024-09-24T11:38:41Z"}
+{"number":130968,"rfc":3716,"title":"Tracking issue for release notes of #129897: deprecate -Csoft-float because it is unsound (and not fixable)","ts":"2024-09-28T08:44:20Z"}
+{"number":131058,"rfc":3716,"title":"The (stable) `neon` aarch64 target feature is unsound: it changes the float ABI","ts":"2024-09-30T10:41:42Z"}
+{"number":131090,"rfc":3834,"title":"Tracking Issue for default-visibility","ts":"2024-10-01T11:53:55Z"}
+{"number":131179,"rfc":3678,"title":"Tracking issue for RFC 3678: Trait method impl restrictions (`final` methods)","ts":"2024-10-03T00:32:34Z"}
+{"number":131204,"rfc":3695,"title":"Tracking issue for RFC 3695: Allow boolean literals as cfg predicates","ts":"2024-10-03T14:27:43Z"}
+{"number":131687,"rfc":3711,"title":"`#[inline(required)]`","ts":"2024-10-14T14:46:33Z"}
+{"number":131800,"rfc":3716,"title":"Figure out which target features are required for which SIMD size","ts":"2024-10-16T19:19:09Z"}
+{"number":132162,"rfc":3681,"title":"Tracking issue for RFC 3681: Default field values","ts":"2024-10-25T23:13:08Z"}
+{"number":132306,"rfc":3720,"title":"Tracking issue for way to express intraprocedural finite state machines","ts":"2024-10-29T04:34:53Z"}
+{"number":132922,"rfc":3458,"title":"Tracking issue for RFC 3458: Unsafe fields","ts":"2024-11-11T23:14:48Z"}
+{"number":132951,"rfc":3642,"title":"Tracking Issue for thread spawn hooks","ts":"2024-11-12T16:15:04Z"}
+{"number":133150,"rfc":3958,"title":"rustdoc skips first line of some list items, and incorrect clippy warning","ts":"2024-11-18T00:25:28Z"}
+{"number":134233,"rfc":3742,"title":"Change mutation of non-mutable locals from an error to a lint","ts":"2024-12-12T20:52:55Z"}
+{"number":134475,"rfc":3745,"title":"Unsized types in required trait methods","ts":"2024-12-18T16:04:03Z"}
+{"number":134683,"rfc":3999,"title":"`tests/debuginfo/numeric-types.rs` test coverage became 64-bit only","ts":"2024-12-23T11:40:52Z"}
+{"number":134691,"rfc":3591,"title":"Tracking Issue for RFC 3591: `use`ing associated items from traits","ts":"2024-12-23T16:23:18Z"}
+{"number":134777,"rfc":3771,"title":"Enable more tests on Windows","ts":"2024-12-26T03:26:32Z"}
+{"number":134986,"rfc":3722,"title":"Tracking issue for RFC 3722: Explicit ABIs in `extern`","ts":"2024-12-31T21:58:30Z"}
+{"number":135432,"rfc":3808,"title":"Implement #[proc_macro_lint] to generate LintId for macro-generated warnings","ts":"2025-01-13T08:56:46Z"}
+{"number":135572,"rfc":3771,"title":"tests: Port `split-debuginfo` to rmake.rs","ts":"2025-01-16T08:30:55Z"}
+{"number":135974,"rfc":3712,"title":"Tracking Issue for `Vec::push_mut`","ts":"2025-01-24T05:41:30Z"}
+{"number":136966,"rfc":3873,"title":"Tracking Issue for target modifiers","ts":"2025-02-13T08:54:37Z"}
+{"number":138099,"rfc":3148,"title":"Tracking Issue for #138068: Add `Result::map_or_default` and `Option::map_or_default`","ts":"2025-03-06T13:22:10Z"}
+{"number":138287,"rfc":3791,"title":"Tracking Issue for -Z crate-attr","ts":"2025-03-09T20:44:01Z"}
+{"number":138781,"rfc":3782,"title":"Tracking Issue for experiment with default auto traits","ts":"2025-03-21T11:54:37Z"}
+{"number":139368,"rfc":3820,"title":"`#[target_feature]` mismatch on unsafe trait fn vs its impl causes sneaky UB","ts":"2025-04-04T13:17:26Z"}
+{"number":140136,"rfc":3817,"title":"Add an aarch64-msvc build running on ARM64 Windows","ts":"2025-04-21T23:43:51Z"}
+{"number":140489,"rfc":3817,"title":"Panic backtrace on Arm64 Windows is truncated","ts":"2025-04-29T23:16:47Z"}
+{"number":140566,"rfc":3980,"title":"Lang proposal: `extern \"unspecified\"` for naked functions with arbitrary ABI","ts":"2025-05-01T20:37:46Z"}
+{"number":140755,"rfc":3817,"title":"[win][arm64] Disable various DebugInfo tests that don't work on Arm64 Windows","ts":"2025-05-07T17:50:41Z"}
+{"number":140759,"rfc":3817,"title":"[win][arm64] Disable std::fs tests that require symlinks","ts":"2025-05-07T18:15:00Z"}
+{"number":140763,"rfc":3983,"title":"Change codegen of LLVM intrinsics to be name-based, and add llvm linkage support for `bf16(xN)` and `i1xN`","ts":"2025-05-07T19:08:04Z"}
+{"number":140770,"rfc":3980,"title":"add `extern \"custom\"` functions","ts":"2025-05-07T20:26:31Z"}
+{"number":140829,"rfc":3980,"title":"Tracking Issue for `abi_custom`","ts":"2025-05-08T20:26:13Z"}
+{"number":142269,"rfc":3861,"title":"Tracking Issue for `iter` macro","ts":"2025-06-09T21:10:36Z"}
+{"number":143547,"rfc":3697,"title":"Tracking Issue for RFC 3697 \"Declarative `macro_rules!` attribute macros\" (`macro_attr`)","ts":"2025-07-06T22:00:57Z"}
+{"number":143549,"rfc":3698,"title":"Tracking Issue for RFC 3698 \"Declarative `macro_rules!` derive macros\" (`macro_derive`)","ts":"2025-07-06T22:10:31Z"}
+{"number":144889,"rfc":3809,"title":"Tracking Issue for `derive_from` (RFC 3809)","ts":"2025-08-04T08:05:56Z"}
+{"number":145252,"rfc":3841,"title":"Demote x86_64-apple-darwin to Tier 2 with host tools","ts":"2025-08-11T13:55:06Z"}
+{"number":145671,"rfc":3817,"title":"Tracking Issue for promoting aarch64-pc-windows-msvc to a Tier 1 target","ts":"2025-08-20T16:51:20Z"}
+{"number":145974,"rfc":3855,"title":"Stabilize -Zno-jump-tables into -Cjump-tables=bool","ts":"2025-08-28T22:36:43Z"}
+{"number":147697,"rfc":3884,"title":"cmse: lint on unions crossing the secure boundary","ts":"2025-10-14T19:06:07Z"}
+{"number":149543,"rfc":3928,"title":"Reduce `unreachable-code` churn after `todo!()`","ts":"2025-12-02T11:12:36Z"}
+{"number":151425,"rfc":3834,"title":"Tracking Issue for `#[export_visibility = ...]` attribute","ts":"2026-01-20T18:24:03Z"}
+{"number":151728,"rfc":3712,"title":"Sorting Boxes causes Miri to report UB","ts":"2026-01-27T08:11:11Z"}
+{"number":154022,"rfc":3641,"title":"Tracking Issue for export_function_ordinals","ts":"2026-03-17T23:31:11Z"}
+{"number":154023,"rfc":3892,"title":"Tracking issue for RFC 3892: Complex numbers (`complex_numbers`)","ts":"2026-03-17T23:33:00Z"}
+{"number":154391,"rfc":3721,"title":"Tracking Issue for homogeneous `try_blocks`","ts":"2026-03-25T23:26:21Z"}
+{"number":154613,"rfc":3855,"title":"Tracking Issue for RFC 3855","ts":"2026-03-30T23:48:54Z"}
+{"number":155363,"rfc":3874,"title":"Tracking Issue for build-std-always","ts":"2026-04-15T22:47:26Z"}
+{"number":155624,"rfc":3952,"title":"Bounded Trait Casting","ts":"2026-04-21T22:57:25Z"}
+{"number":157288,"rfc":3983,"title":"platform support: add SNaN erratum to MIPS targets","ts":"2026-06-02T07:17:06Z"}
+{"number":158378,"rfc":3999,"title":"dist-i686-msvc hang on lint-docs","ts":"2026-06-24T19:50:30Z"}
+{"number":158499,"rfc":3955,"title":"Tracking Issue for RFC 3955: Named Fn trait parameters","ts":"2026-06-27T20:38:08Z"}
+{"number":158504,"rfc":3980,"title":"Stabilize `extern \"custom\"`","ts":"2026-06-27T23:01:28Z"}
+{"number":158514,"rfc":3958,"title":"diagnostics: emit unused_doc_comments on fn nest","ts":"2026-06-28T07:30:09Z"}
+{"number":158944,"rfc":3527,"title":"Tracking issue for RFC 3527: Associated const underscore","ts":"2026-07-08T06:28:37Z"}
+{"number":159076,"rfc":3999,"title":"dist-i686-msvc fails with `STATUS_NO_MEMORY`","ts":"2026-07-10T12:32:43Z"}
+{"number":159780,"rfc":3980,"title":"check `extern \"custom\"` function pointers","ts":"2026-07-23T16:25:29Z"}
+{"number":160630,"rfc":3983,"title":"Tracking Issue for f16b","ts":"2026-08-06T11:17:25Z"}
+{"number":161787,"rfc":4003,"title":"Tracking Issue for `c_longdouble`","ts":"2026-08-25T22:03:36Z"}
+{"number":162365,"rfc":3958,"title":"Tracking Issue for Rustdoc LaTeX math","ts":"2026-09-06T10:46:07Z"}
