@@ -19,6 +19,29 @@ docker compose -f infra/docker-compose.yml up -d --build
 # -> http://localhost:8080  (healthz: seeded from the committed snapshot)
 ```
 
+**Read-only MCP peephole** (agents only; the web app remains the product surface):
+
+```bash
+docker compose -f infra/docker-compose.yml up -d --build
+# -> MCP Streamable HTTP at http://localhost:3001 (graph `decision_cortex`)
+```
+
+| Issue concept | Upstream MCP tool |
+|---|---|
+| List labels / relations | `get_graph_schema` (returns `nodeLabels` + `relationshipTypes`) |
+| Read-only query | `query_graph_readonly` on graph `decision_cortex` |
+| Write statement (e.g. `CREATE (n:X) RETURN n`) | rejected — strict mode + `GRAPH.RO_QUERY` |
+
+Bounded example (always carry a `LIMIT`):
+
+```cypher
+MATCH (d:Decision) RETURN d.title LIMIT 25
+```
+
+Set a ~20s client request timeout on MCP calls; the server exposes no
+per-query timeout knob, so the guard is client-side. See
+[`docs/mcp-notes.md`](docs/mcp-notes.md) for the rationale.
+
 **Read next — the submission README:** [`docs/README.md`](docs/README.md)
 (positioning, the graph mapped with live counts, an unedited production trace
 of the graph shaping an answer, verification-set methodology, faithfulness
